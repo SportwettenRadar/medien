@@ -342,16 +342,16 @@ WISSEN = [
   Entscheidungen.</p>
 
   <h2><span class="num">01</span>Wie oft kommt das vor?</h2>
-  <p>Angenommen, 70 % aller Wetten werden getroffen. Dann geht jede einzelne Wette mit 30 % verloren.
+  <p>Angenommen, 60 % aller Wetten werden getroffen. Dann geht jede einzelne Wette mit 40 % verloren.
   Über viele Wetten hinweg sind Serien trotzdem praktisch sicher. Gerechnet für 100 Wetten:</p>
   <table class="kv">
-    <tr><th>Mindestens 3 Fehlschläge in Folge</th><td>ca. 86 %</td></tr>
-    <tr><th>Mindestens 4 Fehlschläge in Folge</th><td>ca. 43 %</td></tr>
-    <tr><th>Mindestens 5 Fehlschläge in Folge</th><td>ca. 15 %</td></tr>
-    <tr><th>Mindestens 6 Fehlschläge in Folge</th><td>ca. 5 %</td></tr>
+    <tr><th>Mindestens 3 Fehlschläge in Folge</th><td>ca. 99 %</td></tr>
+    <tr><th>Mindestens 4 Fehlschläge in Folge</th><td>ca. 80 %</td></tr>
+    <tr><th>Mindestens 5 Fehlschläge in Folge</th><td>ca. 46 %</td></tr>
+    <tr><th>Mindestens 6 Fehlschläge in Folge</th><td>ca. 21 %</td></tr>
   </table>
   <p>Bei 400 Wetten, also etwa einem halben Jahr, liegt die Wahrscheinlichkeit für eine Serie von
-  mindestens 5 Fehlschlägen schon bei rund 50 %. Die Rechnung geht davon aus, dass die Wetten
+  mindestens 5 Fehlschlägen schon bei über 90 %. Die Rechnung geht davon aus, dass die Wetten
   voneinander unabhängig sind.</p>
 
   <h2><span class="num">02</span>Warum wir sie offen zeigen</h2>
@@ -361,7 +361,7 @@ WISSEN = [
 
   <h2><span class="num">03</span>Einsatz und Verlustserien</h2>
   <p>Nach einer Serie ist die Versuchung groß, den Einsatz zu erhöhen, um Verluste „zurückzuholen“.
-  Genau das kann aus einer normalen Serie einen großen Verlust machen. Unsere Jahres-Rendite gilt ohne Progression, also für einen gleichen Einsatz pro Wette. Wir geben keine Einsatzempfehlung: Wie viel du einsetzt, entscheidest du eigenverantwortlich. Ein Modell mit steigenden Einsätzen nach Verlusten (Progression) kann Verluste schneller vergrößern und braucht mehr Kapital. Setze nur, was du bereit bist zu verlieren.</p>
+  Genau das kann aus einer normalen Serie einen großen Verlust machen. Unsere Jahres-Rendite gilt ohne Progression, also für einen gleichen Einsatz pro Wette. Wir geben keine Einsatzempfehlung: Wie viel du einsetzt, entscheidest du eigenverantwortlich. Ein Modell mit steigenden Einsätzen nach Verlusten (Progression) kann Verluste schneller vergrößern und braucht mehr Kapital. Bei längeren Serien, auch 6 oder 7 Fehlschläge in Folge sind möglich, wächst der Einsatz mit Progression besonders schnell. Setze nur, was du bereit bist zu verlieren.</p>
 
   <h2><span class="num">04</span>Wenn es sich nicht mehr gut anfühlt</h2>
   <p>Wenn du merkst, dass du Verlusten hinterherjagst oder mehr setzt als geplant, mach eine Pause.
