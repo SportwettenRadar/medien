@@ -20,7 +20,7 @@ Täglich zusätzlich: Tagesauswertung der Homepage 10:20 (Automatik), montags Wo
 - 19:30 · YouTube Video · Trackrecord richtig lesen (altes Video, von Daniel am 02.11. gelöscht; neu am 02.11. 16:00 als "Testphase oder live: so liest du unseren Trackrecord")
 
 **Di 27.10.**
-- 12:00 · YouTube Video · Rendite statt Trefferquote: Warum 70 % Treffer trotzdem Verlust sein können
+- 12:00 · YouTube Video · Rendite statt Trefferquote: Warum 55 % Treffer mehr wert sein können als 70 %
 - 18:00 · YouTube Short · Was ist eine Live-Wette? Einfach erklärt
 - 19:30 · YouTube Video · Ein Spieltag mit Sportwetten Radar: vom Signal bis zum Ergebnis
 
@@ -60,7 +60,7 @@ Täglich zusätzlich: Tagesauswertung der Homepage 10:20 (Automatik), montags Wo
 
 **Mi 04.11.**
 - 12:00 · YouTube Video · Wann aus Spaß ein Problem wird: Warnsignale und wo es Hilfe gibt
-- 18:00 · YouTube Short · Rendite statt Trefferquote: Warum 70 % Treffer trotzdem Verlust sein können
+- 18:00 · YouTube Short · Rendite statt Trefferquote: Warum 55 % Treffer mehr wert sein können als 70 %
 - 19:30 · YouTube Video · Häufige Fragen zu Sportwetten Radar: Laufzeit, Kündigung, Daten
 
 **Do 05.11.**

@@ -1,3 +1,7 @@
+# GESPERRT seit 30.11.2026 (V3-Abgleich, Freigabe Daniel): nicht verwenden. Zeigt eine Prozent-Trefferquote der Live-Wetten (alt: 80 %, 16 von 20, Quote 1,43).
+# Mit Spätmodell V3 (Quote 1,75-<2,00, Treffer ~55-60 %) irreführend und gegen die Instagram-Regeln (keine Prozent-Trefferquote).
+import sys
+raise SystemExit("mk.py gesperrt, siehe Kommentar")
 import sys
 sys.path.insert(0,"/home/claude/medien/tools")
 import ig_spezial as s

@@ -1,8 +1,8 @@
 {
- "titel": "Rendite statt Trefferquote: Warum 70 % Treffer trotzdem Verlust sein können",
+ "titel": "Rendite statt Trefferquote: Warum 55 % Treffer mehr wert sein können als 70 %",
  "thumb": {
   "eyebrow": "Rechenbeispiel",
-  "text": "70 % Treffer.\nTrotzdem [[Verlust]]?"
+  "text": "70 % Treffer.\n55 % [[besser]]?"
  },
  "folien": [
   {
@@ -26,10 +26,17 @@
   },
   {
    "typ": "text",
+   "dauer": 9,
+   "eyebrow": "Gegenbeispiel",
+   "text": "20 Wetten zur Quote 1,85.\n11 gewonnen, 9 verloren.",
+   "sub": "Gewinn aus 11 Treffern: 11 × 0,85 = 9,35 Einsätze. Verlust aus 9 Fehlern: 9 Einsätze. Unterm Strich +0,35, Rendite +1,75 %. Weniger Treffer, aber ein Plus. Ein Rechenbeispiel, keine Prognose."
+  },
+  {
+   "typ": "text",
    "dauer": 8.5,
    "eyebrow": "Die Rendite",
    "text": "Gewinn geteilt durch\nalle Einsätze.",
-   "sub": "Sie zeigt, wie sich alle Wetten mit gleichem Einsatz entwickelt hätten. Deshalb weisen wir bei Live-Wetten immer die Rendite aus, nicht nur die Trefferquote."
+   "sub": "Sie zeigt, wie sich alle Wetten mit gleichem Einsatz entwickelt hätten. Deshalb zählt nicht nur die Trefferquote, sondern immer auch die Quote dahinter."
   },
   {
    "typ": "text",
