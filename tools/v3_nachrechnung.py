@@ -13,6 +13,7 @@ import copy, csv, datetime as dt, json, os
 CSV_PFAD = "daten/v3_nachrechnung.csv"
 BIS = "2026-11-30"   # letzter Betriebstag der Testphase
 AB = "2026-09-18"    # erster Betriebstag mit Nachrechnung (davor fehlen die Eingangsdaten)
+EINZEL_RR_BIS = "2026-10-10"  # Einzelspiele: Testphase bis 10.10.2026 (Regeln vom 11.10.2026), bleibt unverändert
 
 
 def lade(medien):
@@ -64,7 +65,7 @@ def ueberlagere(data, medien):
         if t["datum"] <= BIS:
             b = block(_im(bets, t["datum"], t["datum"]))
             t["live"] = {k: b[k] for k in ("wetten", "treffer", "rendite", "gewinn") + (("quote",) if b["wetten"] else ())}
-            t["rueckrechnung_einzel"] = bool(t.get("rueckrechnung"))  # Einzelspiele/Money Race behalten ihre ursprüngliche Markierung
+            t["rueckrechnung_einzel"] = t["datum"] <= EINZEL_RR_BIS  # Einzelspiele: eigene Testphase bis 10.10.; unabhängig davon, was der Bot als Markierung liefert
             t["rueckrechnung"] = True
     # Seit Start (kumuliert) für alle Tage neu: Nachrechnung bis BIS, danach Live-Tagesgewinne des Bots
     w = k = 0
