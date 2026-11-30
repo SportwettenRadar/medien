@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-11-30T08:10:23+01:00",
+ "stand": "2026-11-30T23:22:19+01:00",
  "ligen": [
   {
    "liga": "Premier League",
@@ -83,7 +83,7 @@
    "stand": {
     "datum": "2026-11-30",
     "spieltage": 14,
-    "spiele": 138
+    "spiele": 139
    },
    "kennzahlen": {
     "auswaerts_immer_getroffen": [
@@ -117,122 +117,19 @@
     "zu_null_serie": [
      {
       "team": "Espanyol",
-      "serie": 3
+      "serie": 4
      }
     ],
     "tore_schnitt": {
-     "wert": 2.96,
-     "spiele": 138
+     "wert": 2.94,
+     "spiele": 139
     },
     "ueber_2_5_anteil": {
-     "wert": 0.57,
-     "spiele": 138
+     "wert": 0.56,
+     "spiele": 139
     }
    },
-   "spiele_heute": [
-    {
-     "heim": "Espanyol",
-     "gast": "Getafe",
-     "anstoss": "21:00"
-    }
-   ]
-  },
-  {
-   "liga": "Serie A",
-   "spieltag": 13,
-   "stand": {
-    "datum": "2026-11-30",
-    "spieltage": 13,
-    "spiele": 128
-   },
-   "kennzahlen": {
-    "heim_ungeschlagen": [
-     {
-      "team": "AS Roma",
-      "heimspiele": 7,
-      "siege": 6,
-      "remis": 1,
-      "niederlagen": 0
-     },
-     {
-      "team": "Inter",
-      "heimspiele": 7,
-      "siege": 7,
-      "remis": 0,
-      "niederlagen": 0
-     },
-     {
-      "team": "Como",
-      "heimspiele": 6,
-      "siege": 5,
-      "remis": 1,
-      "niederlagen": 0
-     },
-     {
-      "team": "Lazio",
-      "heimspiele": 6,
-      "siege": 5,
-      "remis": 1,
-      "niederlagen": 0
-     }
-    ],
-    "auswaerts_immer_getroffen": [
-     {
-      "team": "Lazio",
-      "auswaertsspiele": 7
-     },
-     {
-      "team": "AC Milan",
-      "auswaertsspiele": 6
-     },
-     {
-      "team": "Inter",
-      "auswaertsspiele": 6
-     }
-    ],
-    "heim_immer_getroffen": [
-     {
-      "team": "AS Roma",
-      "heimspiele": 7
-     },
-     {
-      "team": "Inter",
-      "heimspiele": 7
-     },
-     {
-      "team": "AC Milan",
-      "heimspiele": 6
-     },
-     {
-      "team": "Lazio",
-      "heimspiele": 6
-     },
-     {
-      "team": "Napoli",
-      "heimspiele": 6
-     }
-    ],
-    "tore_schnitt": {
-     "wert": 3.1,
-     "spiele": 128
-    },
-    "ueber_2_5_anteil": {
-     "wert": 0.6,
-     "spiele": 128
-    }
-   },
-   "spiele_heute": [
-    {
-     "heim": "Lecce",
-     "gast": "Atalanta",
-     "anstoss": "18:30"
-    },
-    {
-     "heim": "Cagliari",
-     "gast": "AC Milan",
-     "anstoss": "20:45"
-    }
-   ]
+   "spiele_heute": []
   }
  ]
 }
