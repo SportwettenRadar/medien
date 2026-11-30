@@ -131,7 +131,7 @@ def article_ld(title, desc, path, date):
                           "logo": {"@type": "ImageObject", "url": BASE + "assets/logo-icon.png"}}}
 
 
-FUSSNOTE = "* 18.09.–30.11.: Testphase, mit den Regeln vom 30.11.2026 berechnet. In dieser Zeit liefen andere Modelle; ihre Live-Ergebnisse stehen im Ergebnis-Kanal."
+FUSSNOTE = "* 18.09.–30.11.: Testphase, mit den Regeln vom 30.11.2026 berechnet. Die einzelnen Signal-Posts aus dieser Zeit im Ergebnis-Kanal stammen von den damals laufenden Modellen."
 
 
 def tr_block(monat=None, fallback="", liste=False):
@@ -189,7 +189,7 @@ def month_pages(months):
         if m.get("rueckrechnung"):
             testsatz = (" Die Live-Wetten dieses Monats sind ab dem 18.09. mit den Regeln vom 30.11.2026 berechnet (Testphase); davor fehlen die Eingangsdaten."
                         if m["monat"] == "2026-09" else
-                        " Die Live-Wetten dieses Monats sind mit den Regeln vom 30.11.2026 berechnet (Testphase). In dieser Zeit liefen andere Modelle; ihre Live-Ergebnisse stehen im Ergebnis-Kanal. Ab dem 01.12.2026 zählt jede verschickte Live-Wette.")
+                        " Die Live-Wetten dieses Monats sind mit den Regeln vom 30.11.2026 berechnet (Testphase). Die einzelnen Signal-Posts aus dieser Zeit im Ergebnis-Kanal stammen von den damals laufenden Modellen. Ab dem 01.12.2026 zählt jede verschickte Live-Wette.")
         else:
             testsatz = ""
         inner = f"""

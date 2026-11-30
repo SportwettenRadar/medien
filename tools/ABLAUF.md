@@ -47,6 +47,6 @@ Die Startseite hat im Trackrecord-Bereich den Reiter "Einzelspiele" neben "Live-
 - Einzelspiele und Money Race bleiben unverändert (eigene Markierung `rueckrechnung_einzel`). Seit-Start-Werte werden neu aufgebaut (Nachrechnung bis BIS, danach Tagesgewinne des Bots).
 - Woche 30.11.–06.12.: zählt nur die Tage ab 01.12.; die längste Verlustserie kommt aus signale.json (nur wenn Anzahl zu den Tageszahlen passt, sonst weggelassen).
 - Einmalige Umstellung der bereits veröffentlichten Monats-/Wochenwerte: `auto_ergebnisse.py --neuaufbau` (am 30.11.2026 gelaufen). Danach läuft alles ohne Flag; bei Abweichung gilt weiter „Stopp“.
-- Fußnote (Live): „* 18.09.–30.11.: Testphase, mit den Regeln vom 30.11.2026 berechnet. In dieser Zeit liefen andere Modelle; ihre Live-Ergebnisse stehen im Ergebnis-Kanal.“ Einzelspiele behalten die alte Fußnote (bis 10.10., Regeln vom 11.10.2026). Das Wort „Rückrechnung“ erscheint nie.
+- Fußnote (Live): „* 18.09.–30.11.: Testphase, mit den Regeln vom 30.11.2026 berechnet. Die einzelnen Signal-Posts aus dieser Zeit im Ergebnis-Kanal stammen von den damals laufenden Modellen.“ Einzelspiele behalten die alte Fußnote (bis 10.10., Regeln vom 11.10.2026). Das Wort „Rückrechnung“ erscheint nie.
 - Break-even-Linie (100 ÷ Jahres-Ø-Quote) ist in der Live-Kurve wieder eingezeichnet, nur bei Live-Wetten (nicht bei Money Race und Einzelspielen).
 - Ergebnis-Kanal und Instagram-Beiträge zeigen weiter die echten Bot-Werte; diese Umstellung betrifft nur die Homepage.

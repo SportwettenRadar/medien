@@ -233,7 +233,7 @@ def js_block(o, ind="  "):
 
 # Die eine Fußnote (Daniel, 02.11.2026). Sie erscheint nur, wo Tage vor dem 11.10.2026 enthalten sind
 # (Erkennung ausschließlich über das Feld "rueckrechnung" in ergebnisse.json, das Feld selbst wird nie angezeigt).
-FUSSNOTE_TEXT = "* {a}–{b}: Testphase, mit den Regeln vom 30.11.2026 berechnet. In dieser Zeit liefen andere Modelle; ihre Live-Ergebnisse stehen im Ergebnis-Kanal."
+FUSSNOTE_TEXT = "* {a}–{b}: Testphase, mit den Regeln vom 30.11.2026 berechnet. Die einzelnen Signal-Posts aus dieser Zeit im Ergebnis-Kanal stammen von den damals laufenden Modellen."
 
 
 def fussnote(data, von=None, bis=None):
