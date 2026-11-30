@@ -8,7 +8,7 @@
   {
    "typ": "hook",
    "dauer": 2.6,
-   "text": "154 von 247.\n[[Wie sicher ist das?]]"
+   "text": "55 von 100.\n[[Wie sicher ist das?]]"
   },
   {
    "typ": "titel",
@@ -19,20 +19,20 @@
   {
    "typ": "liste",
    "dauer": 17,
-   "eyebrow": "Unser Beispiel: Oktober 2026",
+   "eyebrow": "Rechenbeispiel",
    "text": "Eine Trefferquote hat eine Streuung",
    "punkte": [
-    "154 Treffer bei 247 Live-Wetten: <b>62,3 %</b>.",
-    "Statistisch liegt der wahre Wert grob zwischen <b>56,3 % und 68,4 %</b> (95 %-Intervall).",
-    "Stand Oktober, enthält rückgerechnete Wetten bis 10.10."
+    "55 Treffer bei 100 Wetten: <b>55 %</b>.",
+    "Statistisch liegt der wahre Wert grob zwischen <b>45,2 % und 64,8 %</b> (95 %-Intervall).",
+    "Ein Rechenbeispiel mit angenommenen Zahlen, keine eigene Auswertung."
    ]
   },
   {
    "typ": "text",
    "dauer": 10,
    "eyebrow": "Die Rechnung dahinter",
-   "text": "±6 Prozentpunkte",
-   "sub": "Standardfehler = Wurzel aus (p × (1 − p) geteilt durch n). Hier etwa 3,1 Punkte, mal 1,96."
+   "text": "±10 Prozentpunkte",
+   "sub": "Standardfehler = Wurzel aus (p × (1 − p) geteilt durch n). Hier etwa 5,0 Punkte, mal 1,96."
   },
   {
    "typ": "liste",
@@ -40,7 +40,7 @@
    "eyebrow": "Wie viel ist genug?",
    "text": "Wetten für ±3 Punkte",
    "punkte": [
-    "Bei etwa 62 % Trefferquote braucht man rund <b>1.000 Wetten</b>.",
+    "Bei 55 % Trefferquote braucht man rund <b>1.000 Wetten</b> für etwa ±3 Punkte.",
     "Bei 100 Wetten sind es noch etwa ±10 Punkte.",
     "Je kleiner der Unterschied, desto mehr Wetten."
    ]
