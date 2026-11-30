@@ -39,3 +39,14 @@ Technik: In tools/auto_ergebnisse.py steht X_GRAFIKEN = False. Es werden keine P
 
 ## Änderung 14.11.2026: Einzelspiele-Kurve auf der Homepage
 Die Startseite hat im Trackrecord-Bereich den Reiter "Einzelspiele" neben "Live-Wetten": kumulierte Trefferquote je Tag, ohne Quote und ohne Break-even, gleiche Schwellen (Beginn ab 20, Anzeige ab 100 Tipps im Jahr). Die Automatik (`auto_ergebnisse.py`, `baue_einzel()`) schreibt `TRACKRECORD_EINZEL_TAGE` und `TRACKRECORD_EINZEL_JAHRE` in `trackrecord-daten.js`; Anzeige in `trackrecord.js`. Der Abgleich bleibt unverändert (prüft die Live-Daten).
+
+
+## Änderung 30.11.2026: Trackrecord = V3-Nachrechnung bis 30.11., danach Live (Daniel)
+- Die Live-Zahlen (Tage, Wochen, Monate, Jahr, Kurve) der Homepage bis einschließlich Betriebstag 30.11.2026 kommen aus `daten/v3_nachrechnung.csv` (Code 3; Spalten betriebstag;spiel;quote;treffer, Trennzeichen ";", 1 Einheit je Wette, Dateireihenfolge = Signalfolge). Ab Betriebstag 01.12.2026 gilt wie bisher `daten/ergebnisse.json` (Bot).
+- Technik: `tools/v3_nachrechnung.py` (`ueberlagere(data, medien)`) legt die CSV über die Bot-Daten. `auto_ergebnisse.py` und `abgleich_zahlen.py` rufen sie beide direkt nach dem Laden von ergebnisse.json auf, damit Automatik und Abgleich dieselbe Grundlage haben. Konstanten: `BIS = 2026-11-30`, `AB = 2026-09-18`. Fehlt die CSV, läuft alles wie vorher.
+- Einzelspiele und Money Race bleiben unverändert (eigene Markierung `rueckrechnung_einzel`). Seit-Start-Werte werden neu aufgebaut (Nachrechnung bis BIS, danach Tagesgewinne des Bots).
+- Woche 30.11.–06.12.: zählt nur die Tage ab 01.12.; die längste Verlustserie kommt aus signale.json (nur wenn Anzahl zu den Tageszahlen passt, sonst weggelassen).
+- Einmalige Umstellung der bereits veröffentlichten Monats-/Wochenwerte: `auto_ergebnisse.py --neuaufbau` (am 30.11.2026 gelaufen). Danach läuft alles ohne Flag; bei Abweichung gilt weiter „Stopp“.
+- Fußnote (Live): „* 18.09.–30.11.: Testphase, mit den Regeln vom 30.11.2026 berechnet. In dieser Zeit liefen andere Modelle; ihre Live-Ergebnisse stehen im Ergebnis-Kanal.“ Einzelspiele behalten die alte Fußnote (bis 10.10., Regeln vom 11.10.2026). Das Wort „Rückrechnung“ erscheint nie.
+- Break-even-Linie (100 ÷ Jahres-Ø-Quote) ist in der Live-Kurve wieder eingezeichnet, nur bei Live-Wetten (nicht bei Money Race und Einzelspielen).
+- Ergebnis-Kanal und Instagram-Beiträge zeigen weiter die echten Bot-Werte; diese Umstellung betrifft nur die Homepage.

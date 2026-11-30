@@ -131,7 +131,7 @@ def article_ld(title, desc, path, date):
                           "logo": {"@type": "ImageObject", "url": BASE + "assets/logo-icon.png"}}}
 
 
-FUSSNOTE = "* 01.09.–10.10.: Testphase, mit den Regeln vom 11.10.2026 berechnet."
+FUSSNOTE = "* 18.09.–30.11.: Testphase, mit den Regeln vom 30.11.2026 berechnet. In dieser Zeit liefen andere Modelle; ihre Live-Ergebnisse stehen im Ergebnis-Kanal."
 
 
 def tr_block(monat=None, fallback="", liste=False):
@@ -187,9 +187,9 @@ def month_pages(months):
         if i < len(months) - 1:
             nachbarn.append(f'<a href="monatsbericht-{months[i+1]["monat"]}.html">{mname(months[i+1]["monat"])} →</a>')
         if m.get("rueckrechnung"):
-            testsatz = (" Der ganze Monat war Testphase und ist mit den Regeln vom 11.10.2026 berechnet."
+            testsatz = (" Die Live-Wetten dieses Monats sind ab dem 18.09. mit den Regeln vom 30.11.2026 berechnet (Testphase); davor fehlen die Eingangsdaten."
                         if m["monat"] == "2026-09" else
-                        " Die Zeit bis 10.10. war Testphase und ist mit den Regeln vom 11.10.2026 berechnet; ab 11.10. zählt jede verschickte Live-Wette.")
+                        " Die Live-Wetten dieses Monats sind mit den Regeln vom 30.11.2026 berechnet (Testphase). In dieser Zeit liefen andere Modelle; ihre Live-Ergebnisse stehen im Ergebnis-Kanal. Ab dem 01.12.2026 zählt jede verschickte Live-Wette.")
         else:
             testsatz = ""
         inner = f"""
@@ -681,7 +681,7 @@ WISSEN = [
   <ul>
     <li>Alle Wetten sind enthalten, auch die verlorenen. Nichts wird nachträglich gelöscht.</li>
     <li>Die Trefferquote wird zusammen mit der Durchschnittsquote gezeigt, die Rendite mit offengelegter Rechenweise, über einen langen Zeitraum und nicht für einzelne Tage.</li>
-    <li>Der Zeitraum ist klar, und es wird gesagt, welche Zahlen nachträglich nach den Regeln vom 11.10.2026 berechnet wurden.</li>
+    <li>Der Zeitraum ist klar, und es wird gesagt, welche Zahlen nachträglich nach den Regeln vom 30.11.2026 berechnet wurden.</li>
     <li>Es gibt keine Gewinnversprechen. Mehr dazu unter
     <a href="seriose-tippgeber-erkennen.html">Seriöse Tippgeber erkennen</a>.</li>
   </ul>

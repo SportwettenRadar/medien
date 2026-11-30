@@ -19,7 +19,10 @@ def main():
     ap.add_argument("--medien", required=True)
     ap.add_argument("--homepage", required=True)
     a = ap.parse_args()
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import v3_nachrechnung
     d = json.load(open(os.path.join(a.medien, "daten/ergebnisse.json"), encoding="utf-8"))
+    d = v3_nachrechnung.ueberlagere(d, a.medien)  # gleiche Grundlage wie die Automatik (V3-Nachrechnung bis 30.11.2026)
     hp = a.homepage
     out = subprocess.run(["node", "-e", "global.window={};require(process.argv[1]);console.log(JSON.stringify(window))",
                           os.path.abspath(os.path.join(hp, "trackrecord-daten.js"))], capture_output=True, text=True, check=True).stdout

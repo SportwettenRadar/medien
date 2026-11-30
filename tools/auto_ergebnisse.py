@@ -10,6 +10,9 @@ Commit/Push und das Einplanen in Metricool übernimmt die Claude-Sitzung.
 """
 import argparse, datetime as dt, json, os, re, subprocess, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import v3_nachrechnung
+
 TOL = 0.15  # Toleranz Gewinn vs. Rendite x Wetten / 100 (Rundung)
 JAHR_MIN_WETTEN = 100  # Einsätze und Rendite werden je Kalenderjahr erst ab dieser Zahl gewerteter Live-Wetten ausgewiesen
 HINWEIS_JAHR = ("Einsätze und Rendite weisen wir je Kalenderjahr aus, sobald 100 Live-Wetten vorliegen. "
@@ -230,6 +233,9 @@ def js_block(o, ind="  "):
 
 # Die eine Fußnote (Daniel, 02.11.2026). Sie erscheint nur, wo Tage vor dem 11.10.2026 enthalten sind
 # (Erkennung ausschließlich über das Feld "rueckrechnung" in ergebnisse.json, das Feld selbst wird nie angezeigt).
+FUSSNOTE_TEXT = "* {a}–{b}: Testphase, mit den Regeln vom 30.11.2026 berechnet. In dieser Zeit liefen andere Modelle; ihre Live-Ergebnisse stehen im Ergebnis-Kanal."
+
+
 def fussnote(data, von=None, bis=None):
     """Die eine Fußnote, mit Zeitraum aus den Tagen mit rueckrechnung=true (nur Logik, das Feld wird nie angezeigt)."""
     tl = [t["datum"] for t in data.get("tage", []) if t.get("rueckrechnung") and (von is None or von <= t["datum"] <= bis)]
@@ -238,9 +244,9 @@ def fussnote(data, von=None, bis=None):
     im_zeitraum = [t for t in data.get("tage", []) if von is None or von <= t["datum"] <= bis]
     if len(tl) == len(im_zeitraum):  # komplett Testphase (z. B. September): Zeitraum der ganzen Testphase nennen
         tl = [t["datum"] for t in data.get("tage", []) if t.get("rueckrechnung")]
-    a, b = min(tl), max(tl)
+    a, b = max(min(tl), v3_nachrechnung.AB), v3_nachrechnung.BIS
     f = lambda x: f"{x[8:10]}.{x[5:7]}."
-    return f"* {f(a)}–{f(b)}: Testphase, mit den Regeln vom 11.10.2026 berechnet."
+    return FUSSNOTE_TEXT.format(a=f(a), b=f(b))
 PFLICHT = "Alle Zahlen gelten bei gleichem Einsatz auf jede Live-Wette. Verlustserien gehören dazu."
 QUOTE_DEF = "Ø-Quote: Durchschnitt der Quoten aller gesetzten Live-Wetten im Zeitraum."
 
@@ -352,7 +358,8 @@ def baue_jahre(data):
         w, tr, g = z["wetten"] - v["wetten"], z["treffer"] - v["treffer"], round(z["gewinn"] - v["gewinn"], 1)
         frei = w >= JAHR_MIN_WETTEN
         rendite = z["rendite"] if not vor else (round(g / w * 100, 1) if w else 0.0)
-        j = {"jahr": int(jahr), "ab": tj[0]["datum"], "stand": tj[-1]["datum"], "wetten": w, "treffer": tr}
+        erster = next((t["datum"] for t in tj if t["live"]["wetten"] > 0), tj[0]["datum"])  # Jahr beginnt mit dem ersten Tag mit Live-Wetten
+        j = {"jahr": int(jahr), "ab": erster, "stand": tj[-1]["datum"], "wetten": w, "treffer": tr}
         q = quote_zeitraum(data, tj[0]["datum"], tj[-1]["datum"])
         if q is not None:
             j["quote"] = q
@@ -385,13 +392,13 @@ def baue_einzel(data):
             continue
         ersten = next((t["datum"] for t in tj if t["einzelspiele"]["tipps"] > 0), tj[0]["datum"])
         jahre.append({"jahr": int(jahr), "ab": ersten, "stand": tj[-1]["datum"], "tipps": tipps, "treffer": treffer,
-                      "rueckrechnung": any(t.get("rueckrechnung") for t in tj)})
+                      "rueckrechnung": any(t.get("rueckrechnung_einzel", t.get("rueckrechnung")) for t in tj)})
         ct = cr = 0
         for t in tj:
             ct += t["einzelspiele"]["tipps"]
             cr += t["einzelspiele"]["treffer"]
             if ct >= KURVE_AB_WETTEN:
-                kurve.append({"d": t["datum"], "q": round(cr / ct * 100, 1), "rr": bool(t.get("rueckrechnung"))})
+                kurve.append({"d": t["datum"], "q": round(cr / ct * 100, 1), "rr": bool(t.get("rueckrechnung_einzel", t.get("rueckrechnung")))})
     return kurve, jahre
 
 
@@ -563,10 +570,12 @@ def main():
     ap.add_argument("--homepage", required=True)
     ap.add_argument("--modus", choices=["tag", "woche", "monat"], default="woche")
     ap.add_argument("--trocken", action="store_true")
+    ap.add_argument("--neuaufbau", action="store_true", help="einmalig: bestehende Monats-/Wochenwerte der Homepage durch die V3-Nachrechnung ersetzen")
     a = ap.parse_args()
     res = {"status": "ok", "fehler": [], "aenderungen": [], "grafiken": []}
 
     data = json.load(open(os.path.join(a.medien, "daten/ergebnisse.json"), encoding="utf-8"))
+    data = v3_nachrechnung.ueberlagere(data, a.medien)  # Testphase bis 30.11.2026 = V3-Nachrechnung, danach Live aus ergebnisse.json
     res["fehler"] = pruefe(data)
 
     lade_signale(a.medien)
@@ -577,7 +586,10 @@ def main():
     # Bestehende Homepage-Werte dürfen nicht stillschweigend überschrieben werden
     for m in data.get("monate", []):
         alt = monate.get(m["monat"])
-        if alt and not gleich(alt, m):
+        if alt and not gleich(alt, m) and a.neuaufbau and m.get("rueckrechnung"):
+            monate[m["monat"]] = homepage_eintrag(m, data)
+            res["aenderungen"].append(f"Monat {m['monat']} neu aufgebaut (V3-Nachrechnung)")
+        elif alt and not gleich(alt, m):
             res["fehler"].append(f"Monat {m['monat']}: Bot-Zahlen weichen von der Homepage ab (Homepage {alt['live']}, Bot {m['live']})")
         elif alt and ergaenze(alt, m, data):
             res["aenderungen"].append(f"Monat {m['monat']} ergänzt/bereinigt")
@@ -586,7 +598,10 @@ def main():
             res["aenderungen"].append(f"Monat {m['monat']} neu")
     for w in data.get("wochen", []):
         alt = wochen.get(w["von"])
-        if alt and not gleich(alt, w):
+        if alt and not gleich(alt, w) and a.neuaufbau and w["bis"] <= v3_nachrechnung.BIS:
+            wochen[w["von"]] = homepage_eintrag(w, data)
+            res["aenderungen"].append(f"Woche {w['von']}–{w['bis']} neu aufgebaut (V3-Nachrechnung)")
+        elif alt and not gleich(alt, w):
             res["fehler"].append(f"Woche {w['von']}: Bot-Zahlen weichen von der Homepage ab")
         elif alt and ergaenze(alt, w, data):
             res["aenderungen"].append(f"Woche {w['von']}–{w['bis']} ergänzt/bereinigt")
