@@ -285,7 +285,7 @@ def _():
     return B('2026-12-16_oasis','MYTHOS & METHODE · OASIS','Selbstsperre:','So funktioniert OASIS',[steps('Die wichtigsten Fakten',it,d=19,tl=True)],pun('Eine Sperre.',['Alle Anbieter.','a']),END('Hilfe ist möglich.','Quelle: evz.de · Glücksspielbehörde',NOTE_V),note=NOTE_V)
 @reg('2026-12-17_testphase')
 def _():
-    it=[dict(h='Bis 10.10.2026: Testphase',s='Mit den späteren Regeln berechnet, nicht verschickt.',b='1'),dict(h='Ab 11.10.2026: tatsächlich verschickt',s='Echte Meldungen mit echtem Zeitpunkt.',b='2'),dict(h='Wir kennzeichnen den Unterschied immer',s='Zahlen aus der Testphase tragen eine Fußnote.',b='3')]
+    it=[dict(h='18.09.–30.11.: Testphase',s='Mit den Regeln vom 30.11.2026 berechnet.',b='1'),dict(h='Ab 01.12.2026: echte Wetten',s='Verschickt, mit echtem Zeitpunkt.',b='2'),dict(h='Wir kennzeichnen den Unterschied immer',s='Zahlen aus der Testphase tragen eine Fußnote.',b='3')]
     return B('2026-12-17_testphase','HINTER DEN KULISSEN · TRACKRECORD','Testphase oder live?','So liest du es',[steps('Zwei Zeiträume, klar getrennt',it,d=16,tl=True)],pun('Zwei Zeiträume.',['Nie vermischt.','a']),END('Ehrlich getrennt.','Das macht Zahlen lesbar.'),note=None)
 @reg('2026-12-18_ueber25')
 def _():
@@ -392,7 +392,7 @@ def _():
     return B('2026-12-30_spielerfehlschluss','MYTHOS & METHODE · FEHLSCHLUSS','Spielerfehlschluss:','Jetzt muss es klappen?',[sc1,sc2],pun('Der Zufall',['rechnet nicht auf.','a']),END('Keine Serie schuldet dir etwas.','Weder Glück noch Pech.','Simulation, 20 Würfe'),note=NOTE_M)
 @reg('2026-12-31_rueckblick')
 def _():
-    it=[dict(h='1. September: Die Testphase beginnt',s='Daten sammeln, Regeln prüfen.',b='1'),dict(h='11. Oktober: Erste Meldungen verschickt',s='Ab jetzt zählt der echte Zeitpunkt.',b='2'),dict(h='Herbst: Jedes Ergebnis wird öffentlich',s='Im Ergebnis-Kanal auf Telegram.',b='3'),dict(h='8. Januar 2027: Der Start',s='Live-Wetten-Analyse für Fußball per Telegram.',b='4')]
+    it=[dict(h='18. September: Die Testphase beginnt',s='Daten sammeln, Regeln prüfen.',b='1'),dict(h='1. Dezember: Erste echte Wetten',s='Ab jetzt zählt der echte Zeitpunkt.',b='2'),dict(h='Herbst: Jedes Ergebnis wird öffentlich',s='Im Ergebnis-Kanal auf Telegram.',b='3'),dict(h='8. Januar 2027: Der Start',s='Live-Wetten-Analyse für Fußball per Telegram.',b='4')]
     return B('2026-12-31_rueckblick','HINTER DEN KULISSEN · RÜCKBLICK','2026 in Bildern:','Der Weg zum Start',[steps('Vier Stationen',it,d=18,tl=True)],pun('Ein Jahr.',['Ein Plan.','a']),END('Danke für 2026.','Auf ein ehrliches 2027.'),note=None)
 @reg('2027-01-01_fehlerspanne')
 def _():
