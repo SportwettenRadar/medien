@@ -874,6 +874,63 @@ WISSEN = [
   Ab 18. Hilfe bei Spielproblemen:
   <a href="https://www.check-dein-spiel.de" target="_blank" rel="noopener">check-dein-spiel.de</a>.</p>
 """, "2026-11-24"),
+    ("budget-sportwetten-festlegen.html",
+     "Budget für Sportwetten festlegen: so ziehst du eine Grenze — Sportwetten Radar",
+     "Wie legst du ein Budget für Sportwetten fest, wie trennst du es vom Alltagsgeld und welche Grenzen helfen dir, die Kontrolle zu behalten? Verständlich erklärt, ohne Einsatzempfehlung.",
+     "Wissen", "Budget für Sportwetten festlegen",
+     """
+  <p>Ein Budget ist die Summe, die du für Sportwetten ausgeben darfst und im schlimmsten Fall komplett verlieren kannst,
+  ohne dass dein Alltag darunter leidet. Du legst es fest, bevor du wettest, nicht währenddessen. Diese Seite erklärt,
+  wie du dabei vorgehst. Sie ist keine Einsatzempfehlung: Welchen Betrag du für dich festlegst, entscheidest du allein.</p>
+
+  <h2><span class="num">01</span>Warum ein Budget?</h2>
+  <p>Sportwetten sind Glücksspiel. Auch eine Wette mit guter Analyse kann verlieren, und mehrere Verluste hintereinander
+  sind normal (<a href="verlustserien.html">Verlustserien</a>). Ein festes Budget sorgt dafür, dass solche Phasen dich
+  nicht in Geldnot bringen. Es nimmt dir außerdem Entscheidungen ab, die du in einer schlechten Phase sonst
+  aus dem Gefühl heraus treffen würdest.</p>
+
+  <h2><span class="num">02</span>Wie legst du das Budget fest?</h2>
+  <ol>
+    <li><b>Erst die festen Ausgaben.</b> Miete, Versicherungen, Rücklagen, Rechnungen und das tägliche Leben kommen zuerst.
+    Nur was danach wirklich übrig ist, kommt überhaupt infrage.</li>
+    <li><b>Nur Geld, das du verlieren kannst.</b> Frage dich ehrlich: Wenn dieser Betrag weg ist, ändert sich an meinem Leben etwas?
+    Wenn ja, ist er zu hoch.</li>
+    <li><b>Einen festen Zeitraum wählen.</b> Die meisten legen das Budget pro Monat fest. Was im Monat nicht aufgebraucht ist,
+    wird nicht auf den nächsten Monat „gutgeschrieben“ und schon gar nicht aufgestockt.</li>
+    <li><b>Aufschreiben.</b> Ein Budget, das nur im Kopf existiert, wird in der Praxis verschoben. Schreib die Zahl und das Datum auf.</li>
+    <li><b>Getrennt halten.</b> Am besten liegt das Wettbudget auf einem eigenen Konto oder in einer eigenen Rubrik. So siehst du jederzeit, was verbraucht ist.</li>
+  </ol>
+  <p class="wissen-note">Wir nennen hier bewusst keinen Betrag und keinen Prozentsatz. Das richtige Budget hängt allein von deiner Lage ab.</p>
+
+  <h2><span class="num">03</span>Was du nicht tun solltest</h2>
+  <ul>
+    <li><b>Verluste zurückholen.</b> Wer nach Verlusten mehr einsetzt, um sie auszugleichen, vergrößert das Risiko. Das Budget ist keine Schuld, die abgetragen werden muss.</li>
+    <li><b>Nachschießen.</b> Ist das Monatsbudget aufgebraucht, ist Schluss bis zum nächsten Monat.
+    Ein Nachschuss „nur noch dieses eine Mal“ ist das häufigste Warnzeichen für Kontrollverlust.</li>
+    <li><b>Mit geliehenem Geld wetten.</b> Kredite, Überziehung oder Geld von Freunden gehören nie in ein Wettbudget.</li>
+    <li><b>Gewinne automatisch wieder einsetzen.</b> Entscheide vorher, was mit Gewinnen passiert, sonst wird das Budget unbemerkt immer größer.</li>
+  </ul>
+
+  <h2><span class="num">04</span>Gesetzliche Grenzen helfen dir dabei</h2>
+  <p>Bei lizenzierten Anbietern in Deutschland gilt grundsätzlich ein <b>anbieterübergreifendes monatliches Einzahlungslimit</b>
+  (§ 6c Glücksspielstaatsvertrag 2021). Du musst bei der Registrierung ein eigenes Limit festlegen, und das gesetzliche
+  Höchstmaß liegt grundsätzlich bei 1.000 € im Monat. Dein eigenes Budget darf und sollte deutlich darunter liegen,
+  wenn es zu deiner Lage passt. Wer sich selbst schützen will, kann sich außerdem im Sperrsystem OASIS
+  sperren lassen. Das Limit ist eine Obergrenze des Gesetzgebers, keine Empfehlung, wie viel du einsetzen solltest.</p>
+
+  <h2><span class="num">05</span>Wann du das Budget überdenken solltest</h2>
+  <p>Wenn du das Budget öfter überschreitest, Verluste vor anderen verheimlichst, dich beim Wetten
+  getrieben fühlst oder an Geld für Wichtiges sparst, ist das ein Signal, eine Pause einzulegen oder dir Hilfe zu holen.
+  Anlaufstellen sind zum Beispiel <a href="https://www.check-dein-spiel.de" target="_blank" rel="noopener">check-dein-spiel.de</a>
+  und die kostenlose Telefonberatung der BZgA unter 0800 1 37 27 00.</p>
+
+  <h2><span class="num">06</span>Was Sportwetten Radar daraus macht</h2>
+  <p>Wir vermitteln keine Wetten und geben keine Einsatzempfehlung. Wir zeigen im
+  <a href="index.html#trackrecord">Trackrecord</a> alle Ergebnisse, auch die schwachen Phasen, damit du ehrlich einschätzen kannst,
+  was Live-Wetten mit sich bringen. Vergangene Ergebnisse sind kein Versprechen für die Zukunft. Wetten kann Geld kosten.
+  Setze nie mehr, als du bereit bist zu verlieren. Ab 18. Hilfe bei Spielproblemen:
+  <a href="https://www.check-dein-spiel.de" target="_blank" rel="noopener">check-dein-spiel.de</a>.</p>
+""", "2026-12-01"),
 ]
 
 
@@ -885,7 +942,7 @@ WISSEN_KAT = [
     ("live", "Live-Wetten verstehen", "Wie Live-Wetten und Über/Unter funktionieren und was Spieldaten verraten.",
      ["live-wetten-ueber-unter.html", "ueber-1-5-tore.html", "tore-zweite-halbzeit.html", "lohnen-sich-live-wetten.html", "live-wetten-analyse.html"]),
     ("risiko", "Risiko & Verantwortung", "Verlustserien, Einsatz und der verantwortungsvolle Umgang mit Sportwetten.",
-     ["verlustserien.html"]),
+     ["verlustserien.html", "budget-sportwetten-festlegen.html"]),
     ("serioes", "Seriosität & Telegram", "Woran du seriöse Angebote erkennst und wie Wett-Analysen auf Telegram funktionieren.",
      ["seriose-tippgeber-erkennen.html", "sportwetten-telegram.html"]),
     ("ergebnisse", "Monatsberichte", "Alle Ergebnisse, auch die schwachen, dauerhaft einsehbar.",
