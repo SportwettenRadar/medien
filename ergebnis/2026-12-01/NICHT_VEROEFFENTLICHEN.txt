@@ -1,0 +1,6 @@
+NICHT VERÖFFENTLICHEN (Stand 01.12.2026)
+
+Diese Dateien sind nicht freigegeben und nicht in Metricool eingeplant.
+- signale.json enthält für den 30.11. keine Live- und Einzelspiel-Einträge, obwohl ergebnisse.json Einzelspiele 3 von 5 meldet.
+- monat/k2.png läuft unten über.
+Vor einer Veröffentlichung neu erzeugen.
