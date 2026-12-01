@@ -361,7 +361,7 @@ WISSEN = [
 
   <h2><span class="num">03</span>Einsatz und Verlustserien</h2>
   <p>Nach einer Serie ist die Versuchung groß, den Einsatz zu erhöhen, um Verluste „zurückzuholen“.
-  Genau das kann aus einer normalen Serie einen großen Verlust machen. Unsere Jahres-Rendite gilt ohne Progression, also für einen gleichen Einsatz pro Wette. Wir geben keine Einsatzempfehlung: Wie viel du einsetzt, entscheidest du eigenverantwortlich. Ein Modell mit steigenden Einsätzen nach Verlusten (Progression) kann Verluste schneller vergrößern und braucht mehr Kapital. Bei längeren Serien, auch 6 oder 7 Fehlschläge in Folge sind möglich, wächst der Einsatz mit Progression besonders schnell. Setze nur, was du bereit bist zu verlieren.</p>
+  Genau das kann aus einer normalen Serie einen großen Verlust machen. Unsere Jahres-Rendite gilt ohne Progression, also für einen gleichen Einsatz pro Wette. Wir geben keine Einsatzempfehlung: Wie viel du einsetzt, entscheidest du eigenverantwortlich. Ein Modell mit steigenden Einsätzen nach Verlusten (Progression) kann Verluste schneller vergrößern und braucht mehr Kapital. Bei längeren Serien, auch 6 oder 7 Fehlschläge in Folge sind möglich, kann eine Progression Verluste vergrößern. Setze nur, was du bereit bist zu verlieren.</p>
 
   <h2><span class="num">04</span>Wenn es sich nicht mehr gut anfühlt</h2>
   <p>Wenn du merkst, dass du Verlusten hinterherjagst oder mehr setzt als geplant, mach eine Pause.
