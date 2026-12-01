@@ -236,6 +236,29 @@ def abschluss_daten(medien, tag, gruppen):
     return out, warn
 
 
+def luecken(medien, von, bis, notbremse=False):
+    """Datenlücke (Lehre 01.12.2026): ergebnisse.json meldet Einzelspiele/Money Race/Live (ab 01.12.), signale.json hat für den Tag
+    keinen einzigen Eintrag dieser Art -> hart stoppen, statt den Block stillschweigend wegzulassen."""
+    fehl = []
+    try:
+        sig = {(x["datum"], x["art"]) for x in json.load(open(os.path.join(medien, "daten", "signale.json"), encoding="utf-8"))["signale"]}
+        tage = json.load(open(os.path.join(medien, "daten", "ergebnisse.json"), encoding="utf-8")).get("tage", [])
+    except Exception as e:
+        return [f"Lückenprüfung nicht möglich: {e}"]
+    feld = {"live": ("live", "wetten"), "einzel": ("einzelspiele", "tipps"), "moneyrace": ("moneyrace", "tipps")}
+    for z in tage:
+        try: d = dt.date.fromisoformat(z["datum"])
+        except Exception: continue
+        if not (von <= d <= bis): continue
+        for art, (blk, key) in feld.items():
+            if art == "live" and d < LIVE_V3_AB: continue  # bis 30.11. Nachrechnung, keine echten Signale
+            if art == "moneyrace" and notbremse: continue
+            n = (z.get(blk) or {}).get(key) or 0
+            if n > 0 and (z["datum"], art) not in sig:
+                fehl.append(f"Datenlücke {z['datum']}: ergebnisse.json meldet {n} {art}, signale.json hat keinen Eintrag (Bot-Nachtrag prüfen)")
+    return fehl
+
+
 def abschluss_seite(wt, daten, story=False):
     bl = "".join(f'<div class="bk"><div class="bl">{lab}</div><div class="bn"><i>{tr}</i> von {ges}<s>Treffer</s></div>' +
                  (f'<div class="bs">{bas}</div>' if bas else '<div class="bs">&nbsp;</div>') + '</div>' for lab, tr, ges, bas in daten)
@@ -369,6 +392,9 @@ def main():
         if not live and not ein and not mr: man["status"] = "stopp"; man["fehler"].append(f"keine Einträge für {tag}")
         elif any(x["ergebnis"] not in STATUS_OK for x in live + ein + mr): man["status"] = "stopp"; man["fehler"].append("Einträge ohne Ergebnis")
         elif stand[:10] != a.datum: man["status"] = "stopp"; man["fehler"].append(f"signale.json Stand {stand}, erwartet {a.datum}")
+        if man["status"] == "ok":
+            lk = luecken(a.medien, tag, tag, notbremse)
+            if lk: man["status"] = "stopp"; man["fehler"] += lk
         if man["status"] != "ok": json.dump(man, open(os.path.join(a.out, "manifest.json"), "w"), ensure_ascii=False, indent=1); print(json.dumps(man, ensure_ascii=False)); return 3
         lr, er, mrr = [zeile(x) for x in live], [zeile(x) for x in ein], [zeile(x) for x in mr]
         wt = f"{WK[tag.weekday()]} {dm(tag)}"; HW = "Alle Auswertungen im Ergebnis-Kanal. Link in der Bio."
@@ -424,6 +450,8 @@ def main():
         mr_start = min([dt.date.fromisoformat(x["datum"]) for x in sig if x["art"] == "moneyrace"] or [bis + dt.timedelta(days=1)])
         if not (live or ein or mr_all): man["status"] = "stopp"; man["fehler"].append("keine Einträge im Zeitraum")
         if any(x["ergebnis"] not in STATUS_OK for x in live + ein + mr_all): man["status"] = "stopp"; man["fehler"].append("Einträge ohne Ergebnis")
+        lk = luecken(a.medien, von, bis, notbremse)
+        if lk: man["status"] = "stopp"; man["fehler"] += lk
         if man["status"] != "ok": json.dump(man, open(os.path.join(a.out, "manifest.json"), "w"), ensure_ascii=False, indent=1); print(json.dumps(man, ensure_ascii=False)); return 3
         cls = "" if a.modus == "woche" else "m"
         testwm = bool(live) and von < LIVE_V3_AB
