@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-01T08:10:05+01:00",
+ "stand": "2026-12-01T10:35:25+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -9017,6 +9017,61 @@
    "gast": "Gimnasia L.P.",
    "markt": "Über 0,5 Tore",
    "quote": 1.33,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-11-30-001",
+   "datum": "2026-11-30",
+   "art": "einzel",
+   "heim": "Göztepe",
+   "gast": "Trabzonspor",
+   "markt": "X2",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-11-30-002",
+   "datum": "2026-11-30",
+   "art": "einzel",
+   "heim": "Korona Kielce",
+   "gast": "Cracovia Krakow",
+   "markt": "1X",
+   "quote": 1.36,
+   "ergebnis": "verloren",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-11-30-003",
+   "datum": "2026-11-30",
+   "art": "einzel",
+   "heim": "Academica",
+   "gast": "Torreense",
+   "markt": "X2",
+   "quote": 1.44,
+   "ergebnis": "gewonnen",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-11-30-004",
+   "datum": "2026-11-30",
+   "art": "einzel",
+   "heim": "Catanzaro",
+   "gast": "Avellino",
+   "markt": "Heim trifft",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-11-30-005",
+   "datum": "2026-11-30",
+   "art": "einzel",
+   "heim": "Espanyol",
+   "gast": "Getafe",
+   "markt": "Heim trifft",
+   "quote": 1.25,
    "ergebnis": "verloren",
    "endstand": "0:0"
   },
