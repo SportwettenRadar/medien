@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-11-30T08:10:00+01:00",
+ "stand": "2026-12-01T08:10:02+01:00",
  "tage": [
   {
    "datum": "2026-09-01",
@@ -2057,6 +2057,45 @@
     "rendite": -1.0,
     "gewinn": -5.4
    }
+  },
+  {
+   "datum": "2026-11-30",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 3
+   },
+   "moneyrace": {
+    "basis": "betriebstag",
+    "tipps": 6,
+    "treffer": 3,
+    "quote": 1.28,
+    "verlustserie": 2,
+    "abgebrochen": 0,
+    "serien": {
+     "gestartet": 3,
+     "beendet_step1": 1,
+     "beendet_step2": 1,
+     "beendet_step3_4": 1,
+     "beendet_ab5": 0,
+     "erreicht5": 0,
+     "erreicht10": 0,
+     "erreicht15": 0,
+     "erreicht20": 0
+    }
+   },
+   "seitStart": {
+    "wetten": 262,
+    "treffer": 152,
+    "rendite": 7.8,
+    "gewinn": 20.6
+   }
   }
  ],
  "wochen": [
@@ -2411,6 +2450,45 @@
     "tipps": 141,
     "treffer": 111
    }
+  },
+  {
+   "monat": "2026-11",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 133,
+    "treffer": 74,
+    "rendite": 2.6,
+    "gewinn": 3.4,
+    "quote": 1.84,
+    "verlustserie": 6,
+    "rueckgang": -6.1,
+    "besterTag": 4.6,
+    "schlechtesterTag": -3.4
+   },
+   "einzelspiele": {
+    "tipps": 112,
+    "treffer": 78
+   },
+   "moneyrace": {
+    "basis": "betriebstag",
+    "tipps": 203,
+    "treffer": 153,
+    "quote": 1.29,
+    "verlustserie": 3,
+    "abgebrochen": 0,
+    "serien": {
+     "gestartet": 50,
+     "beendet_step1": 12,
+     "beendet_step2": 9,
+     "beendet_step3_4": 12,
+     "beendet_ab5": 17,
+     "erreicht5": 12,
+     "erreicht10": 3,
+     "erreicht15": 1,
+     "erreicht20": 0
+    },
+    "ab": "2026-11-20"
+   }
   }
  ],
  "jahre": [
@@ -2418,9 +2496,9 @@
    "jahr": 2026,
    "basis": "betriebstag",
    "ab": "2026-11-20",
-   "bis": "2026-11-29",
-   "tipps": 197,
-   "treffer": 150,
+   "bis": "2026-11-30",
+   "tipps": 203,
+   "treffer": 153,
    "quote": 1.29,
    "verlustserie": 3,
    "abgebrochen": 0
