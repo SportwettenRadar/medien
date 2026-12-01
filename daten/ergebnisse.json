@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-01T08:10:02+01:00",
+ "stand": "2026-12-01T08:33:25+01:00",
  "tage": [
   {
    "datum": "2026-09-01",
@@ -26,63 +26,60 @@
    "datum": "2026-09-02",
    "rueckrechnung": true,
    "live": {
-    "wetten": 3,
-    "treffer": 3,
-    "rendite": 57.2,
-    "gewinn": 1.7,
-    "quote": 1.57
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    },
    "einzelspiele": {
     "tipps": 0,
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 3,
-    "treffer": 3,
-    "rendite": 57.2,
-    "gewinn": 1.7
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
    "datum": "2026-09-03",
    "rueckrechnung": true,
    "live": {
-    "wetten": 3,
-    "treffer": 2,
-    "rendite": 3.3,
-    "gewinn": 0.1,
-    "quote": 1.6
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    },
    "einzelspiele": {
     "tipps": 0,
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 6,
-    "treffer": 5,
-    "rendite": 30.3,
-    "gewinn": 1.8
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
    "datum": "2026-09-04",
    "rueckrechnung": true,
    "live": {
-    "wetten": 3,
-    "treffer": 3,
-    "rendite": 57.4,
-    "gewinn": 1.7,
-    "quote": 1.57
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    },
    "einzelspiele": {
     "tipps": 0,
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 9,
-    "treffer": 8,
-    "rendite": 39.3,
-    "gewinn": 3.5
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
@@ -99,52 +96,50 @@
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 9,
-    "treffer": 8,
-    "rendite": 39.3,
-    "gewinn": 3.5
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
    "datum": "2026-09-06",
    "rueckrechnung": true,
    "live": {
-    "wetten": 14,
-    "treffer": 7,
-    "rendite": -19.0,
-    "gewinn": -2.7,
-    "quote": 1.62
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    },
    "einzelspiele": {
     "tipps": 0,
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 23,
-    "treffer": 15,
-    "rendite": 3.8,
-    "gewinn": 0.9
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
    "datum": "2026-09-07",
    "rueckrechnung": true,
    "live": {
-    "wetten": 7,
-    "treffer": 7,
-    "rendite": 59.2,
-    "gewinn": 4.1,
-    "quote": 1.59
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    },
    "einzelspiele": {
     "tipps": 0,
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 30,
-    "treffer": 22,
-    "rendite": 16.7,
-    "gewinn": 5.0
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
@@ -161,31 +156,30 @@
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 30,
-    "treffer": 22,
-    "rendite": 16.7,
-    "gewinn": 5.0
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
    "datum": "2026-09-09",
    "rueckrechnung": true,
    "live": {
-    "wetten": 4,
-    "treffer": 2,
-    "rendite": -21.4,
-    "gewinn": -0.9,
-    "quote": 1.58
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    },
    "einzelspiele": {
     "tipps": 0,
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 34,
-    "treffer": 24,
-    "rendite": 12.3,
-    "gewinn": 4.2
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
@@ -202,73 +196,70 @@
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 34,
-    "treffer": 24,
-    "rendite": 12.3,
-    "gewinn": 4.2
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
    "datum": "2026-09-11",
    "rueckrechnung": true,
    "live": {
-    "wetten": 7,
-    "treffer": 6,
-    "rendite": 35.2,
-    "gewinn": 2.5,
-    "quote": 1.58
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    },
    "einzelspiele": {
     "tipps": 0,
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 41,
-    "treffer": 30,
-    "rendite": 16.2,
-    "gewinn": 6.6
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
    "datum": "2026-09-12",
    "rueckrechnung": true,
    "live": {
-    "wetten": 11,
-    "treffer": 8,
-    "rendite": 18.2,
-    "gewinn": 2.0,
-    "quote": 1.62
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    },
    "einzelspiele": {
     "tipps": 0,
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 52,
-    "treffer": 38,
-    "rendite": 16.6,
-    "gewinn": 8.6
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
    "datum": "2026-09-13",
    "rueckrechnung": true,
    "live": {
-    "wetten": 12,
-    "treffer": 6,
-    "rendite": -19.0,
-    "gewinn": -2.3,
-    "quote": 1.61
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    },
    "einzelspiele": {
     "tipps": 0,
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 64,
-    "treffer": 44,
-    "rendite": 9.9,
-    "gewinn": 6.4
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
@@ -285,52 +276,50 @@
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 64,
-    "treffer": 44,
-    "rendite": 9.9,
-    "gewinn": 6.4
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
    "datum": "2026-09-15",
    "rueckrechnung": true,
    "live": {
-    "wetten": 1,
+    "wetten": 0,
     "treffer": 0,
-    "rendite": -100.0,
-    "gewinn": -1.0,
-    "quote": 1.61
+    "rendite": 0.0,
+    "gewinn": 0.0
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 3
    },
    "seitStart": {
-    "wetten": 65,
-    "treffer": 44,
-    "rendite": 8.2,
-    "gewinn": 5.4
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
    "datum": "2026-09-16",
    "rueckrechnung": true,
    "live": {
-    "wetten": 1,
-    "treffer": 1,
-    "rendite": 60.0,
-    "gewinn": 0.6,
-    "quote": 1.6
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    },
    "einzelspiele": {
     "tipps": 4,
     "treffer": 2
    },
    "seitStart": {
-    "wetten": 66,
-    "treffer": 45,
-    "rendite": 9.0,
-    "gewinn": 6.0
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
@@ -347,73 +336,73 @@
     "treffer": 5
    },
    "seitStart": {
-    "wetten": 66,
-    "treffer": 45,
-    "rendite": 9.0,
-    "gewinn": 6.0
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    }
   },
   {
    "datum": "2026-09-18",
    "rueckrechnung": true,
    "live": {
-    "wetten": 6,
-    "treffer": 4,
-    "rendite": 5.3,
-    "gewinn": 0.3,
-    "quote": 1.58
+    "wetten": 1,
+    "treffer": 0,
+    "rendite": -100.0,
+    "gewinn": -1.0,
+    "quote": 1.98
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 4
    },
    "seitStart": {
-    "wetten": 72,
-    "treffer": 49,
-    "rendite": 8.7,
-    "gewinn": 6.3
+    "wetten": 1,
+    "treffer": 0,
+    "rendite": -100.0,
+    "gewinn": -1.0
    }
   },
   {
    "datum": "2026-09-19",
    "rueckrechnung": true,
    "live": {
-    "wetten": 18,
-    "treffer": 13,
-    "rendite": 14.5,
-    "gewinn": 2.6,
-    "quote": 1.58
+    "wetten": 6,
+    "treffer": 5,
+    "rendite": 57.0,
+    "gewinn": 3.4,
+    "quote": 1.89
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 5
    },
    "seitStart": {
-    "wetten": 90,
-    "treffer": 62,
-    "rendite": 9.9,
-    "gewinn": 8.9
+    "wetten": 7,
+    "treffer": 5,
+    "rendite": 34.6,
+    "gewinn": 2.4
    }
   },
   {
    "datum": "2026-09-20",
    "rueckrechnung": true,
    "live": {
-    "wetten": 12,
-    "treffer": 9,
-    "rendite": 20.9,
-    "gewinn": 2.5,
-    "quote": 1.61
+    "wetten": 5,
+    "treffer": 3,
+    "rendite": 12.6,
+    "gewinn": 0.6,
+    "quote": 1.86
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 2
    },
    "seitStart": {
-    "wetten": 102,
-    "treffer": 71,
-    "rendite": 11.2,
-    "gewinn": 11.4
+    "wetten": 12,
+    "treffer": 8,
+    "rendite": 25.4,
+    "gewinn": 3.0
    }
   },
   {
@@ -430,10 +419,10 @@
     "treffer": 3
    },
    "seitStart": {
-    "wetten": 102,
-    "treffer": 71,
-    "rendite": 11.2,
-    "gewinn": 11.4
+    "wetten": 12,
+    "treffer": 8,
+    "rendite": 25.4,
+    "gewinn": 3.0
    }
   },
   {
@@ -450,30 +439,31 @@
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 102,
-    "treffer": 71,
-    "rendite": 11.2,
-    "gewinn": 11.4
+    "wetten": 12,
+    "treffer": 8,
+    "rendite": 25.4,
+    "gewinn": 3.0
    }
   },
   {
    "datum": "2026-09-23",
    "rueckrechnung": true,
    "live": {
-    "wetten": 0,
-    "treffer": 0,
-    "rendite": 0.0,
-    "gewinn": 0.0
+    "wetten": 1,
+    "treffer": 1,
+    "rendite": 83.0,
+    "gewinn": 0.8,
+    "quote": 1.83
    },
    "einzelspiele": {
     "tipps": 0,
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 102,
-    "treffer": 71,
-    "rendite": 11.2,
-    "gewinn": 11.4
+    "wetten": 13,
+    "treffer": 9,
+    "rendite": 29.8,
+    "gewinn": 3.9
    }
   },
   {
@@ -490,10 +480,10 @@
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 102,
-    "treffer": 71,
-    "rendite": 11.2,
-    "gewinn": 11.4
+    "wetten": 13,
+    "treffer": 9,
+    "rendite": 29.8,
+    "gewinn": 3.9
    }
   },
   {
@@ -501,61 +491,62 @@
    "rueckrechnung": true,
    "live": {
     "wetten": 1,
-    "treffer": 1,
-    "rendite": 67.5,
-    "gewinn": 0.7,
-    "quote": 1.68
+    "treffer": 0,
+    "rendite": -100.0,
+    "gewinn": -1.0,
+    "quote": 1.83
    },
    "einzelspiele": {
     "tipps": 2,
     "treffer": 2
    },
    "seitStart": {
-    "wetten": 103,
-    "treffer": 72,
-    "rendite": 11.7,
-    "gewinn": 12.1
+    "wetten": 14,
+    "treffer": 9,
+    "rendite": 20.6,
+    "gewinn": 2.9
    }
   },
   {
    "datum": "2026-09-26",
    "rueckrechnung": true,
    "live": {
-    "wetten": 1,
-    "treffer": 1,
-    "rendite": 60.0,
-    "gewinn": 0.6,
-    "quote": 1.6
+    "wetten": 2,
+    "treffer": 0,
+    "rendite": -100.0,
+    "gewinn": -2.0,
+    "quote": 1.81
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 4
    },
    "seitStart": {
-    "wetten": 104,
-    "treffer": 73,
-    "rendite": 12.2,
-    "gewinn": 12.7
+    "wetten": 16,
+    "treffer": 9,
+    "rendite": 5.5,
+    "gewinn": 0.9
    }
   },
   {
    "datum": "2026-09-27",
    "rueckrechnung": true,
    "live": {
-    "wetten": 0,
+    "wetten": 1,
     "treffer": 0,
-    "rendite": 0.0,
-    "gewinn": 0.0
+    "rendite": -100.0,
+    "gewinn": -1.0,
+    "quote": 1.91
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 5
    },
    "seitStart": {
-    "wetten": 104,
-    "treffer": 73,
-    "rendite": 12.2,
-    "gewinn": 12.7
+    "wetten": 17,
+    "treffer": 9,
+    "rendite": -0.7,
+    "gewinn": -0.1
    }
   },
   {
@@ -572,30 +563,31 @@
     "treffer": 3
    },
    "seitStart": {
-    "wetten": 104,
-    "treffer": 73,
-    "rendite": 12.2,
-    "gewinn": 12.7
+    "wetten": 17,
+    "treffer": 9,
+    "rendite": -0.7,
+    "gewinn": -0.1
    }
   },
   {
    "datum": "2026-09-29",
    "rueckrechnung": true,
    "live": {
-    "wetten": 0,
-    "treffer": 0,
-    "rendite": 0.0,
-    "gewinn": 0.0
+    "wetten": 4,
+    "treffer": 1,
+    "rendite": -54.2,
+    "gewinn": -2.2,
+    "quote": 1.88
    },
    "einzelspiele": {
     "tipps": 0,
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 104,
-    "treffer": 73,
-    "rendite": 12.2,
-    "gewinn": 12.7
+    "wetten": 21,
+    "treffer": 10,
+    "rendite": -10.9,
+    "gewinn": -2.3
    }
   },
   {
@@ -612,10 +604,10 @@
     "treffer": 1
    },
    "seitStart": {
-    "wetten": 104,
-    "treffer": 73,
-    "rendite": 12.2,
-    "gewinn": 12.7
+    "wetten": 21,
+    "treffer": 10,
+    "rendite": -10.9,
+    "gewinn": -2.3
    }
   },
   {
@@ -632,10 +624,10 @@
     "treffer": 2
    },
    "seitStart": {
-    "wetten": 104,
-    "treffer": 73,
-    "rendite": 12.2,
-    "gewinn": 12.7
+    "wetten": 21,
+    "treffer": 10,
+    "rendite": -10.9,
+    "gewinn": -2.3
    }
   },
   {
@@ -652,10 +644,10 @@
     "treffer": 2
    },
    "seitStart": {
-    "wetten": 104,
-    "treffer": 73,
-    "rendite": 12.2,
-    "gewinn": 12.7
+    "wetten": 21,
+    "treffer": 10,
+    "rendite": -10.9,
+    "gewinn": -2.3
    }
   },
   {
@@ -664,19 +656,19 @@
    "live": {
     "wetten": 2,
     "treffer": 2,
-    "rendite": 57.5,
-    "gewinn": 1.2,
-    "quote": 1.58
+    "rendite": 92.5,
+    "gewinn": 1.8,
+    "quote": 1.92
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 4
    },
    "seitStart": {
-    "wetten": 106,
-    "treffer": 75,
-    "rendite": 13.0,
-    "gewinn": 13.8
+    "wetten": 23,
+    "treffer": 12,
+    "rendite": -1.9,
+    "gewinn": -0.4
    }
   },
   {
@@ -693,50 +685,52 @@
     "treffer": 5
    },
    "seitStart": {
-    "wetten": 106,
-    "treffer": 75,
-    "rendite": 13.0,
-    "gewinn": 13.8
+    "wetten": 23,
+    "treffer": 12,
+    "rendite": -1.9,
+    "gewinn": -0.4
    }
   },
   {
    "datum": "2026-10-05",
    "rueckrechnung": true,
    "live": {
-    "wetten": 0,
-    "treffer": 0,
-    "rendite": 0.0,
-    "gewinn": 0.0
+    "wetten": 3,
+    "treffer": 1,
+    "rendite": -34.0,
+    "gewinn": -1.0,
+    "quote": 1.92
    },
    "einzelspiele": {
     "tipps": 0,
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 106,
-    "treffer": 75,
-    "rendite": 13.0,
-    "gewinn": 13.8
+    "wetten": 26,
+    "treffer": 13,
+    "rendite": -5.6,
+    "gewinn": -1.5
    }
   },
   {
    "datum": "2026-10-06",
    "rueckrechnung": true,
    "live": {
-    "wetten": 0,
+    "wetten": 1,
     "treffer": 0,
-    "rendite": 0.0,
-    "gewinn": 0.0
+    "rendite": -100.0,
+    "gewinn": -1.0,
+    "quote": 1.98
    },
    "einzelspiele": {
     "tipps": 2,
     "treffer": 1
    },
    "seitStart": {
-    "wetten": 106,
-    "treffer": 75,
-    "rendite": 13.0,
-    "gewinn": 13.8
+    "wetten": 27,
+    "treffer": 13,
+    "rendite": -9.1,
+    "gewinn": -2.5
    }
   },
   {
@@ -753,10 +747,10 @@
     "treffer": 5
    },
    "seitStart": {
-    "wetten": 106,
-    "treffer": 75,
-    "rendite": 13.0,
-    "gewinn": 13.8
+    "wetten": 27,
+    "treffer": 13,
+    "rendite": -9.1,
+    "gewinn": -2.5
    }
   },
   {
@@ -773,42 +767,504 @@
     "treffer": 4
    },
    "seitStart": {
-    "wetten": 106,
-    "treffer": 75,
-    "rendite": 13.0,
-    "gewinn": 13.8
+    "wetten": 27,
+    "treffer": 13,
+    "rendite": -9.1,
+    "gewinn": -2.5
    }
   },
   {
    "datum": "2026-10-09",
    "rueckrechnung": true,
    "live": {
-    "wetten": 8,
-    "treffer": 4,
-    "rendite": -21.3,
-    "gewinn": -1.7,
-    "quote": 1.57
+    "wetten": 2,
+    "treffer": 2,
+    "rendite": 82.5,
+    "gewinn": 1.6,
+    "quote": 1.82
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 4
    },
    "seitStart": {
-    "wetten": 114,
-    "treffer": 79,
-    "rendite": 10.6,
-    "gewinn": 12.1
+    "wetten": 29,
+    "treffer": 15,
+    "rendite": -2.8,
+    "gewinn": -0.8
    }
   },
   {
    "datum": "2026-10-10",
    "rueckrechnung": true,
    "live": {
-    "wetten": 18,
-    "treffer": 13,
-    "rendite": 13.8,
+    "wetten": 7,
+    "treffer": 5,
+    "rendite": 37.0,
+    "gewinn": 2.6,
+    "quote": 1.91
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 4
+   },
+   "seitStart": {
+    "wetten": 36,
+    "treffer": 20,
+    "rendite": 4.9,
+    "gewinn": 1.8
+   }
+  },
+  {
+   "datum": "2026-10-11",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 9,
+    "treffer": 7,
+    "rendite": 46.1,
+    "gewinn": 4.2,
+    "quote": 1.88
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 4
+   },
+   "seitStart": {
+    "wetten": 45,
+    "treffer": 27,
+    "rendite": 13.2,
+    "gewinn": 5.9
+   }
+  },
+  {
+   "datum": "2026-10-12",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 3,
+    "treffer": 1,
+    "rendite": -36.7,
+    "gewinn": -1.1,
+    "quote": 1.83
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 5
+   },
+   "seitStart": {
+    "wetten": 48,
+    "treffer": 28,
+    "rendite": 10.1,
+    "gewinn": 4.8
+   }
+  },
+  {
+   "datum": "2026-10-13",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 3,
+    "treffer": 2,
+    "rendite": 24.0,
+    "gewinn": 0.7,
+    "quote": 1.84
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 1
+   },
+   "seitStart": {
+    "wetten": 51,
+    "treffer": 30,
+    "rendite": 10.9,
+    "gewinn": 5.5
+   }
+  },
+  {
+   "datum": "2026-10-14",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 2,
+    "treffer": 0,
+    "rendite": -100.0,
+    "gewinn": -2.0,
+    "quote": 1.91
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 4
+   },
+   "seitStart": {
+    "wetten": 53,
+    "treffer": 30,
+    "rendite": 6.7,
+    "gewinn": 3.5
+   }
+  },
+  {
+   "datum": "2026-10-15",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 4,
+    "treffer": 4,
+    "rendite": 85.5,
+    "gewinn": 3.4,
+    "quote": 1.85
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 5
+   },
+   "seitStart": {
+    "wetten": 57,
+    "treffer": 34,
+    "rendite": 12.2,
+    "gewinn": 7.0
+   }
+  },
+  {
+   "datum": "2026-10-16",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 2,
+    "treffer": 1,
+    "rendite": -4.5,
+    "gewinn": -0.1,
+    "quote": 1.84
+   },
+   "einzelspiele": {
+    "tipps": 4,
+    "treffer": 3
+   },
+   "seitStart": {
+    "wetten": 59,
+    "treffer": 35,
+    "rendite": 11.7,
+    "gewinn": 6.9
+   }
+  },
+  {
+   "datum": "2026-10-17",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 14,
+    "treffer": 11,
+    "rendite": 46.8,
+    "gewinn": 6.5,
+    "quote": 1.86
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 5
+   },
+   "seitStart": {
+    "wetten": 73,
+    "treffer": 46,
+    "rendite": 18.4,
+    "gewinn": 13.4
+   }
+  },
+  {
+   "datum": "2026-10-18",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 7,
+    "treffer": 3,
+    "rendite": -21.0,
+    "gewinn": -1.5,
+    "quote": 1.87
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 4
+   },
+   "seitStart": {
+    "wetten": 80,
+    "treffer": 49,
+    "rendite": 15.0,
+    "gewinn": 12.0
+   }
+  },
+  {
+   "datum": "2026-10-19",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 3,
+    "treffer": 1,
+    "rendite": -35.7,
+    "gewinn": -1.1,
+    "quote": 1.84
+   },
+   "einzelspiele": {
+    "tipps": 4,
+    "treffer": 4
+   },
+   "seitStart": {
+    "wetten": 83,
+    "treffer": 50,
+    "rendite": 13.1,
+    "gewinn": 10.9
+   }
+  },
+  {
+   "datum": "2026-10-20",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 4,
+    "treffer": 1,
+    "rendite": -54.2,
+    "gewinn": -2.2,
+    "quote": 1.84
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 5
+   },
+   "seitStart": {
+    "wetten": 87,
+    "treffer": 51,
+    "rendite": 10.0,
+    "gewinn": 8.7
+   }
+  },
+  {
+   "datum": "2026-10-21",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 3,
+    "treffer": 2,
+    "rendite": 23.7,
+    "gewinn": 0.7,
+    "quote": 1.82
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 4
+   },
+   "seitStart": {
+    "wetten": 90,
+    "treffer": 53,
+    "rendite": 10.5,
+    "gewinn": 9.4
+   }
+  },
+  {
+   "datum": "2026-10-22",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 1,
+    "treffer": 1,
+    "rendite": 91.0,
+    "gewinn": 0.9,
+    "quote": 1.91
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 5
+   },
+   "seitStart": {
+    "wetten": 91,
+    "treffer": 54,
+    "rendite": 11.4,
+    "gewinn": 10.3
+   }
+  },
+  {
+   "datum": "2026-10-23",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 3,
+    "treffer": 1,
+    "rendite": -39.0,
+    "gewinn": -1.2,
+    "quote": 1.86
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 3
+   },
+   "seitStart": {
+    "wetten": 94,
+    "treffer": 55,
+    "rendite": 9.8,
+    "gewinn": 9.2
+   }
+  },
+  {
+   "datum": "2026-10-24",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 11,
+    "treffer": 4,
+    "rendite": -32.7,
+    "gewinn": -3.6,
+    "quote": 1.85
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 2
+   },
+   "seitStart": {
+    "wetten": 105,
+    "treffer": 59,
+    "rendite": 5.3,
+    "gewinn": 5.6
+   }
+  },
+  {
+   "datum": "2026-10-25",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 5,
+    "treffer": 4,
+    "rendite": 49.6,
     "gewinn": 2.5,
-    "quote": 1.57
+    "quote": 1.86
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 4
+   },
+   "seitStart": {
+    "wetten": 110,
+    "treffer": 63,
+    "rendite": 7.3,
+    "gewinn": 8.1
+   }
+  },
+  {
+   "datum": "2026-10-26",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 1,
+    "treffer": 1,
+    "rendite": 83.0,
+    "gewinn": 0.8,
+    "quote": 1.83
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 4
+   },
+   "seitStart": {
+    "wetten": 111,
+    "treffer": 64,
+    "rendite": 8.0,
+    "gewinn": 8.9
+   }
+  },
+  {
+   "datum": "2026-10-27",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 4,
+    "treffer": 4,
+    "rendite": 86.0,
+    "gewinn": 3.4,
+    "quote": 1.86
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 3
+   },
+   "seitStart": {
+    "wetten": 115,
+    "treffer": 68,
+    "rendite": 10.7,
+    "gewinn": 12.3
+   }
+  },
+  {
+   "datum": "2026-10-28",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 3,
+    "treffer": 2,
+    "rendite": 27.7,
+    "gewinn": 0.8,
+    "quote": 1.86
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 4
+   },
+   "seitStart": {
+    "wetten": 118,
+    "treffer": 70,
+    "rendite": 11.1,
+    "gewinn": 13.2
+   }
+  },
+  {
+   "datum": "2026-10-29",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 1,
+    "treffer": 0,
+    "rendite": -100.0,
+    "gewinn": -1.0,
+    "quote": 1.83
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 5
+   },
+   "seitStart": {
+    "wetten": 119,
+    "treffer": 70,
+    "rendite": 10.2,
+    "gewinn": 12.2
+   }
+  },
+  {
+   "datum": "2026-10-30",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 2,
+    "treffer": 1,
+    "rendite": -2.5,
+    "gewinn": -0.1,
+    "quote": 1.85
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 3
+   },
+   "seitStart": {
+    "wetten": 121,
+    "treffer": 71,
+    "rendite": 10.0,
+    "gewinn": 12.1
+   }
+  },
+  {
+   "datum": "2026-10-31",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 8,
+    "treffer": 7,
+    "rendite": 62.6,
+    "gewinn": 5.0,
+    "quote": 1.87
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 3
+   },
+   "seitStart": {
+    "wetten": 129,
+    "treffer": 78,
+    "rendite": 13.3,
+    "gewinn": 17.1
+   }
+  },
+  {
+   "datum": "2026-11-01",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 3,
+    "treffer": 1,
+    "rendite": -36.7,
+    "gewinn": -1.1,
+    "quote": 1.84
    },
    "einzelspiele": {
     "tipps": 5,
@@ -816,665 +1272,182 @@
    },
    "seitStart": {
     "wetten": 132,
-    "treffer": 92,
-    "rendite": 11.1,
-    "gewinn": 14.6
-   }
-  },
-  {
-   "datum": "2026-10-11",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 16,
-    "treffer": 12,
-    "rendite": 17.4,
-    "gewinn": 2.8,
-    "quote": 1.56
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 4
-   },
-   "seitStart": {
-    "wetten": 148,
-    "treffer": 104,
-    "rendite": 11.8,
-    "gewinn": 17.4
-   }
-  },
-  {
-   "datum": "2026-10-12",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 1,
-    "treffer": 0,
-    "rendite": -100.0,
-    "gewinn": -1.0,
-    "quote": 1.67
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 5
-   },
-   "seitStart": {
-    "wetten": 149,
-    "treffer": 104,
-    "rendite": 11.0,
-    "gewinn": 16.4
-   }
-  },
-  {
-   "datum": "2026-10-13",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 8,
-    "treffer": 7,
-    "rendite": 38.5,
-    "gewinn": 3.1,
-    "quote": 1.58
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 1
-   },
-   "seitStart": {
-    "wetten": 157,
-    "treffer": 111,
-    "rendite": 12.4,
-    "gewinn": 19.5
-   }
-  },
-  {
-   "datum": "2026-10-14",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 2,
-    "treffer": 0,
-    "rendite": -100.0,
-    "gewinn": -2.0,
-    "quote": 1.61
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 4
-   },
-   "seitStart": {
-    "wetten": 159,
-    "treffer": 111,
-    "rendite": 11.0,
-    "gewinn": 17.5
-   }
-  },
-  {
-   "datum": "2026-10-15",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 13,
-    "treffer": 8,
-    "rendite": -1.9,
-    "gewinn": -0.2,
-    "quote": 1.6
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 5
-   },
-   "seitStart": {
-    "wetten": 172,
-    "treffer": 119,
-    "rendite": 10.0,
-    "gewinn": 17.2
-   }
-  },
-  {
-   "datum": "2026-10-16",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 10,
-    "treffer": 7,
-    "rendite": 10.4,
-    "gewinn": 1.0,
-    "quote": 1.57
-   },
-   "einzelspiele": {
-    "tipps": 4,
-    "treffer": 3
-   },
-   "seitStart": {
-    "wetten": 182,
-    "treffer": 126,
-    "rendite": 10.0,
-    "gewinn": 18.3
-   }
-  },
-  {
-   "datum": "2026-10-17",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 26,
-    "treffer": 14,
-    "rendite": -14.7,
-    "gewinn": -3.8,
-    "quote": 1.58
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 5
-   },
-   "seitStart": {
-    "wetten": 208,
-    "treffer": 140,
-    "rendite": 6.9,
-    "gewinn": 14.5
-   }
-  },
-  {
-   "datum": "2026-10-18",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 15,
-    "treffer": 6,
-    "rendite": -36.7,
-    "gewinn": -5.5,
-    "quote": 1.57
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 4
-   },
-   "seitStart": {
-    "wetten": 223,
-    "treffer": 146,
-    "rendite": 4.0,
-    "gewinn": 9.0
-   }
-  },
-  {
-   "datum": "2026-10-19",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 5,
-    "treffer": 3,
-    "rendite": -6.6,
-    "gewinn": -0.3,
-    "quote": 1.58
-   },
-   "einzelspiele": {
-    "tipps": 4,
-    "treffer": 4
-   },
-   "seitStart": {
-    "wetten": 228,
-    "treffer": 149,
-    "rendite": 3.8,
-    "gewinn": 8.6
-   }
-  },
-  {
-   "datum": "2026-10-20",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 4,
-    "treffer": 3,
-    "rendite": 16.8,
-    "gewinn": 0.7,
-    "quote": 1.56
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 5
-   },
-   "seitStart": {
-    "wetten": 232,
-    "treffer": 152,
-    "rendite": 4.0,
-    "gewinn": 9.3
-   }
-  },
-  {
-   "datum": "2026-10-21",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 4,
-    "treffer": 3,
-    "rendite": 19.4,
-    "gewinn": 0.8,
-    "quote": 1.58
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 4
-   },
-   "seitStart": {
-    "wetten": 236,
-    "treffer": 155,
-    "rendite": 4.3,
-    "gewinn": 10.1
-   }
-  },
-  {
-   "datum": "2026-10-22",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 8,
-    "treffer": 6,
-    "rendite": 18.2,
-    "gewinn": 1.5,
-    "quote": 1.57
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 5
-   },
-   "seitStart": {
-    "wetten": 244,
-    "treffer": 161,
-    "rendite": 4.7,
-    "gewinn": 11.5
-   }
-  },
-  {
-   "datum": "2026-10-23",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 7,
-    "treffer": 4,
-    "rendite": -9.8,
-    "gewinn": -0.7,
-    "quote": 1.58
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 3
-   },
-   "seitStart": {
-    "wetten": 251,
-    "treffer": 165,
-    "rendite": 4.3,
-    "gewinn": 10.8
-   }
-  },
-  {
-   "datum": "2026-10-24",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 27,
-    "treffer": 16,
-    "rendite": -7.1,
-    "gewinn": -1.9,
-    "quote": 1.57
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 2
-   },
-   "seitStart": {
-    "wetten": 278,
-    "treffer": 181,
-    "rendite": 3.2,
-    "gewinn": 8.9
-   }
-  },
-  {
-   "datum": "2026-10-25",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 16,
-    "treffer": 12,
-    "rendite": 17.3,
-    "gewinn": 2.8,
-    "quote": 1.56
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 4
-   },
-   "seitStart": {
-    "wetten": 294,
-    "treffer": 193,
-    "rendite": 4.0,
-    "gewinn": 11.7
-   }
-  },
-  {
-   "datum": "2026-10-26",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 1,
-    "treffer": 1,
-    "rendite": 55.0,
-    "gewinn": 0.6,
-    "quote": 1.55
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 4
-   },
-   "seitStart": {
-    "wetten": 295,
-    "treffer": 194,
-    "rendite": 4.1,
-    "gewinn": 12.2
-   }
-  },
-  {
-   "datum": "2026-10-27",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 10,
-    "treffer": 8,
-    "rendite": 25.8,
-    "gewinn": 2.6,
-    "quote": 1.57
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 3
-   },
-   "seitStart": {
-    "wetten": 305,
-    "treffer": 202,
-    "rendite": 4.9,
-    "gewinn": 14.8
-   }
-  },
-  {
-   "datum": "2026-10-28",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 8,
-    "treffer": 5,
-    "rendite": -2.6,
-    "gewinn": -0.2,
-    "quote": 1.56
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 4
-   },
-   "seitStart": {
-    "wetten": 313,
-    "treffer": 207,
-    "rendite": 4.7,
-    "gewinn": 14.6
-   }
-  },
-  {
-   "datum": "2026-10-29",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 2,
-    "treffer": 2,
-    "rendite": 63.5,
-    "gewinn": 1.3,
-    "quote": 1.64
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 5
-   },
-   "seitStart": {
-    "wetten": 315,
-    "treffer": 209,
-    "rendite": 5.0,
-    "gewinn": 15.9
-   }
-  },
-  {
-   "datum": "2026-10-30",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 7,
-    "treffer": 4,
-    "rendite": -9.8,
-    "gewinn": -0.7,
-    "quote": 1.58
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 3
-   },
-   "seitStart": {
-    "wetten": 322,
-    "treffer": 213,
-    "rendite": 4.7,
-    "gewinn": 15.2
-   }
-  },
-  {
-   "datum": "2026-10-31",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 29,
-    "treffer": 14,
-    "rendite": -24.2,
-    "gewinn": -7.0,
-    "quote": 1.57
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 3
-   },
-   "seitStart": {
-    "wetten": 351,
-    "treffer": 227,
-    "rendite": 2.3,
-    "gewinn": 8.2
-   }
-  },
-  {
-   "datum": "2026-11-01",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 10,
-    "treffer": 5,
-    "rendite": -20.4,
-    "gewinn": -2.0,
-    "quote": 1.59
-   },
-   "einzelspiele": {
-    "tipps": 5,
-    "treffer": 4
-   },
-   "seitStart": {
-    "wetten": 361,
-    "treffer": 232,
-    "rendite": 1.7,
-    "gewinn": 6.1
+    "treffer": 79,
+    "rendite": 12.1,
+    "gewinn": 16.0
    }
   },
   {
    "datum": "2026-11-02",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 4,
-    "treffer": 2,
-    "rendite": -21.4,
-    "gewinn": -0.9,
-    "quote": 1.56
+    "wetten": 1,
+    "treffer": 0,
+    "rendite": -100.0,
+    "gewinn": -1.0,
+    "quote": 1.91
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 4
    },
    "seitStart": {
-    "wetten": 365,
-    "treffer": 234,
-    "rendite": 1.4,
-    "gewinn": 5.3
+    "wetten": 133,
+    "treffer": 79,
+    "rendite": 11.3,
+    "gewinn": 15.0
    }
   },
   {
    "datum": "2026-11-03",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 4,
-    "treffer": 2,
-    "rendite": -21.5,
-    "gewinn": -0.9,
-    "quote": 1.57
+    "wetten": 2,
+    "treffer": 0,
+    "rendite": -100.0,
+    "gewinn": -2.0,
+    "quote": 1.96
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 3
    },
    "seitStart": {
-    "wetten": 369,
-    "treffer": 236,
-    "rendite": 1.2,
-    "gewinn": 4.4
+    "wetten": 135,
+    "treffer": 79,
+    "rendite": 9.6,
+    "gewinn": 13.0
    }
   },
   {
    "datum": "2026-11-04",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
     "wetten": 1,
-    "treffer": 1,
-    "rendite": 40.0,
-    "gewinn": 0.4,
-    "quote": 1.4
+    "treffer": 0,
+    "rendite": -100.0,
+    "gewinn": -1.0,
+    "quote": 1.83
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 4
    },
    "seitStart": {
-    "wetten": 370,
-    "treffer": 237,
-    "rendite": 1.3,
-    "gewinn": 4.8
+    "wetten": 136,
+    "treffer": 79,
+    "rendite": 8.8,
+    "gewinn": 12.0
    }
   },
   {
    "datum": "2026-11-05",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 4,
+    "wetten": 3,
     "treffer": 2,
-    "rendite": -25.2,
-    "gewinn": -1.0,
-    "quote": 1.48
+    "rendite": 25.0,
+    "gewinn": 0.8,
+    "quote": 1.87
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 4
    },
    "seitStart": {
-    "wetten": 374,
-    "treffer": 239,
-    "rendite": 1.0,
-    "gewinn": 3.8
+    "wetten": 139,
+    "treffer": 81,
+    "rendite": 9.2,
+    "gewinn": 12.8
    }
   },
   {
    "datum": "2026-11-06",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
     "wetten": 6,
     "treffer": 3,
-    "rendite": -28.7,
-    "gewinn": -1.7,
-    "quote": 1.41
+    "rendite": -6.7,
+    "gewinn": -0.4,
+    "quote": 1.86
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 5
    },
    "seitStart": {
-    "wetten": 380,
-    "treffer": 242,
-    "rendite": 0.6,
-    "gewinn": 2.1
+    "wetten": 145,
+    "treffer": 84,
+    "rendite": 8.5,
+    "gewinn": 12.4
    }
   },
   {
    "datum": "2026-11-07",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 19,
-    "treffer": 11,
-    "rendite": -14.8,
-    "gewinn": -2.8,
-    "quote": 1.45
+    "wetten": 10,
+    "treffer": 8,
+    "rendite": 46.1,
+    "gewinn": 4.6,
+    "quote": 1.82
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 3
    },
    "seitStart": {
-    "wetten": 399,
-    "treffer": 253,
-    "rendite": -0.2,
-    "gewinn": -0.7
+    "wetten": 155,
+    "treffer": 92,
+    "rendite": 10.9,
+    "gewinn": 17.0
    }
   },
   {
    "datum": "2026-11-08",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 20,
-    "treffer": 16,
-    "rendite": 14.6,
-    "gewinn": 2.9,
-    "quote": 1.43
+    "wetten": 12,
+    "treffer": 7,
+    "rendite": 9.2,
+    "gewinn": 1.1,
+    "quote": 1.86
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 3
    },
    "seitStart": {
-    "wetten": 419,
-    "treffer": 269,
-    "rendite": 0.5,
-    "gewinn": 2.2
+    "wetten": 167,
+    "treffer": 99,
+    "rendite": 10.8,
+    "gewinn": 18.1
    }
   },
   {
    "datum": "2026-11-09",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 2,
-    "treffer": 1,
-    "rendite": -23.4,
-    "gewinn": -0.5,
-    "quote": 1.54
+    "wetten": 1,
+    "treffer": 0,
+    "rendite": -100.0,
+    "gewinn": -1.0,
+    "quote": 1.9
    },
    "einzelspiele": {
     "tipps": 2,
     "treffer": 1
    },
    "seitStart": {
-    "wetten": 421,
-    "treffer": 270,
-    "rendite": 0.4,
-    "gewinn": 1.7
+    "wetten": 168,
+    "treffer": 99,
+    "rendite": 10.2,
+    "gewinn": 17.1
    }
   },
   {
    "datum": "2026-11-10",
-   "rueckrechnung": false,
-   "live": {
-    "wetten": 1,
-    "treffer": 1,
-    "rendite": 40.0,
-    "gewinn": 0.4,
-    "quote": 1.4
-   },
-   "einzelspiele": {
-    "tipps": 0,
-    "treffer": 0
-   },
-   "seitStart": {
-    "wetten": 422,
-    "treffer": 271,
-    "rendite": 0.5,
-    "gewinn": 2.1
-   }
-  },
-  {
-   "datum": "2026-11-11",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
     "wetten": 0,
     "treffer": 0,
@@ -1486,161 +1459,182 @@
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 422,
-    "treffer": 271,
-    "rendite": 0.5,
-    "gewinn": 2.1
+    "wetten": 168,
+    "treffer": 99,
+    "rendite": 10.2,
+    "gewinn": 17.1
+   }
+  },
+  {
+   "datum": "2026-11-11",
+   "rueckrechnung": true,
+   "live": {
+    "wetten": 1,
+    "treffer": 1,
+    "rendite": 77.0,
+    "gewinn": 0.8,
+    "quote": 1.77
+   },
+   "einzelspiele": {
+    "tipps": 0,
+    "treffer": 0
+   },
+   "seitStart": {
+    "wetten": 169,
+    "treffer": 100,
+    "rendite": 10.6,
+    "gewinn": 17.8
    }
   },
   {
    "datum": "2026-11-12",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 1,
-    "treffer": 1,
-    "rendite": 40.0,
-    "gewinn": 0.4,
-    "quote": 1.4
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
    },
    "einzelspiele": {
     "tipps": 0,
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 423,
-    "treffer": 272,
-    "rendite": 0.6,
-    "gewinn": 2.5
+    "wetten": 169,
+    "treffer": 100,
+    "rendite": 10.6,
+    "gewinn": 17.8
    }
   },
   {
    "datum": "2026-11-13",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 2,
-    "treffer": 1,
-    "rendite": -21.3,
-    "gewinn": -0.4,
-    "quote": 1.56
+    "wetten": 3,
+    "treffer": 2,
+    "rendite": 21.7,
+    "gewinn": 0.6,
+    "quote": 1.8
    },
    "einzelspiele": {
     "tipps": 0,
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 425,
-    "treffer": 273,
-    "rendite": 0.5,
-    "gewinn": 2.1
+    "wetten": 172,
+    "treffer": 102,
+    "rendite": 10.7,
+    "gewinn": 18.5
    }
   },
   {
    "datum": "2026-11-14",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 8,
-    "treffer": 6,
-    "rendite": 12.2,
-    "gewinn": 1.0,
-    "quote": 1.48
+    "wetten": 5,
+    "treffer": 3,
+    "rendite": 6.0,
+    "gewinn": 0.3,
+    "quote": 1.8
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 4
    },
    "seitStart": {
-    "wetten": 433,
-    "treffer": 279,
-    "rendite": 0.7,
-    "gewinn": 3.1
+    "wetten": 177,
+    "treffer": 105,
+    "rendite": 10.6,
+    "gewinn": 18.8
    }
   },
   {
    "datum": "2026-11-15",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 3,
-    "treffer": 1,
-    "rendite": -53.3,
-    "gewinn": -1.6,
-    "quote": 1.43
+    "wetten": 4,
+    "treffer": 2,
+    "rendite": -4.0,
+    "gewinn": -0.2,
+    "quote": 1.89
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 4
    },
    "seitStart": {
-    "wetten": 436,
-    "treffer": 280,
-    "rendite": 0.3,
-    "gewinn": 1.5
+    "wetten": 181,
+    "treffer": 107,
+    "rendite": 10.3,
+    "gewinn": 18.6
    }
   },
   {
    "datum": "2026-11-16",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 2,
-    "treffer": 2,
-    "rendite": 40.0,
+    "wetten": 1,
+    "treffer": 1,
+    "rendite": 80.0,
     "gewinn": 0.8,
-    "quote": 1.4
+    "quote": 1.8
    },
    "einzelspiele": {
     "tipps": 2,
     "treffer": 1
    },
    "seitStart": {
-    "wetten": 438,
-    "treffer": 282,
-    "rendite": 0.5,
-    "gewinn": 2.3
+    "wetten": 182,
+    "treffer": 108,
+    "rendite": 10.7,
+    "gewinn": 19.4
    }
   },
   {
    "datum": "2026-11-17",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
     "wetten": 6,
     "treffer": 4,
-    "rendite": 1.2,
-    "gewinn": 0.1,
-    "quote": 1.51
+    "rendite": 20.5,
+    "gewinn": 1.2,
+    "quote": 1.82
    },
    "einzelspiele": {
     "tipps": 0,
     "treffer": 0
    },
    "seitStart": {
-    "wetten": 444,
-    "treffer": 286,
-    "rendite": 0.5,
-    "gewinn": 2.4
+    "wetten": 188,
+    "treffer": 112,
+    "rendite": 11.0,
+    "gewinn": 20.7
    }
   },
   {
    "datum": "2026-11-18",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 0,
-    "treffer": 0,
-    "rendite": 0.0,
-    "gewinn": 0.0
+    "wetten": 1,
+    "treffer": 1,
+    "rendite": 80.0,
+    "gewinn": 0.8,
+    "quote": 1.8
    },
    "einzelspiele": {
     "tipps": 1,
     "treffer": 1
    },
    "seitStart": {
-    "wetten": 444,
-    "treffer": 286,
-    "rendite": 0.5,
-    "gewinn": 2.4
+    "wetten": 189,
+    "treffer": 113,
+    "rendite": 11.4,
+    "gewinn": 21.5
    }
   },
   {
    "datum": "2026-11-19",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
     "wetten": 0,
     "treffer": 0,
@@ -1652,31 +1646,25 @@
     "treffer": 1
    },
    "seitStart": {
-    "wetten": 444,
-    "treffer": 286,
-    "rendite": 0.5,
-    "gewinn": 2.4
+    "wetten": 189,
+    "treffer": 113,
+    "rendite": 11.4,
+    "gewinn": 21.5
    }
   },
   {
    "datum": "2026-11-20",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 10,
-    "treffer": 8,
-    "rendite": 13.9,
-    "gewinn": 1.4,
-    "quote": 1.42
+    "wetten": 6,
+    "treffer": 4,
+    "rendite": 18.3,
+    "gewinn": 1.1,
+    "quote": 1.78
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 5
-   },
-   "seitStart": {
-    "wetten": 454,
-    "treffer": 294,
-    "rendite": 0.8,
-    "gewinn": 3.8
    },
    "moneyrace": {
     "basis": "betriebstag",
@@ -1696,27 +1684,27 @@
      "erreicht15": 0,
      "erreicht20": 0
     }
+   },
+   "seitStart": {
+    "wetten": 195,
+    "treffer": 117,
+    "rendite": 11.6,
+    "gewinn": 22.6
    }
   },
   {
    "datum": "2026-11-21",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 16,
-    "treffer": 10,
-    "rendite": -10.4,
-    "gewinn": -1.7,
-    "quote": 1.43
+    "wetten": 12,
+    "treffer": 6,
+    "rendite": -7.5,
+    "gewinn": -0.9,
+    "quote": 1.86
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 2
-   },
-   "seitStart": {
-    "wetten": 470,
-    "treffer": 304,
-    "rendite": 0.4,
-    "gewinn": 2.1
    },
    "moneyrace": {
     "basis": "betriebstag",
@@ -1736,27 +1724,27 @@
      "erreicht15": 0,
      "erreicht20": 0
     }
+   },
+   "seitStart": {
+    "wetten": 207,
+    "treffer": 123,
+    "rendite": 10.5,
+    "gewinn": 21.7
    }
   },
   {
    "datum": "2026-11-22",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 13,
+    "wetten": 17,
     "treffer": 9,
     "rendite": -2.0,
     "gewinn": -0.3,
-    "quote": 1.43
+    "quote": 1.83
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 3
-   },
-   "seitStart": {
-    "wetten": 483,
-    "treffer": 313,
-    "rendite": 0.4,
-    "gewinn": 1.8
    },
    "moneyrace": {
     "basis": "betriebstag",
@@ -1776,27 +1764,27 @@
      "erreicht15": 0,
      "erreicht20": 0
     }
+   },
+   "seitStart": {
+    "wetten": 224,
+    "treffer": 132,
+    "rendite": 9.5,
+    "gewinn": 21.3
    }
   },
   {
    "datum": "2026-11-23",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 3,
-    "treffer": 1,
-    "rendite": -51.9,
-    "gewinn": -1.6,
-    "quote": 1.48
+    "wetten": 2,
+    "treffer": 0,
+    "rendite": -100.0,
+    "gewinn": -2.0,
+    "quote": 1.81
    },
    "einzelspiele": {
     "tipps": 5,
     "treffer": 2
-   },
-   "seitStart": {
-    "wetten": 486,
-    "treffer": 314,
-    "rendite": 0.1,
-    "gewinn": 0.3
    },
    "moneyrace": {
     "basis": "betriebstag",
@@ -1816,17 +1804,23 @@
      "erreicht15": 0,
      "erreicht20": 0
     }
+   },
+   "seitStart": {
+    "wetten": 226,
+    "treffer": 132,
+    "rendite": 8.5,
+    "gewinn": 19.3
    }
   },
   {
    "datum": "2026-11-24",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 5,
-    "treffer": 4,
-    "rendite": 15.4,
-    "gewinn": 0.8,
-    "quote": 1.43
+    "wetten": 3,
+    "treffer": 1,
+    "rendite": -35.0,
+    "gewinn": -1.1,
+    "quote": 1.94
    },
    "einzelspiele": {
     "tipps": 5,
@@ -1852,21 +1846,21 @@
     }
    },
    "seitStart": {
-    "wetten": 491,
-    "treffer": 318,
-    "rendite": 0.2,
-    "gewinn": 1.0
+    "wetten": 229,
+    "treffer": 133,
+    "rendite": 8.0,
+    "gewinn": 18.3
    }
   },
   {
    "datum": "2026-11-25",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 6,
-    "treffer": 5,
-    "rendite": 22.1,
-    "gewinn": 1.3,
-    "quote": 1.45
+    "wetten": 1,
+    "treffer": 1,
+    "rendite": 91.0,
+    "gewinn": 0.9,
+    "quote": 1.91
    },
    "einzelspiele": {
     "tipps": 5,
@@ -1892,21 +1886,21 @@
     }
    },
    "seitStart": {
-    "wetten": 497,
-    "treffer": 323,
-    "rendite": 0.5,
-    "gewinn": 2.4
+    "wetten": 230,
+    "treffer": 134,
+    "rendite": 8.3,
+    "gewinn": 19.2
    }
   },
   {
    "datum": "2026-11-26",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 6,
-    "treffer": 4,
-    "rendite": -5.9,
-    "gewinn": -0.4,
-    "quote": 1.43
+    "wetten": 2,
+    "treffer": 2,
+    "rendite": 85.5,
+    "gewinn": 1.7,
+    "quote": 1.85
    },
    "einzelspiele": {
     "tipps": 5,
@@ -1932,21 +1926,21 @@
     }
    },
    "seitStart": {
-    "wetten": 503,
-    "treffer": 327,
-    "rendite": 0.4,
-    "gewinn": 2.0
+    "wetten": 232,
+    "treffer": 136,
+    "rendite": 9.0,
+    "gewinn": 20.9
    }
   },
   {
    "datum": "2026-11-27",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 10,
-    "treffer": 7,
-    "rendite": 1.2,
-    "gewinn": 0.1,
-    "quote": 1.45
+    "wetten": 7,
+    "treffer": 5,
+    "rendite": 31.6,
+    "gewinn": 2.2,
+    "quote": 1.83
    },
    "einzelspiele": {
     "tipps": 5,
@@ -1972,21 +1966,21 @@
     }
    },
    "seitStart": {
-    "wetten": 513,
-    "treffer": 334,
-    "rendite": 0.4,
-    "gewinn": 2.1
+    "wetten": 239,
+    "treffer": 141,
+    "rendite": 9.7,
+    "gewinn": 23.1
    }
   },
   {
    "datum": "2026-11-28",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 17,
-    "treffer": 11,
-    "rendite": -9.0,
-    "gewinn": -1.5,
-    "quote": 1.43
+    "wetten": 14,
+    "treffer": 8,
+    "rendite": 6.1,
+    "gewinn": 0.9,
+    "quote": 1.85
    },
    "einzelspiele": {
     "tipps": 5,
@@ -2012,21 +2006,21 @@
     }
    },
    "seitStart": {
-    "wetten": 530,
-    "treffer": 345,
-    "rendite": 0.1,
-    "gewinn": 0.6
+    "wetten": 253,
+    "treffer": 149,
+    "rendite": 9.5,
+    "gewinn": 24.0
    }
   },
   {
    "datum": "2026-11-29",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 13,
-    "treffer": 5,
-    "rendite": -45.8,
-    "gewinn": -6.0,
-    "quote": 1.46
+    "wetten": 9,
+    "treffer": 3,
+    "rendite": -37.8,
+    "gewinn": -3.4,
+    "quote": 1.86
    },
    "einzelspiele": {
     "tipps": 5,
@@ -2052,10 +2046,10 @@
     }
    },
    "seitStart": {
-    "wetten": 543,
-    "treffer": 350,
-    "rendite": -1.0,
-    "gewinn": -5.4
+    "wetten": 262,
+    "treffer": 152,
+    "rendite": 7.8,
+    "gewinn": 20.6
    }
   },
   {
@@ -2105,15 +2099,14 @@
    "monat": "2026-09",
    "rueckrechnung": true,
    "live": {
-    "wetten": 23,
-    "treffer": 15,
-    "rendite": 3.8,
-    "gewinn": 0.9,
-    "verlustserie": 2,
-    "rueckgang": -3.5,
-    "besterTag": 1.7,
-    "schlechtesterTag": -2.7,
-    "quote": 1.6
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0,
+    "verlustserie": 0,
+    "rueckgang": -0.0,
+    "besterTag": 0.0,
+    "schlechtesterTag": 0.0
    },
    "einzelspiele": {
     "tipps": 0,
@@ -2126,15 +2119,14 @@
    "monat": "2026-09",
    "rueckrechnung": true,
    "live": {
-    "wetten": 41,
-    "treffer": 29,
-    "rendite": 13.3,
-    "gewinn": 5.5,
-    "verlustserie": 3,
-    "rueckgang": -4.2,
-    "besterTag": 4.1,
-    "schlechtesterTag": -2.3,
-    "quote": 1.6
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0,
+    "verlustserie": 0,
+    "rueckgang": -0.0,
+    "besterTag": 0.0,
+    "schlechtesterTag": 0.0
    },
    "einzelspiele": {
     "tipps": 0,
@@ -2147,15 +2139,15 @@
    "monat": "2026-09",
    "rueckrechnung": true,
    "live": {
-    "wetten": 38,
-    "treffer": 27,
-    "rendite": 13.3,
-    "gewinn": 5.0,
+    "wetten": 12,
+    "treffer": 8,
+    "rendite": 25.4,
+    "gewinn": 3.1,
+    "quote": 1.89,
     "verlustserie": 2,
-    "rueckgang": -2.4,
-    "besterTag": 2.6,
-    "schlechtesterTag": -1.0,
-    "quote": 1.59
+    "rueckgang": -2.0,
+    "besterTag": 3.4,
+    "schlechtesterTag": -1.0
    },
    "einzelspiele": {
     "tipps": 29,
@@ -2168,15 +2160,15 @@
    "monat": "2026-09",
    "rueckrechnung": true,
    "live": {
-    "wetten": 2,
-    "treffer": 2,
-    "rendite": 63.8,
-    "gewinn": 1.3,
-    "verlustserie": 0,
-    "rueckgang": -0.0,
-    "besterTag": 0.7,
-    "schlechtesterTag": 0.6,
-    "quote": 1.64
+    "wetten": 5,
+    "treffer": 1,
+    "rendite": -63.4,
+    "gewinn": -3.2,
+    "quote": 1.84,
+    "verlustserie": 4,
+    "rueckgang": -4.0,
+    "besterTag": 0.8,
+    "schlechtesterTag": -2.0
    },
    "einzelspiele": {
     "tipps": 15,
@@ -2189,15 +2181,15 @@
    "monat": "2026-10",
    "rueckrechnung": true,
    "live": {
-    "wetten": 2,
-    "treffer": 2,
-    "rendite": 57.5,
-    "gewinn": 1.2,
-    "verlustserie": 0,
-    "rueckgang": -0.0,
-    "besterTag": 1.2,
-    "schlechtesterTag": 1.2,
-    "quote": 1.58
+    "wetten": 6,
+    "treffer": 3,
+    "rendite": -5.3,
+    "gewinn": -0.3,
+    "quote": 1.89,
+    "verlustserie": 2,
+    "rueckgang": -2.2,
+    "besterTag": 1.8,
+    "schlechtesterTag": -2.2
    },
    "einzelspiele": {
     "tipps": 21,
@@ -2210,15 +2202,15 @@
    "monat": "2026-10",
    "rueckrechnung": true,
    "live": {
-    "wetten": 42,
-    "treffer": 29,
-    "rendite": 8.5,
-    "gewinn": 3.6,
+    "wetten": 22,
+    "treffer": 15,
+    "rendite": 29.0,
+    "gewinn": 6.4,
+    "quote": 1.89,
     "verlustserie": 3,
-    "rueckgang": -3.3,
-    "besterTag": 2.8,
-    "schlechtesterTag": -1.7,
-    "quote": 1.57
+    "rueckgang": -3.0,
+    "besterTag": 4.2,
+    "schlechtesterTag": -1.0
    },
    "einzelspiele": {
     "tipps": 27,
@@ -2229,17 +2221,17 @@
    "von": "2026-10-12",
    "bis": "2026-10-18",
    "monat": "2026-10",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 75,
-    "treffer": 42,
-    "rendite": -11.3,
-    "gewinn": -8.4,
-    "verlustserie": 5,
-    "rueckgang": -11.1,
-    "besterTag": 3.1,
-    "schlechtesterTag": -5.5,
-    "quote": 1.58
+    "wetten": 35,
+    "treffer": 22,
+    "rendite": 17.2,
+    "gewinn": 6.0,
+    "quote": 1.86,
+    "verlustserie": 3,
+    "rueckgang": -3.3,
+    "besterTag": 6.5,
+    "schlechtesterTag": -2.0
    },
    "einzelspiele": {
     "tipps": 34,
@@ -2250,17 +2242,17 @@
    "von": "2026-10-19",
    "bis": "2026-10-25",
    "monat": "2026-10",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 71,
-    "treffer": 47,
-    "rendite": 3.9,
-    "gewinn": 2.7,
-    "verlustserie": 4,
-    "rueckgang": -5.6,
-    "besterTag": 2.8,
-    "schlechtesterTag": -1.9,
-    "quote": 1.57
+    "wetten": 30,
+    "treffer": 14,
+    "rendite": -13.0,
+    "gewinn": -3.9,
+    "quote": 1.85,
+    "verlustserie": 7,
+    "rueckgang": -9.7,
+    "besterTag": 2.5,
+    "schlechtesterTag": -3.6
    },
    "einzelspiele": {
     "tipps": 34,
@@ -2271,17 +2263,17 @@
    "von": "2026-10-26",
    "bis": "2026-11-01",
    "monat": "2026-10",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 67,
-    "treffer": 39,
-    "rendite": -8.3,
-    "gewinn": -5.6,
-    "verlustserie": 5,
-    "rueckgang": -10.9,
-    "besterTag": 2.6,
-    "schlechtesterTag": -7.0,
-    "quote": 1.57
+    "wetten": 22,
+    "treffer": 16,
+    "rendite": 36.2,
+    "gewinn": 8.0,
+    "quote": 1.86,
+    "verlustserie": 2,
+    "rueckgang": -2.0,
+    "besterTag": 5.0,
+    "schlechtesterTag": -1.1
    },
    "einzelspiele": {
     "tipps": 35,
@@ -2292,17 +2284,17 @@
    "von": "2026-11-02",
    "bis": "2026-11-08",
    "monat": "2026-11",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 58,
-    "treffer": 37,
-    "rendite": -6.8,
-    "gewinn": -3.9,
-    "quote": 1.46,
-    "verlustserie": 2,
-    "rueckgang": -8.2,
-    "besterTag": 2.9,
-    "schlechtesterTag": -2.8
+    "wetten": 35,
+    "treffer": 20,
+    "rendite": 5.9,
+    "gewinn": 2.1,
+    "quote": 1.86,
+    "verlustserie": 5,
+    "rueckgang": -5.0,
+    "besterTag": 4.6,
+    "schlechtesterTag": -2.0
    },
    "einzelspiele": {
     "tipps": 35,
@@ -2313,17 +2305,17 @@
    "von": "2026-11-09",
    "bis": "2026-11-15",
    "monat": "2026-11",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 17,
-    "treffer": 11,
-    "rendite": -4.2,
-    "gewinn": -0.7,
-    "quote": 1.48,
+    "wetten": 14,
+    "treffer": 8,
+    "rendite": 4.0,
+    "gewinn": 0.6,
+    "quote": 1.83,
     "verlustserie": 2,
     "rueckgang": -2.0,
-    "besterTag": 1.0,
-    "schlechtesterTag": -1.6
+    "besterTag": 0.8,
+    "schlechtesterTag": -1.0
    },
    "einzelspiele": {
     "tipps": 12,
@@ -2334,17 +2326,17 @@
    "von": "2026-11-16",
    "bis": "2026-11-22",
    "monat": "2026-11",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 47,
-    "treffer": 33,
-    "rendite": 0.7,
-    "gewinn": 0.3,
-    "quote": 1.44,
+    "wetten": 43,
+    "treffer": 25,
+    "rendite": 6.3,
+    "gewinn": 2.7,
+    "quote": 1.83,
     "verlustserie": 2,
     "rueckgang": -4.8,
-    "besterTag": 1.4,
-    "schlechtesterTag": -1.7
+    "besterTag": 1.2,
+    "schlechtesterTag": -0.9
    },
    "einzelspiele": {
     "tipps": 20,
@@ -2375,17 +2367,17 @@
    "von": "2026-11-23",
    "bis": "2026-11-29",
    "monat": "2026-11",
-   "rueckrechnung": false,
+   "rueckrechnung": true,
    "live": {
-    "wetten": 60,
-    "treffer": 37,
-    "rendite": -12.0,
-    "gewinn": -7.2,
-    "quote": 1.44,
-    "verlustserie": 6,
-    "rueckgang": -10.2,
-    "besterTag": 1.3,
-    "schlechtesterTag": -6.0
+    "wetten": 38,
+    "treffer": 20,
+    "rendite": -2.0,
+    "gewinn": -0.8,
+    "quote": 1.86,
+    "verlustserie": 3,
+    "rueckgang": -4.4,
+    "besterTag": 2.2,
+    "schlechtesterTag": -3.4
    },
    "einzelspiele": {
     "tipps": 35,
@@ -2417,15 +2409,15 @@
    "monat": "2026-09",
    "rueckrechnung": true,
    "live": {
-    "wetten": 104,
-    "treffer": 73,
-    "rendite": 12.2,
-    "gewinn": 12.7,
-    "verlustserie": 3,
-    "rueckgang": -5.0,
-    "besterTag": 4.1,
-    "schlechtesterTag": -2.7,
-    "quote": 1.6
+    "wetten": 21,
+    "treffer": 10,
+    "rendite": -10.9,
+    "gewinn": -2.3,
+    "quote": 1.87,
+    "verlustserie": 6,
+    "rueckgang": -6.2,
+    "besterTag": 3.4,
+    "schlechtesterTag": -2.2
    },
    "einzelspiele": {
     "tipps": 49,
@@ -2436,15 +2428,15 @@
    "monat": "2026-10",
    "rueckrechnung": true,
    "live": {
-    "wetten": 247,
-    "treffer": 154,
-    "rendite": -1.8,
-    "gewinn": -4.5,
-    "verlustserie": 5,
-    "rueckgang": -12.3,
-    "besterTag": 3.1,
-    "schlechtesterTag": -7.0,
-    "quote": 1.57
+    "wetten": 108,
+    "treffer": 68,
+    "rendite": 18.0,
+    "gewinn": 19.4,
+    "quote": 1.86,
+    "verlustserie": 7,
+    "rueckgang": -10.9,
+    "besterTag": 6.5,
+    "schlechtesterTag": -3.6
    },
    "einzelspiele": {
     "tipps": 141,
