@@ -1,12 +1,12 @@
 {
  "version": 1,
- "stand": "2026-11-30T23:22:19+01:00",
+ "stand": "2026-12-01T08:10:05+01:00",
  "ligen": [
   {
    "liga": "Premier League",
    "spieltag": 12,
    "stand": {
-    "datum": "2026-11-30",
+    "datum": "2026-12-01",
     "spieltage": 12,
     "spiele": 120
    },
@@ -75,13 +75,19 @@
      "spiele": 120
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "Coventry",
+     "gast": "Ipswich",
+     "anstoss": "21:00"
+    }
+   ]
   },
   {
    "liga": "La Liga",
    "spieltag": 14,
    "stand": {
-    "datum": "2026-11-30",
+    "datum": "2026-12-01",
     "spieltage": 14,
     "spiele": 139
    },
