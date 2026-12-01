@@ -1,19 +1,23 @@
 {
  "modus": "tag",
  "datum": "2026-12-01",
- "stand": "2026-12-01T08:10:05+01:00",
+ "stand": "2026-12-01T10:35:25+01:00",
  "status": "ok",
  "fehler": [],
  "warnungen": [],
  "karussell": [
   "k1.png",
   "k2.png",
-  "k3.png"
+  "k3.png",
+  "k4.png"
  ],
  "stories": [
   "s1.png",
-  "s2.png"
+  "s2.png",
+  "s3.png"
  ],
+ "reel_sekunden": 10.7,
+ "reel": "reel.mp4",
  "texte": {
   "instagram": "Auswertung vom Montag, 30.11.2026: alle Einträge von Live-Wetten, Einzelspielen und Money Race, gewonnen wie verloren. Nichts wird aussortiert.\n\nAlle Auswertungen öffentlich im Ergebnis-Kanal. Link in der Bio.\n\n18+ · Keine Gewinngarantie · Glücksspiel kann süchtig machen · check-dein-spiel.de\n\n#Fußball #Statistik #Analyse",
   "tiktok": "Auswertung vom Montag, 30.11.2026: alle Einträge, gewonnen wie verloren. Link in der Bio. 18+ · Keine Gewinngarantie · Glücksspiel kann süchtig machen · check-dein-spiel.de #Fußball #Statistik",
@@ -22,7 +26,7 @@
  },
  "anzahl": {
   "live": 0,
-  "einzel": 0,
+  "einzel": 5,
   "moneyrace": 6
  }
 }
