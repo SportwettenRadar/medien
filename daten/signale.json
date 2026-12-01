@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-01T00:22:24+01:00",
+ "stand": "2026-12-01T08:10:05+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -9019,6 +9019,72 @@
    "quote": 1.33,
    "ergebnis": "verloren",
    "endstand": "0:0"
+  },
+  {
+   "id": "2026-11-30-mr-001",
+   "datum": "2026-11-30",
+   "art": "moneyrace",
+   "heim": "Zemun",
+   "gast": "Radnicki 1923",
+   "markt": "Über 4,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:4"
+  },
+  {
+   "id": "2026-11-30-mr-002",
+   "datum": "2026-11-30",
+   "art": "moneyrace",
+   "heim": "NorthEast United",
+   "gast": "Minerva Punjab",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "gewonnen",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-11-30-mr-003",
+   "datum": "2026-11-30",
+   "art": "moneyrace",
+   "heim": "Rustavi",
+   "gast": "Spaeri",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "verloren",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-11-30-mr-004",
+   "datum": "2026-11-30",
+   "art": "moneyrace",
+   "heim": "Lecce",
+   "gast": "Atalanta",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "verloren",
+   "endstand": "1:2"
+  },
+  {
+   "id": "2026-11-30-mr-005",
+   "datum": "2026-11-30",
+   "art": "moneyrace",
+   "heim": "Oviedo",
+   "gast": "Celta de Vigo II",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-11-30-mr-006",
+   "datum": "2026-11-30",
+   "art": "moneyrace",
+   "heim": "Cagliari",
+   "gast": "AC Milan",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.4,
+   "ergebnis": "verloren",
+   "endstand": "0:1"
   }
  ]
 }
