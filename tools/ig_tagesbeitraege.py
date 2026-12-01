@@ -20,6 +20,15 @@ MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "
 STATUS_OK = {"gewonnen", "verloren", "storniert"}
 PFLICHT = "18+ · Keine Gewinngarantie · Glücksspiel kann süchtig machen · check-dein-spiel.de"
 HASH = "#Fußball #Statistik #Analyse"
+# V3-Umstellung (Bot 0112a, Daniel 01.12.2026): Live-Einträge bis Betriebstag 30.11. stammen von den damals laufenden Modellen,
+# Telegram/Homepage rechnen diese Zeit als Testphase nach. Instagram zeigt die echten Einträge, ohne Live-Zahl auf der Abschlusskarte.
+LIVE_V3_AB = dt.date(2026, 12, 1)
+TESTHW = "Live bis 30.11.: Einträge der damals laufenden Modelle (Testphase)."
+
+
+def mit_testhw(absaetze, flag):
+    """Hängt den Testphase-Hinweis an den letzten Absatz (kein eigener Kasten, sonst Überlauf in die Fußzeile)."""
+    return absaetze[:-1] + [absaetze[-1] + " " + TESTHW] if flag else absaetze
 D = lambda x: dt.date.fromisoformat(x)
 dm = lambda d: d.strftime("%d.%m.")
 
@@ -214,6 +223,7 @@ def abschluss_daten(medien, tag, gruppen):
     feld = {"live": ("live", "wetten"), "einzel": ("einzelspiele", "tipps"), "moneyrace": ("moneyrace", "tipps")}
     basis = {"live": "", "einzel": "", "moneyrace": ""}
     for art, lab in BLOCKS:
+        if art == "live" and tag < LIVE_V3_AB: continue  # Live bis 30.11.: ergebnisse.json = V3-Nachrechnung, Einträge = echte Signale
         es = [x for x in gruppen.get(art, []) if x["ergebnis"] in ("gewonnen", "verloren")]
         if not es and not gruppen.get(art): continue
         blk = z.get(feld[art][0])
@@ -362,6 +372,7 @@ def main():
         if man["status"] != "ok": json.dump(man, open(os.path.join(a.out, "manifest.json"), "w"), ensure_ascii=False, indent=1); print(json.dumps(man, ensure_ascii=False)); return 3
         lr, er, mrr = [zeile(x) for x in live], [zeile(x) for x in ein], [zeile(x) for x in mr]
         wt = f"{WK[tag.weekday()]} {dm(tag)}"; HW = "Alle Auswertungen im Ergebnis-Kanal. Link in der Bio."
+        testtag = bool(lr) and tag < LIVE_V3_AB
         ks, ss = [], []
         nk = []
         if lr:
@@ -371,15 +382,15 @@ def main():
         ks = skal_k(ks, nk)
         if mrr: ks += mr_seiten(f"Money Race · {wt}", mrr)
         ks.append(hinweis_seite("So lesen", "Gewonnen und verloren stehen nebeneinander.",
-                  ["Jeder Eintrag wird ausgewertet, auch die verlorenen. Nichts wird nachträglich geändert.",
-                   "Ein einzelner Tag sagt wenig. Die komplette Auswertung steht im Ergebnis-Kanal, Link in der Bio."]))
+                  mit_testhw(["Jeder Eintrag wird ausgewertet, auch die verlorenen. Nichts wird nachträglich geändert.",
+                   "Ein einzelner Tag sagt wenig. Die komplette Auswertung steht im Ergebnis-Kanal, Link in der Bio."], testtag)))
         gruppen = {"live": live, "einzel": ein, "moneyrace": mr}
         abdat, abwarn = abschluss_daten(a.medien, tag, gruppen)
         man["warnungen"] = abwarn + ([] if (mrr or notbremse) else [f"Money Race: keine Einträge für {tag} in signale.json (Betriebstag evtl. noch nicht freigegeben)"])
         if abdat: ks.append(abschluss_seite(wt, abdat))
         ns = []
         if lr:
-            sl = tabellen(f"Live-Wetten · {wt}", lr, k0_max=STORY_MAX, story=True, hinweis=None if er else HW)
+            sl = tabellen(f"Live-Wetten · {wt}", lr, k0_max=STORY_MAX, story=True, hinweis=(TESTHW if testtag else None) if er else ((TESTHW + " " if testtag else "") + HW))
             ss += sl; ns += [len(lr[i:i + STORY_MAX]) for i in range(0, len(lr), STORY_MAX)]
         if er: ss.append(einzel_seite(f"Einzelspiele · {wt}", er, story=True, hinweis=HW)); ns.append(len(er))
         ss = skal(ss, ns)
@@ -415,6 +426,7 @@ def main():
         if any(x["ergebnis"] not in STATUS_OK for x in live + ein + mr_all): man["status"] = "stopp"; man["fehler"].append("Einträge ohne Ergebnis")
         if man["status"] != "ok": json.dump(man, open(os.path.join(a.out, "manifest.json"), "w"), ensure_ascii=False, indent=1); print(json.dumps(man, ensure_ascii=False)); return 3
         cls = "" if a.modus == "woche" else "m"
+        testwm = bool(live) and von < LIVE_V3_AB
         def kart(art, titel, big):
             r = "".join(dots_row(l, sb, [x["ergebnis"] for x in eintraege(sig, v, b2, art)]) for l, sb, v, b2 in gruppen)
             extra = '<div class="note">Bis zu fünf ausgewählte Einzelspiele pro Spieltag.</div>' if (art == "einzel" and a.modus == "monat") else ""
@@ -439,11 +451,11 @@ def main():
         absatz = (["Jeder Eintrag der Woche wird ausgewertet, nichts wird nachträglich geändert. Die Einzelergebnisse aller Tage stehen im Ergebnis-Kanal, Link in der Bio."] if a.modus == "woche" else
                   ["Alle Auswertungen des Monats stehen im Ergebnis-Kanal, die starken Tage wie die schwachen. Nichts wird nachträglich geändert oder gelöscht.",
                    "Ein einzelner Monat ist eine kleine Stichprobe und sagt wenig über den nächsten. Link in der Bio."])
-        ks.append(hinweis_seite(eb.split(" · ")[0], kopf, absatz))
+        ks.append(hinweis_seite(eb.split(" · ")[0], kopf, mit_testhw(absatz, testwm)))
         man["karussell"] = render_html(ks, css, 1350, a.out, "k")
         # Story: Live-Karte der Woche/des Monats im Story-Format
         r = "".join(dots_row(l, sb, [x["ergebnis"] for x in eintraege(sig, v, b2, "live")]) for l, sb, v, b2 in gruppen)
-        st = page(f"{eb} · Live-Wetten", f'<div class="tb {cls}">{r}{LEG}<div class="nl">Alle Auswertungen im Ergebnis-Kanal. Link in der Bio.</div></div>', True)
+        st = page(f"{eb} · Live-Wetten", f'<div class="tb {cls}">{r}{LEG}<div class="nl">{(TESTHW + " ") if testwm else ""}Alle Auswertungen im Ergebnis-Kanal. Link in der Bio.</div></div>', True)
         sts = [st] if live else []
         if mr_all:
             rm = "".join(mr_dots_row(l, sb, [x["ergebnis"] for x in eintraege(sig, v, b2, "moneyrace")], b2 < mr_start) for l, sb, v, b2 in gr_mr)
