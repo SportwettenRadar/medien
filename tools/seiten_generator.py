@@ -953,7 +953,36 @@ WISSEN = [
   Anlaufstellen sind zum Beispiel <a href="https://www.check-dein-spiel.de" target="_blank" rel="noopener">check-dein-spiel.de</a>
   und die kostenlose Telefonberatung der BZgA unter 0800 1 37 27 00.</p>
 
-  <h2><span class="num">06</span>Was Sportwetten Radar daraus macht</h2>
+  <h2><span class="num">06</span>Das Video dazu</h2>
+  <div class="yt-embed" data-yt="BBoizzGlDMo">
+    <button type="button" class="yt-load" aria-label="Video von YouTube laden">▶ Video laden: Budget festlegen, bevor du wettest</button>
+    <p class="wissen-note">Mit dem Klick lädst du das Video von YouTube (Google). Dabei werden Daten an YouTube übertragen.
+    Mehr dazu in der <a href="datenschutz.html#youtube">Datenschutzerklärung</a>.</p>
+  </div>
+  <style>
+    .yt-embed { margin-top: 16px; }
+    .yt-embed .yt-load { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0a1620; color: #fff; border: 1px solid var(--line); border-radius: 12px; font: inherit; font-size: 16px; cursor: pointer; }
+    .yt-embed .yt-load:hover, .yt-embed .yt-load:focus-visible { border-color: var(--accent); }
+    .yt-embed iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px; }
+  </style>
+  <script>
+  (function () {
+    document.querySelectorAll(".yt-embed").forEach(function (box) {
+      var btn = box.querySelector(".yt-load");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var f = document.createElement("iframe");
+        f.src = "https://www.youtube-nocookie.com/embed/" + box.getAttribute("data-yt") + "?autoplay=1&rel=0";
+        f.title = "Budget festlegen, bevor du wettest: drei einfache Regeln";
+        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        f.allowFullscreen = true;
+        btn.replaceWith(f);
+      });
+    });
+  })();
+  </script>
+
+  <h2><span class="num">07</span>Was Sportwetten Radar daraus macht</h2>
   <p>Wir vermitteln keine Wetten und geben keine Einsatzempfehlung. Wir zeigen im
   <a href="index.html#trackrecord">Trackrecord</a> alle Ergebnisse, auch die schwachen Phasen, damit du ehrlich einschätzen kannst,
   was Live-Wetten mit sich bringen. Vergangene Ergebnisse sind kein Versprechen für die Zukunft. Wetten kann Geld kosten.

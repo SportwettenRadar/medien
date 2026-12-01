@@ -10,7 +10,7 @@ Reihenfolge laut Auftrag. Erledigt = auf der Homepage veröffentlicht.
 | 4 | Wie viele Tore fallen in der 2. Halbzeit? | tore-zweite-halbzeit.html | veröffentlicht 10.11.2026, Indexierung beantragen (Daniel); kein Video vorhanden; Kategorie Live-Wetten verstehen |
 | 5 | Einzelwette oder Kombiwette? | | veröffentlicht 17.11.2026, Indexierung beantragen (Daniel) |
 | 6 | Erwartungswert bei Sportwetten | erwartungswert-sportwetten.html | veröffentlicht 24.11.2026, Indexierung beantragen (Daniel); Video rANGkwYSyFc eingebettet 01.12.2026; Kategorie Quoten & Rendite |
-| 7 | Budget für Sportwetten festlegen | budget-sportwetten-festlegen.html | veröffentlicht 01.12.2026, Indexierung beantragen (Daniel); Kategorie Risiko & Verantwortung; kein Video |
+| 7 | Budget für Sportwetten festlegen | budget-sportwetten-festlegen.html | veröffentlicht 01.12.2026, Indexierung beantragen (Daniel); Kategorie Risiko & Verantwortung; Video BBoizzGlDMo eingebettet 01.12.2026 |
 | 8 | Warnsignale Spielsucht | | offen |
 
 Danach eigene Vorschläge mit Begründung.
