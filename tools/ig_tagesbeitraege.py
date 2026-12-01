@@ -430,7 +430,11 @@ def main():
         def kart(art, titel, big):
             r = "".join(dots_row(l, sb, [x["ergebnis"] for x in eintraege(sig, v, b2, art)]) for l, sb, v, b2 in gruppen)
             extra = '<div class="note">Bis zu fünf ausgewählte Einzelspiele pro Spieltag.</div>' if (art == "einzel" and a.modus == "monat") else ""
-            return page(titel, f'<div class="tb {cls} {big}">{r}{LEG}{extra}</div>')
+            kompakt = ""
+            if cls == "m" and big and len(gruppen) > 5:  # 6 Kalenderwochen: Punkte und Zeilenabstand verkleinern, sonst Überlauf
+                kompakt = ("<style>.big.m .dt{gap:7px}.big.m .dt i{width:25px;height:25px}"
+                           ".big.m .wr{padding:16px 24px;margin-top:10px}.big.m .wr b{font-size:28px}.big.m .wr small{font-size:21px}</style>")
+            return page(titel, f'{kompakt}<div class="tb {cls} {big}">{r}{LEG}{extra}</div>')
         ks = ([kart("live", f"{eb} · Live-Wetten", "")] if live else []) + ([kart("einzel", f"{eb} · Einzelspiele", "big w2" if a.modus == "woche" else "big")] if ein else [])
         if a.modus == "woche": gr_mr = gruppen
         else:
