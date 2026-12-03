@@ -1,12 +1,12 @@
 {
  "version": 1,
- "stand": "2026-12-02T17:41:38+01:00",
+ "stand": "2026-12-03T08:10:15+01:00",
  "ligen": [
   {
    "liga": "Bundesliga",
    "spieltag": 11,
    "stand": {
-    "datum": "2026-12-02",
+    "datum": "2026-12-03",
     "spieltage": 11,
     "spiele": 99
    },
@@ -97,7 +97,7 @@
    "liga": "2. Bundesliga",
    "spieltag": 13,
    "stand": {
-    "datum": "2026-12-02",
+    "datum": "2026-12-03",
     "spieltage": 13,
     "spiele": 117
    },
@@ -172,24 +172,24 @@
    "liga": "Premier League",
    "spieltag": 13,
    "stand": {
-    "datum": "2026-12-02",
+    "datum": "2026-12-03",
     "spieltage": 13,
-    "spiele": 121
+    "spiele": 129
    },
    "kennzahlen": {
     "heim_ungeschlagen": [
+     {
+      "team": "Hull City",
+      "heimspiele": 7,
+      "siege": 2,
+      "remis": 5,
+      "niederlagen": 0
+     },
      {
       "team": "Arsenal",
       "heimspiele": 6,
       "siege": 5,
       "remis": 1,
-      "niederlagen": 0
-     },
-     {
-      "team": "Hull City",
-      "heimspiele": 6,
-      "siege": 2,
-      "remis": 4,
       "niederlagen": 0
      },
      {
@@ -220,11 +220,11 @@
     ],
     "heim_immer_getroffen": [
      {
-      "team": "Arsenal",
-      "heimspiele": 6
+      "team": "Brentford",
+      "heimspiele": 7
      },
      {
-      "team": "Brentford",
+      "team": "Arsenal",
       "heimspiele": 6
      },
      {
@@ -233,64 +233,29 @@
      }
     ],
     "tore_schnitt": {
-     "wert": 2.79,
-     "spiele": 121
+     "wert": 2.76,
+     "spiele": 129
     },
     "ueber_2_5_anteil": {
      "wert": 0.49,
-     "spiele": 121
+     "spiele": 129
     }
    },
    "spiele_heute": [
     {
-     "heim": "Chelsea",
-     "gast": "Crystal Palace",
-     "anstoss": "20:30"
-    },
-    {
-     "heim": "Hull City",
-     "gast": "Nottingham Forest",
-     "anstoss": "20:30"
-    },
-    {
-     "heim": "Liverpool",
-     "gast": "Sunderland",
-     "anstoss": "20:30"
-    },
-    {
-     "heim": "Manchester City",
-     "gast": "Leeds",
-     "anstoss": "20:30"
-    },
-    {
-     "heim": "Aston Villa",
-     "gast": "Everton",
-     "anstoss": "21:15"
-    },
-    {
-     "heim": "Bournemouth",
-     "gast": "Brighton",
-     "anstoss": "21:15"
-    },
-    {
-     "heim": "Brentford",
-     "gast": "Arsenal",
-     "anstoss": "21:15"
-    },
-    {
-     "heim": "Newcastle",
-     "gast": "Manchester United",
-     "anstoss": "21:15"
+     "heim": "Tottenham",
+     "gast": "Fulham",
+     "anstoss": "21:00"
     }
    ]
   },
   {
    "liga": "La Liga",
-   "spieltag": 14,
+   "spieltag": 23,
    "stand": {
-    "datum": "2026-12-02",
-    "spieltage": 14,
-    "spiele": 139
+    "datum": "2026-12-03",
+    "spieltage": 23,
+    "spiele": 141
    },
    "kennzahlen": {
     "auswaerts_immer_getroffen": [
@@ -310,7 +275,7 @@
     "heim_immer_getroffen": [
      {
       "team": "Barcelona",
-      "heimspiele": 7
+      "heimspiele": 8
      },
      {
       "team": "Real Madrid",
@@ -329,31 +294,20 @@
     ],
     "tore_schnitt": {
      "wert": 2.94,
-     "spiele": 139
+     "spiele": 141
     },
     "ueber_2_5_anteil": {
-     "wert": 0.56,
-     "spiele": 139
+     "wert": 0.57,
+     "spiele": 141
     }
    },
-   "spiele_heute": [
-    {
-     "heim": "Real Sociedad",
-     "gast": "Real Madrid",
-     "anstoss": "19:00"
-    },
-    {
-     "heim": "Barcelona",
-     "gast": "Atletico Madrid",
-     "anstoss": "21:30"
-    }
-   ]
+   "spiele_heute": []
   },
   {
    "liga": "Serie A",
    "spieltag": 13,
    "stand": {
-    "datum": "2026-12-02",
+    "datum": "2026-12-03",
     "spieltage": 13,
     "spiele": 130
    },
@@ -439,7 +393,7 @@
    "liga": "Ligue 1",
    "spieltag": 12,
    "stand": {
-    "datum": "2026-12-02",
+    "datum": "2026-12-03",
     "spieltage": 12,
     "spiele": 108
    },
