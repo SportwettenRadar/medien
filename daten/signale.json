@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-03T07:42:04+01:00",
+ "stand": "2026-12-03T08:10:15+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -9305,6 +9305,259 @@
    "quote": 1.3,
    "ergebnis": "gewonnen",
    "endstand": "3:0"
+  },
+  {
+   "id": "2026-12-02-001",
+   "datum": "2026-12-02",
+   "art": "einzel",
+   "heim": "Bayer Leverkusen",
+   "gast": "RB Leipzig",
+   "markt": "1X",
+   "quote": 1.28,
+   "ergebnis": "gewonnen",
+   "endstand": "3:3"
+  },
+  {
+   "id": "2026-12-02-002",
+   "datum": "2026-12-02",
+   "art": "einzel",
+   "heim": "Kilmarnock",
+   "gast": "Hibernian",
+   "markt": "X2",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "1:2"
+  },
+  {
+   "id": "2026-12-02-003",
+   "datum": "2026-12-02",
+   "art": "einzel",
+   "heim": "Aston Villa",
+   "gast": "Everton",
+   "markt": "1X",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-02-004",
+   "datum": "2026-12-02",
+   "art": "einzel",
+   "heim": "Brentford",
+   "gast": "Arsenal",
+   "markt": "X2",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-02-005",
+   "datum": "2026-12-02",
+   "art": "einzel",
+   "heim": "Bournemouth",
+   "gast": "Brighton",
+   "markt": "1X",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-02-006",
+   "datum": "2026-12-02",
+   "art": "live",
+   "heim": "Chelsea",
+   "gast": "Crystal Palace",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.8,
+   "ergebnis": "gewonnen",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-02-007",
+   "datum": "2026-12-02",
+   "art": "live",
+   "heim": "VfL Bochum",
+   "gast": "FC Augsburg",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.8,
+   "ergebnis": "gewonnen",
+   "endstand": "1:2"
+  },
+  {
+   "id": "2026-12-02-008",
+   "datum": "2026-12-02",
+   "art": "live",
+   "heim": "Arosa",
+   "gast": "Celta Vigo",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.85,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-02-mr-001",
+   "datum": "2026-12-02",
+   "art": "moneyrace",
+   "heim": "Viettel",
+   "gast": "Persib Bandung",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "verloren",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-02-mr-002",
+   "datum": "2026-12-02",
+   "art": "moneyrace",
+   "heim": "Port FC",
+   "gast": "Kashima",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-02-mr-003",
+   "datum": "2026-12-02",
+   "art": "moneyrace",
+   "heim": "1. FC Kaiserslautern",
+   "gast": "SC Freiburg",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-02-mr-004",
+   "datum": "2026-12-02",
+   "art": "moneyrace",
+   "heim": "Bayer Leverkusen",
+   "gast": "RB Leipzig",
+   "markt": "Über 4,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "3:2"
+  },
+  {
+   "id": "2026-12-02-mr-005",
+   "datum": "2026-12-02",
+   "art": "moneyrace",
+   "heim": "Benfica B",
+   "gast": "AVS",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.3,
+   "ergebnis": "verloren",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-02-mr-006",
+   "datum": "2026-12-02",
+   "art": "moneyrace",
+   "heim": "Maccabi Haifa",
+   "gast": "Beitar Jerusalem",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-02-mr-007",
+   "datum": "2026-12-02",
+   "art": "moneyrace",
+   "heim": "FC Eindhoven",
+   "gast": "Quick Boys",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-02-mr-008",
+   "datum": "2026-12-02",
+   "art": "moneyrace",
+   "heim": "Falkirk",
+   "gast": "Motherwell",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.3,
+   "ergebnis": "gewonnen",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-02-mr-009",
+   "datum": "2026-12-02",
+   "art": "moneyrace",
+   "heim": "Dundee",
+   "gast": "Celtic",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "gewonnen",
+   "endstand": "1:3"
+  },
+  {
+   "id": "2026-12-02-mr-010",
+   "datum": "2026-12-02",
+   "art": "moneyrace",
+   "heim": "Brentford",
+   "gast": "Arsenal",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-02-mr-011",
+   "datum": "2026-12-02",
+   "art": "moneyrace",
+   "heim": "Deportivo Recoleta",
+   "gast": "Sportivo Luqueno",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:2"
+  },
+  {
+   "id": "2026-12-02-mr-012",
+   "datum": "2026-12-02",
+   "art": "moneyrace",
+   "heim": "Once Caldas",
+   "gast": "Independiente Medellin",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-02-mr-013",
+   "datum": "2026-12-02",
+   "art": "moneyrace",
+   "heim": "New England Revolution",
+   "gast": "Philadelphia Union",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-02-mr-014",
+   "datum": "2026-12-02",
+   "art": "moneyrace",
+   "heim": "St. Louis City",
+   "gast": "Los Angeles FC",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-02-mr-015",
+   "datum": "2026-12-02",
+   "art": "moneyrace",
+   "heim": "San Jose Earthquakes",
+   "gast": "Houston Dynamo",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.3,
+   "ergebnis": "gewonnen",
+   "endstand": "2:1"
   }
  ]
 }
