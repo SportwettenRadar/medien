@@ -1,12 +1,12 @@
 {
  "version": 1,
- "stand": "2026-12-03T08:10:15+01:00",
+ "stand": "2026-12-04T08:10:17+01:00",
  "ligen": [
   {
    "liga": "Bundesliga",
    "spieltag": 11,
    "stand": {
-    "datum": "2026-12-03",
+    "datum": "2026-12-04",
     "spieltage": 11,
     "spiele": 99
    },
@@ -91,13 +91,19 @@
      "spiele": 99
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "Bayern München",
+     "gast": "SC Paderborn 07",
+     "anstoss": "20:30"
+    }
+   ]
   },
   {
    "liga": "2. Bundesliga",
    "spieltag": 13,
    "stand": {
-    "datum": "2026-12-03",
+    "datum": "2026-12-04",
     "spieltage": 13,
     "spiele": 117
    },
@@ -166,15 +172,26 @@
      "spiele": 117
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "Arminia Bielefeld",
+     "gast": "Dynamo Dresden",
+     "anstoss": "18:30"
+    },
+    {
+     "heim": "Energie Cottbus",
+     "gast": "VfL Osnabrück",
+     "anstoss": "18:30"
+    }
+   ]
   },
   {
    "liga": "Premier League",
    "spieltag": 13,
    "stand": {
-    "datum": "2026-12-03",
+    "datum": "2026-12-04",
     "spieltage": 13,
-    "spiele": 129
+    "spiele": 130
    },
    "kennzahlen": {
     "heim_ungeschlagen": [
@@ -233,27 +250,21 @@
      }
     ],
     "tore_schnitt": {
-     "wert": 2.76,
-     "spiele": 129
+     "wert": 2.75,
+     "spiele": 130
     },
     "ueber_2_5_anteil": {
-     "wert": 0.49,
-     "spiele": 129
+     "wert": 0.48,
+     "spiele": 130
     }
    },
-   "spiele_heute": [
-    {
-     "heim": "Tottenham",
-     "gast": "Fulham",
-     "anstoss": "21:00"
-    }
-   ]
+   "spiele_heute": []
   },
   {
    "liga": "La Liga",
    "spieltag": 23,
    "stand": {
-    "datum": "2026-12-03",
+    "datum": "2026-12-04",
     "spieltage": 23,
     "spiele": 141
    },
@@ -301,13 +312,19 @@
      "spiele": 141
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "Alaves",
+     "gast": "Espanyol",
+     "anstoss": "21:00"
+    }
+   ]
   },
   {
    "liga": "Serie A",
    "spieltag": 13,
    "stand": {
-    "datum": "2026-12-03",
+    "datum": "2026-12-04",
     "spieltage": 13,
     "spiele": 130
    },
@@ -387,13 +404,19 @@
      "spiele": 130
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "Bologna",
+     "gast": "AS Roma",
+     "anstoss": "20:45"
+    }
+   ]
   },
   {
    "liga": "Ligue 1",
    "spieltag": 12,
    "stand": {
-    "datum": "2026-12-03",
+    "datum": "2026-12-04",
     "spieltage": 12,
     "spiele": 108
    },
@@ -469,7 +492,13 @@
      "spiele": 108
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "Toulouse",
+     "gast": "Paris Saint Germain",
+     "anstoss": "20:45"
+    }
+   ]
   }
  ]
 }
