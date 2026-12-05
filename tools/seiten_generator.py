@@ -66,6 +66,7 @@ def head(title, desc, path):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/logo-ring-small.png" type="image/png">
 <link rel="stylesheet" href="style.css?v={V}">
+<link rel="stylesheet" href="seiten.css?v=1">
 <script>function loadScript(a){{var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}}loadScript(function(){{beTracker.t({{hash:"e60965c637f67cfd464d124c72f26885"}})}});</script>
 </head>
 <body>
@@ -111,6 +112,7 @@ def page(path, title, desc, eyebrow, h1, inner, ld=None):
 
 <script src="start.js"></script>
 <script src="menu.js?v=4"></script>
+<script src="seiten.js?v=1"></script>
 </body>
 </html>
 """)
@@ -118,6 +120,11 @@ def page(path, title, desc, eyebrow, h1, inner, ld=None):
     v = re.search(r"style\.css\?v=([0-9a-z]+)", ref)
     if v:
         html = re.sub(r"style\.css\?v=[0-9a-z]+", "style.css?v=" + v.group(1), html)
+    # Gemeinsamer Unterseiten-Stil (06.12.2026): Version wie auf risikohinweis.html
+    for datei in ("seiten.css", "seiten.js"):
+        vs = re.search(datei.replace(".", r"\.") + r"\?v=([0-9a-z]+)", ref)
+        if vs:
+            html = re.sub(datei.replace(".", r"\.") + r"\?v=[0-9a-z]+", datei + "?v=" + vs.group(1), html)
     open(os.path.join(REPO, path), "w", encoding="utf-8").write(html)
     return path
 
