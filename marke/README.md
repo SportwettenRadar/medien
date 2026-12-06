@@ -25,7 +25,7 @@ Live unter https://sportwetten-radar.net (Startseite = 3D-Scroll-Fahrt in 4 Szen
 ## Regeln (verbindlich)
 1. Lesbarkeit zuerst: Text und Kacheln heben sich klar vom Hintergrund ab. Hinter Text immer abdunkeln (Verlauf oder Schleier), keine hellen Effekte hinter Schrift.
 2. Beispiel-Inhalte immer als „Beispiel“/„Beispielansicht“ kennzeichnen.
-3. Keine Rendite, keine Einsätze, keine Stufen/Modellwerte, keine Einsatzempfehlung, kein Gewinnversprechen. Zahlen nur Wetten, Treffer, Trefferquote, Ø-Quote, Gewinnschwelle.
+3. Keine Rendite, keine Einsätze, keine Stufen/Modellwerte, keine Einsatzempfehlung, kein Gewinnversprechen. Dieses Dokument regelt nur das Aussehen: Welche Zahlen ein Kanal überhaupt zeigt, entscheidet die jeweilige Kanal-Regel (Homepage: Wetten, Treffer, Trefferquote, Ø-Quote, Gewinnschwelle; Instagram/TikTok/Shorts: derzeit keine Zahlen in Ergebnis-Beiträgen).
 4. Ergebnisse inkl. Testphase immer mit Hinweis „Testphase 18.09.–30.11.2026, mit den Regeln vom 30.11.2026 berechnet“. Nie „Rückrechnung“.
 5. 18+ und „Statistische Einschätzung, keine Gewinngarantie“ auf jeder Werbegrafik.
 
