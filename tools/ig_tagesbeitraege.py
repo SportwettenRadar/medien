@@ -373,16 +373,35 @@ def reel(live, einzel, titel_tag, out):
 .rr u.w{background:#2edb99;color:#0a1620}.rr u.l{background:#26364a;color:#c9d6e3;border:2px solid #3a4f68}
 .rn{font-size:30px;color:#a9b8c8;margin-top:22px}
 """
+    E.CSS_HOCH += f"""
+html,body{{background:#07121a!important}}
+body{{background:#07121a!important}}
+body::before{{content:"";position:absolute;inset:0;z-index:0;background:url(file://{BGDIR}/5-totale_story-1080x1920.jpg) center/cover}}
+body::after{{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(5,13,19,.92) 0%,rgba(5,13,19,.84) 30%,rgba(5,13,19,.64) 60%,rgba(5,13,19,.92) 100%)}}
+.top,.main,.foot,.hook{{z-index:3}}
+h1{{font-family:I!important;font-weight:600!important;letter-spacing:-.04em!important}}
+h1 em{{background:linear-gradient(90deg,#2ee6a6,#4fc3f7)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}}
+.top span{{font-family:B;font-weight:800}}.top span b{{color:#2ee6a6;font-weight:800}}
+.eb{{color:#2ee6a6!important}}
+.bar{{background:linear-gradient(90deg,#2ee6a6,#4fc3f7)!important}}
+.rr{{background:rgba(12,30,44,.95)!important;border:1px solid rgba(150,185,208,.14)!important;border-radius:16px!important}}
+.rr div,.rr b,.rr u{{font-family:I!important}}.rr b,.rr u{{font-weight:600!important}}
+.rr u.w{{background:#2ee6a6!important;color:#07121a!important}}
+.rr u.l{{background:#1b2f40!important;border:2px solid #3a5268!important;color:#bccdd8!important}}
+.rn,.sub{{color:#bccdd8!important}}
+.foot{{font-size:24px!important;color:#8aa2b2!important;gap:10px}}.foot span{{white-space:nowrap}}
+.end .hint{{color:#bccdd8!important}}
+"""
     def fh(f, logo):
         top = f'<div class="top"><img src="{logo}"><span>Sportwetten <b>Radar</b></span></div>'
         if f["typ"] == "tabelle":
             r = "".join(f'<div class="rr"><em>{f["k0"]+i+1}</em><div>{sp}<small>{mk}</small></div><b>{q}</b><u class="{sym(st)[1]}">{sym(st)[0]}</u></div>' for i, (sp, mk, q, st) in enumerate(f["rows"]))
             return (top + f'<div class="main"><div class="eb">{f["eyebrow"]}</div><div class="rt">{r}</div>' +
-                    (f'<div class="rn">{f["rest"]}</div>' if f.get("rest") else "") + '</div><div class="foot"><span>18+ · Keine Gewinngarantie</span><span>@sportwetten_radar</span></div>')
+                    (f'<div class="rn">{f["rest"]}</div>' if f.get("rest") else "") + f'</div><div class="foot"><span>{RECHT}</span><span>@sportwetten_radar</span></div>')
         if f["typ"] == "ende":
             return (top + '<div class="main end"><div class="eb">Sportwetten Radar</div><h1 class="k">Jeder Eintrag. <em>Jeden Tag.</em></h1>'
-                    '<div class="hint">Alle Auswertungen öffentlich im Ergebnis-Kanal, Link in der Bio · 18+ · Keine Gewinngarantie · Glücksspiel kann süchtig machen · check-dein-spiel.de</div></div>')
-        return orig(f, logo).replace("<span>sportwetten-radar.net</span>", "<span>@sportwetten_radar</span>")
+                    '<div class="hint">Alle Auswertungen öffentlich im Ergebnis-Kanal, Link in der Bio · 18+ · Statistische Einschätzung, keine Gewinngarantie · Glücksspiel kann süchtig machen · check-dein-spiel.de</div></div>')
+        return orig(f, logo).replace("<span>18+ · Keine Gewinngarantie</span>", f"<span>{RECHT}</span>").replace("<span>sportwetten-radar.net</span>", "<span>@sportwetten_radar</span>")
     E.folie_html = fh
     folien = [{"typ": "hook", "dauer": 2.6, "text": f"Auswertung\nvom [[{titel_tag}.]]"}]
     MAXR = 8
