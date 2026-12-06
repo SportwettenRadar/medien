@@ -70,6 +70,35 @@ li{font-size:46px}
 .hook h1{font-size:124px}
 """
 HOCH = False
+NEU = True   # Design 06.12.2026 (Nachtstadion); False = alter Look
+BG = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "marke", "stadion")
+
+
+def theme():
+    """Overlay Nachtstadion: Stadion-Hintergrund, Inter-Überschriften, Verlaufswort, Mint/Blau, Pflichttext."""
+    if not NEU:
+        return ""
+    bg = "5-totale_story-1080x1920.jpg" if HOCH else "1-stadion_quer-1920x1080.jpg"
+    scr = ("linear-gradient(180deg,rgba(5,13,19,.92) 0%,rgba(5,13,19,.84) 30%,rgba(5,13,19,.64) 60%,rgba(5,13,19,.92) 100%)" if HOCH else
+           "linear-gradient(90deg,rgba(5,13,19,.90) 0%,rgba(5,13,19,.78) 45%,rgba(5,13,19,.55) 100%)")
+    gr = ("h1{font-size:92px!important}h1.k{font-size:74px!important}.hook h1{font-size:104px!important}h1,.sub,li{overflow-wrap:anywhere}\n" if HOCH else "h1{font-size:96px}h1.k{font-size:76px}\n")
+    return gr + f"""
+html,body{{background:#07121a!important}}body{{background:#07121a!important}}
+body::before{{content:"";position:absolute;inset:0;z-index:0;background:url(file://{BG}/{bg}) center/cover}}
+body::after{{content:"";position:absolute;inset:0;z-index:1;background:{scr}}}
+.top,.main,.foot,.hook{{z-index:3}}
+h1{{font-family:I!important;font-weight:600!important;letter-spacing:-.04em!important}}
+h1 em{{background:linear-gradient(90deg,#2ee6a6,#4fc3f7)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}}
+.top span{{font-family:B;font-weight:800}}.top span b{{color:#2ee6a6;font-weight:800}}
+.eb{{color:#2ee6a6!important}}.bar{{background:linear-gradient(90deg,#2ee6a6,#4fc3f7)!important}}
+li i{{background:#2ee6a6!important;color:#07121a!important}}
+.sub,li,.end .hint{{color:#bccdd8!important}}li b{{color:#eaf3f8!important}}
+.pn{{background:rgba(12,30,44,.95)!important;border:1px solid rgba(150,185,208,.14)!important;border-radius:16px!important}}
+.gp,.ez{{background:rgba(7,18,26,.9)!important;border:1px solid rgba(150,185,208,.18)!important}}
+.pn i.w,.lg i.w{{background:#2ee6a6!important}}.pn i.l,.lg i.l{{background:#1b2f40!important;border:2px solid #3a5268!important}}
+.lg{{color:#bccdd8!important}}
+.foot{{color:#8aa2b2!important}}.foot span{{white-space:nowrap}}
+"""
 
 
 def esc(s):
@@ -78,7 +107,7 @@ def esc(s):
 
 def folie_html(f, logo):
     top = f'<div class="top"><img src="{logo}"><span>Sportwetten <b>Radar</b></span></div>'
-    foot = '<div class="foot"><span>18+ · Keine Gewinngarantie</span><span>sportwetten-radar.net</span></div>'
+    foot = '<div class="foot"><span>18+ · Statistische Einschätzung, keine Gewinngarantie</span><span>sportwetten-radar.net</span></div>'
     t = f["typ"]
     if t == "hook":
         body = (f'<div class="main hook"><h1>{esc(f["text"]).replace(chr(10),"<br>")}</h1><div class="bar"></div></div>')
@@ -101,7 +130,7 @@ def folie_html(f, logo):
                 '<div class="row"><span>Warteliste</span><b>Telegram-Bot @KILivewetten_bot</b></div>'
                 '<div class="row"><span>Ergebnisse</span><b>t.me/sportwettenradar</b></div>'
                 '<div class="row"><span>Trackrecord</span><b>sportwetten-radar.net</b></div></div>'
-                + ('<div class="hint">Ganzes Video auf unserem Kanal · 18+ · Glücksspiel kann süchtig machen · check-dein-spiel.de</div></div>' if HOCH else '<div class="hint">Links in der Beschreibung · 18+ · Glücksspiel kann süchtig machen · check-dein-spiel.de</div></div>'))
+                + ('<div class="hint">Ganzes Video auf unserem Kanal · 18+ · Statistische Einschätzung, keine Gewinngarantie · Glücksspiel kann süchtig machen · check-dein-spiel.de</div></div>' if HOCH else '<div class="hint">Links in der Beschreibung · 18+ · Statistische Einschätzung, keine Gewinngarantie · Glücksspiel kann süchtig machen · check-dein-spiel.de</div></div>'))
         foot = ""
     else:
         raise ValueError(t)
@@ -112,7 +141,7 @@ def render(spec, homepage, tmp):
     from playwright.sync_api import sync_playwright
     fonts = "file://" + os.path.abspath(os.path.join(homepage, "assets/fonts"))
     logo = "file://" + os.path.abspath(os.path.join(homepage, "logo-icon.png"))
-    css = CSS.replace("FONTS", fonts).replace("WPX", str(W)).replace("HPX", str(H)) + (CSS_HOCH if HOCH else "")
+    css = CSS.replace("FONTS", fonts).replace("WPX", str(W)).replace("HPX", str(H)) + (CSS_HOCH if HOCH else "") + theme()
     pngs = []
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path="/opt/pw-browsers/chromium")
@@ -160,7 +189,7 @@ def thumb(spec, homepage, out):
     from playwright.sync_api import sync_playwright
     fonts = "file://" + os.path.abspath(os.path.join(homepage, "assets/fonts"))
     logo = "file://" + os.path.abspath(os.path.join(homepage, "logo-icon.png"))
-    css = CSS.replace("FONTS", fonts).replace("WPX", str(W)).replace("HPX", str(H))
+    css = CSS.replace("FONTS", fonts).replace("WPX", str(W)).replace("HPX", str(H)) + theme()
     t = spec.get("thumb", {"eyebrow": spec["folien"][0].get("eyebrow", ""), "text": spec["folien"][0]["text"]})
     f = {"typ": "titel", **t}
     with sync_playwright() as p:

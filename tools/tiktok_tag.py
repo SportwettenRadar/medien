@@ -45,10 +45,10 @@ def reel(d, live, ein, out):
         if f["typ"] == "dots":
             leg = '<div class="lg"><span><i class="w"></i>gewonnen</span><span><i class="l"></i>verloren</span></div>'
             return (top + f'<div class="main"><div class="eb">{f["eyebrow"]}</div><div class="pn">{f["html"]}</div>{leg}</div>'
-                    '<div class="foot"><span>18+ · Keine Gewinngarantie</span><span>@sportwetten.radar</span></div>')
+                    '<div class="foot"><span>18+ · Statistische Einschätzung, keine Gewinngarantie</span><span>@sportwetten.radar</span></div>')
         if f["typ"] == "ende":
             return (top + '<div class="main end"><div class="eb">Sportwetten Radar</div><h1 class="k">Jeder Eintrag. <em>Jeden Tag.</em></h1>'
-                    '<div class="hint">18+ · Keine Gewinngarantie · Glücksspiel kann süchtig machen · check-dein-spiel.de</div></div>')
+                    '<div class="hint">18+ · Statistische Einschätzung, keine Gewinngarantie · Glücksspiel kann süchtig machen · check-dein-spiel.de</div></div>')
         return orig(f, logo).replace("<span>sportwetten-radar.net</span>", "<span>@sportwetten.radar</span>")
     E.folie_html = fh
     tag = f"{WK[d.weekday()]} {dm(d)}"
