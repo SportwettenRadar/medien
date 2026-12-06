@@ -13,12 +13,16 @@ import argparse, datetime as dt, json, os, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ig_spezial as s
 import ig_ergebnis_css as C
+s.RINGS = ""   # Design 06.12.2026: Stadion-Hintergrund statt Radarringen
+RECHT = "18+ · Statistische Einschätzung, keine Gewinngarantie"
+NUM = ["01"]   # Nummer im Label (01 Ergebnisse, 02 Woche/Monat)
 
 WT = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
 WK = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
 MON = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
 STATUS_OK = {"gewonnen", "verloren", "storniert"}
 PFLICHT = "18+ · Keine Gewinngarantie · Glücksspiel kann süchtig machen · check-dein-spiel.de"
+BGDIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "marke", "stadion")
 HASH = "#Fußball #Statistik #Analyse"
 # V3-Umstellung (Bot 0112a, Daniel 01.12.2026): Live-Einträge bis Betriebstag 30.11. stammen von den damals laufenden Modellen,
 # Telegram/Homepage rechnen diese Zeit als Testphase nach. Instagram zeigt die echten Einträge, ohne Live-Zahl auf der Abschlusskarte.
@@ -267,8 +271,8 @@ def abschluss_seite(wt, daten, story=False):
 
 
 def page(eb, inner, story=False):
-    return (f'<div class="{"story" if story else ""}">' + s.RINGS + '<div class="top"><img src="LOGO"><span>Sportwetten Radar</span></div>'
-            f'<div class="eb">{eb}</div>{inner}<div class="foot"><span>18+ · Keine Gewinngarantie</span><span>@sportwetten_radar</span></div></div>')
+    return (f'<div class="{"story" if story else ""}">' + s.RINGS + '<div class="top"><img src="LOGO"><span>Sportwetten <b>Radar</b></span></div>'
+            f'<div class="eb">{NUM[0]} · {eb}</div>{inner}<div class="foot"><span>{RECHT}</span><span>@sportwetten_radar</span></div></div>')
 
 
 def tabellen(titel, rs, k0_max=12, story=False, hinweis=None):
@@ -312,6 +316,29 @@ def mr_dots_row(lab, sub, ds, vor_start):
     return dots_row(lab, sub, ds)
 
 
+def theme(hoehe):
+    bg = "5-totale_story-1080x1920.jpg" if hoehe == 1920 else "1-stadion_feed-1080x1350.jpg"
+    scr = ("linear-gradient(180deg,rgba(5,13,19,.92) 0%,rgba(5,13,19,.84) 30%,rgba(5,13,19,.62) 60%,rgba(5,13,19,.90) 100%)" if hoehe == 1920 else
+           "linear-gradient(180deg,rgba(5,13,19,.88) 0%,rgba(5,13,19,.74) 35%,rgba(5,13,19,.55) 65%,rgba(5,13,19,.90) 100%)")
+    return f"""
+html,body{{background:#07121a!important}}
+body::before{{content:"";position:absolute;inset:0;z-index:0;background:url(file://{BGDIR}/{bg}) center/cover}}
+body::after{{content:"";position:absolute;inset:0;z-index:1;background:{scr}}}
+.top,.eb,.main,.tb,.foot,.tag{{z-index:3}}
+h1,h1.c{{font-family:I!important;font-weight:600!important;letter-spacing:-.04em!important}}
+h1 em,.ab .bn i{{background:linear-gradient(90deg,#2ee6a6,#4fc3f7);-webkit-background-clip:text;background-clip:text;color:transparent!important}}
+.top span{{font-family:B;font-weight:800}}.top span b{{color:#2ee6a6;font-weight:800}}
+.eb{{color:#2ee6a6!important}}
+.tr,.row,.wr,.p,.ab .bk,.d{{background:rgba(12,30,44,.95)!important;border:1px solid rgba(150,185,208,.14)!important;border-radius:16px!important}}
+.tr u,.wr b,.ab .bn,.ok,.no,.d b{{font-family:I!important;font-weight:600!important}}
+.tr u.w,.ok,.leg u:not(.l),.p.n i{{background:#2ee6a6!important;color:#07121a!important}}
+.dt i:not(.l),.dots i:not(.l),.leg i:not(.l){{background:#2ee6a6!important}}
+.tr u.l,.dt i.l,.dots i.l,.leg i.l,.leg u.l{{background:#1b2f40!important;border:2px solid #3a5268!important}}
+.foot{{font-size:20px!important;align-items:flex-end;color:#8aa2b2!important;gap:16px}}.foot span{{white-space:nowrap}}
+.sub,.note,.nl{{color:#bccdd8!important}}
+"""
+
+
 def render_html(seiten, css, hoehe, outdir, prefix):
     from playwright.sync_api import sync_playwright
     logo = "file://" + os.path.join(s.HOME, "logo-icon.png")
@@ -321,7 +348,7 @@ def render_html(seiten, css, hoehe, outdir, prefix):
         for i, h in enumerate(seiten, 1):
             pg = b.new_page(viewport={"width": 1080, "height": hoehe})
             f = os.path.join(tmp, f"{prefix}{i}.html")
-            open(f, "w", encoding="utf-8").write(f'<html><head><meta charset="utf-8"><style>{css}html,body{{height:{hoehe}px!important}}</style></head><body>{h.replace("LOGO", logo)}</body></html>')
+            open(f, "w", encoding="utf-8").write(f'<html><head><meta charset="utf-8"><style>{css}html,body{{height:{hoehe}px!important}}{theme(hoehe)}</style></head><body>{h.replace("LOGO", logo)}</body></html>')
             pg.goto("file://" + f); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(250)
             # lange Spielnamen verkleinern statt abschneiden
             pg.evaluate("document.querySelectorAll('.tr div').forEach(e=>{let f=parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>e.clientWidth+1&&f>16){f-=1;e.style.fontSize=f+'px'}})")
@@ -379,6 +406,7 @@ def main():
     ap.add_argument("--medien", required=True); ap.add_argument("--modus", choices=["tag", "woche", "monat"], required=True)
     ap.add_argument("--datum", required=True); ap.add_argument("--out", required=True); ap.add_argument("--ohne-reel", action="store_true")
     a = ap.parse_args()
+    NUM[0] = "01" if a.modus == "tag" else "02"
     sig, stand = lade(a.medien); os.makedirs(a.out, exist_ok=True)
     heute = D(a.datum)
     css = s.CSS.replace("FONTS", "file://" + os.path.join(s.HOME, "assets/fonts")) + C.BASE + C.TAB + C.WOCHE + EXTRA + EX2 + EX3 + EX4 + EX5
