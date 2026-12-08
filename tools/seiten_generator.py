@@ -996,6 +996,101 @@ WISSEN = [
   Setze nie mehr, als du bereit bist zu verlieren. Ab 18. Hilfe bei Spielproblemen:
   <a href="https://www.check-dein-spiel.de" target="_blank" rel="noopener">check-dein-spiel.de</a>.</p>
 """, "2026-12-01"),
+    ("warnsignale-spielsucht.html",
+     "Warnsignale Spielsucht: wann Sportwetten zum Problem werden — Sportwetten Radar",
+     "Woran erkennst du, dass Wetten nicht mehr nur Spaß ist? Die wichtigsten Warnsignale einer Glücksspielsucht, typische Muster bei Sportwetten und wo du kostenlos und anonym Hilfe bekommst.",
+     "Wissen", "Warnsignale Spielsucht",
+     """
+  <p>Für die meisten Menschen bleiben Sportwetten ein Hobby. Bei manchen kippt es: Das Wetten bestimmt den Tag,
+  Verluste werden verheimlicht, Grenzen gelten nicht mehr. Glücksspielsucht ist eine anerkannte Erkrankung und
+  keine Charakterschwäche. Diese Seite zeigt die wichtigsten Warnsignale und wo du Hilfe bekommst.
+  Sie ersetzt keine Diagnose, sie soll dir helfen, ehrlich hinzuschauen.</p>
+
+  <h2><span class="num">01</span>Wann aus Spaß ein Problem wird</h2>
+  <p>Nach dem Glücksspiel-Survey 2025 zeigen in Deutschland rund 2,2 % der 18- bis 70-Jährigen eine Störung durch
+  Glücksspielen, leicht, mittel oder schwer ausgeprägt. Sportwetten gehören zu den Spielformen, bei denen das vorkommt.
+  Eine Sucht entsteht selten über Nacht. Meist verschiebt sich das Verhalten schrittweise, und Betroffene merken es als Letzte.
+  Deshalb lohnt es sich, die Warnsignale zu kennen, bevor es ernst wird.</p>
+
+  <h2><span class="num">02</span>Die wichtigsten Warnsignale</h2>
+  <ul>
+    <li><b>Wetten bestimmt deine Gedanken.</b> Du denkst auch bei der Arbeit, beim Essen oder mit der Familie an Spiele, Quoten und die nächste Wette.</li>
+    <li><b>Die Einsätze werden größer.</b> Kleine Beträge reichen nicht mehr, damit es sich spannend anfühlt.</li>
+    <li><b>Aufhören klappt nicht.</b> Du nimmst dir Pausen oder Grenzen vor und hältst sie nicht ein.</li>
+    <li><b>Ohne Wetten bist du unruhig oder gereizt.</b> Eine Pause fühlt sich an wie Entzug.</li>
+    <li><b>Wetten als Flucht.</b> Du wettest, um Stress, Ärger oder schlechte Stimmung zu vergessen.</li>
+    <li><b>Verluste zurückholen.</b> Nach einem Verlust willst du es sofort wieder reinholen, oft mit höherem Einsatz.</li>
+    <li><b>Verheimlichen.</b> Du verschweigst, wie oft oder wie viel du wettest, oder schönst die Zahlen vor dir selbst.</li>
+    <li><b>Wichtiges leidet.</b> Beziehung, Freundschaften, Schlaf, Arbeit oder Ausbildung kommen zu kurz.</li>
+    <li><b>Geldnot.</b> Du leihst dir Geld, überziehst dein Konto oder sparst an Dingen, die du eigentlich brauchst.</li>
+  </ul>
+  <p class="wissen-note">Je mehr dieser Punkte auf dich zutreffen, desto ernster solltest du sie nehmen. Schon einer ist ein Grund, genauer hinzuschauen.</p>
+
+  <h2><span class="num">03</span>Typische Muster bei Sportwetten</h2>
+  <p>Bei Sportwetten zeigen sich die Warnsignale oft auf eine bestimmte Art:</p>
+  <ul>
+    <li>Du wettest auf Ligen und Spiele, die dich ohne Wette gar nicht interessieren würden.</li>
+    <li>Du schaust nachts Live-Spiele, nur weil eine Wette läuft, und setzt direkt die nächste.</li>
+    <li>Du prüfst ständig Quoten und Ergebnisse, auch wenn du eigentlich etwas anderes tust.</li>
+    <li>Du zahlst erneut ein, obwohl dein selbst gesetztes <a href="budget-sportwetten-festlegen.html">Budget</a> schon aufgebraucht ist.</li>
+    <li>Gewinne setzt du sofort wieder ein, statt sie stehen zu lassen.</li>
+    <li>Eine <a href="verlustserien.html">Verlustserie</a> fühlt sich an, als müsse jetzt „endlich mal“ etwas kommen.</li>
+  </ul>
+
+  <h2><span class="num">04</span>Was du sofort tun kannst</h2>
+  <ol>
+    <li><b>Pause einlegen.</b> Lösche Wett-Apps vom Handy und melde dich bei den Anbietern ab, mindestens für ein paar Wochen.</li>
+    <li><b>Mit jemandem reden.</b> Eine vertraute Person oder eine Beratungsstelle hilft, ehrlich hinzuschauen. Allein ist das schwer.</li>
+    <li><b>Selbsttest machen.</b> Auf <a href="https://www.check-dein-spiel.de" target="_blank" rel="noopener">check-dein-spiel.de</a> gibt es einen kostenlosen
+    Selbsttest und das Online-Programm „Check Out“, mit dem du dein Spielverhalten Schritt für Schritt hinterfragen kannst.</li>
+    <li><b>Sperre beantragen.</b> Über das bundesweite Sperrsystem OASIS kannst du dich selbst sperren lassen.
+    Eine Selbstsperre gilt mindestens drei Monate, auch für Sportwetten, und wird beim Regierungspräsidium Darmstadt beantragt, inzwischen auch online.</li>
+    <li><b>Kostenlos anrufen.</b> Das Beratungstelefon des Bundesinstituts für Öffentliche Gesundheit (BIÖG, früher BZgA)
+    erreichst du unter <a href="tel:08001372700">0800 1 37 27 00</a>, kostenlos und auf Wunsch anonym.</li>
+  </ol>
+
+  <h2><span class="num">05</span>Wenn du dir Sorgen um jemand anderen machst</h2>
+  <p>Auch Angehörige und Freunde können sich beraten lassen, unter derselben Nummer und auf
+  <a href="https://www.check-dein-spiel.de" target="_blank" rel="noopener">check-dein-spiel.de</a>.
+  Sprich die Person ruhig und ohne Vorwürfe an, und übernimm keine Schulden für sie. Bei begründetem Verdacht können
+  Angehörige im Sperrsystem OASIS auch eine Fremdsperre beantragen.</p>
+
+  <h2><span class="num">06</span>Das Video dazu</h2>
+  <div class="yt-embed" data-yt="9tY3Lks6zmw">
+    <button type="button" class="yt-load" aria-label="Video von YouTube laden">▶ Video laden: Wann aus Spaß ein Problem wird</button>
+    <p class="wissen-note">Mit dem Klick lädst du das Video von YouTube (Google). Dabei werden Daten an YouTube übertragen.
+    Mehr dazu in der <a href="datenschutz.html#youtube">Datenschutzerklärung</a>.</p>
+  </div>
+  <style>
+    .yt-embed { margin-top: 16px; }
+    .yt-embed .yt-load { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0a1620; color: #fff; border: 1px solid var(--line); border-radius: 12px; font: inherit; font-size: 16px; cursor: pointer; }
+    .yt-embed .yt-load:hover, .yt-embed .yt-load:focus-visible { border-color: var(--accent); }
+    .yt-embed iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px; }
+  </style>
+  <script>
+  (function () {
+    document.querySelectorAll(".yt-embed").forEach(function (box) {
+      var btn = box.querySelector(".yt-load");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var f = document.createElement("iframe");
+        f.src = "https://www.youtube-nocookie.com/embed/" + box.getAttribute("data-yt") + "?autoplay=1&rel=0";
+        f.title = "Wann aus Spaß ein Problem wird: Warnsignale und wo es Hilfe gibt";
+        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        f.allowFullscreen = true;
+        btn.replaceWith(f);
+      });
+    });
+  })();
+  </script>
+
+  <h2><span class="num">07</span>Was Sportwetten Radar daraus macht</h2>
+  <p>Wir vermitteln keine Wetten, nehmen kein Wettgeld an und geben keine Einsatzempfehlung. Unsere Live-Wetten sind
+  eine statistische Einschätzung, keine Garantie. Wenn du merkst, dass dir das Wetten über den Kopf wächst, ist eine
+  Pause wichtiger als jede Meldung von uns. Dein Abo kannst du über die Seite <a href="kuendigen.html">Verträge hier kündigen</a> beenden.
+  Wetten kann Geld kosten. Ab 18. Hilfe bei Spielproblemen:
+  <a href="https://www.check-dein-spiel.de" target="_blank" rel="noopener">check-dein-spiel.de</a> · 0800 1 37 27 00.</p>
+""", "2026-12-08"),
 ]
 
 
@@ -1007,7 +1102,7 @@ WISSEN_KAT = [
     ("live", "Live-Wetten verstehen", "Wie Live-Wetten und Über/Unter funktionieren und was Spieldaten verraten.",
      ["live-wetten-ueber-unter.html", "ueber-1-5-tore.html", "tore-zweite-halbzeit.html", "lohnen-sich-live-wetten.html", "live-wetten-analyse.html"]),
     ("risiko", "Risiko & Verantwortung", "Verlustserien, Einsatz und der verantwortungsvolle Umgang mit Sportwetten.",
-     ["verlustserien.html", "budget-sportwetten-festlegen.html"]),
+     ["verlustserien.html", "budget-sportwetten-festlegen.html", "warnsignale-spielsucht.html"]),
     ("serioes", "Seriosität & Telegram", "Woran du seriöse Angebote erkennst und wie Wett-Analysen auf Telegram funktionieren.",
      ["seriose-tippgeber-erkennen.html", "sportwetten-telegram.html"]),
     ("ergebnisse", "Monatsberichte", "Alle Ergebnisse, auch die schwachen, dauerhaft einsehbar.",
