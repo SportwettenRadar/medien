@@ -11,7 +11,7 @@ Reihenfolge laut Auftrag. Erledigt = auf der Homepage veröffentlicht.
 | 5 | Einzelwette oder Kombiwette? | | veröffentlicht 17.11.2026, Indexierung beantragen (Daniel) |
 | 6 | Erwartungswert bei Sportwetten | erwartungswert-sportwetten.html | veröffentlicht 24.11.2026, Indexierung beantragen (Daniel); Video rANGkwYSyFc eingebettet 01.12.2026; Kategorie Quoten & Rendite |
 | 7 | Budget für Sportwetten festlegen | budget-sportwetten-festlegen.html | veröffentlicht 01.12.2026, Indexierung beantragen (Daniel); Kategorie Risiko & Verantwortung; Video BBoizzGlDMo eingebettet 01.12.2026 |
-| 8 | Warnsignale Spielsucht | warnsignale-spielsucht.html | Vorschau 08.12.2026 (Branch seo-seite-8), wartet auf Freigabe; Kategorie Risiko & Verantwortung; Video 9tY3Lks6zmw eingebettet |
+| 8 | Warnsignale Spielsucht | warnsignale-spielsucht.html | veröffentlicht 08.12.2026, Indexierung beantragen (Daniel); Kategorie Risiko & Verantwortung; Video 9tY3Lks6zmw eingebettet |
 
 Danach eigene Vorschläge mit Begründung.
 
