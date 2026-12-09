@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-09T07:11:06+01:00",
+ "stand": "2026-12-09T08:10:15+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -11482,6 +11482,204 @@
    "quote": 1.25,
    "ergebnis": "gewonnen",
    "endstand": "0:2"
+  },
+  {
+   "id": "2026-12-08-001",
+   "datum": "2026-12-08",
+   "art": "einzel",
+   "heim": "Amarante",
+   "gast": "AVS",
+   "markt": "1X",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-08-002",
+   "datum": "2026-12-08",
+   "art": "einzel",
+   "heim": "Vicenza Virtus",
+   "gast": "Mantova",
+   "markt": "X2",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "1:4"
+  },
+  {
+   "id": "2026-12-08-003",
+   "datum": "2026-12-08",
+   "art": "einzel",
+   "heim": "Carrarese",
+   "gast": "Pisa",
+   "markt": "X2",
+   "quote": 1.44,
+   "ergebnis": "verloren",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-08-004",
+   "datum": "2026-12-08",
+   "art": "einzel",
+   "heim": "Millwall",
+   "gast": "Sheffield Utd",
+   "markt": "Heim trifft",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:2"
+  },
+  {
+   "id": "2026-12-08-005",
+   "datum": "2026-12-08",
+   "art": "einzel",
+   "heim": "Blackburn",
+   "gast": "Norwich",
+   "markt": "X2",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "2:2"
+  },
+  {
+   "id": "2026-12-08-006",
+   "datum": "2026-12-08",
+   "art": "live",
+   "heim": "Amarante",
+   "gast": "AVS",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.8,
+   "ergebnis": "verloren",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-08-007",
+   "datum": "2026-12-08",
+   "art": "live",
+   "heim": "Ceramica Cleopatra",
+   "gast": "El Mokawloon",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.95,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-08-008",
+   "datum": "2026-12-08",
+   "art": "live",
+   "heim": "Cambridge United",
+   "gast": "Exeter City",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.8,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-08-mr-001",
+   "datum": "2026-12-08",
+   "art": "moneyrace",
+   "heim": "Benevento",
+   "gast": "Padova",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-08-mr-002",
+   "datum": "2026-12-08",
+   "art": "moneyrace",
+   "heim": "Carrarese",
+   "gast": "Pisa",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.3,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-08-mr-003",
+   "datum": "2026-12-08",
+   "art": "moneyrace",
+   "heim": "Amarante",
+   "gast": "AVS",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "verloren",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-08-mr-004",
+   "datum": "2026-12-08",
+   "art": "moneyrace",
+   "heim": "National Bank of Egypt",
+   "gast": "El Gouna FC",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "3:0"
+  },
+  {
+   "id": "2026-12-08-mr-005",
+   "datum": "2026-12-08",
+   "art": "moneyrace",
+   "heim": "Al Hussein",
+   "gast": "Al Seeb",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "verloren",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-08-mr-006",
+   "datum": "2026-12-08",
+   "art": "moneyrace",
+   "heim": "Siwelele",
+   "gast": "Durban City",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "verloren",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-08-mr-007",
+   "datum": "2026-12-08",
+   "art": "moneyrace",
+   "heim": "Ceramica Cleopatra",
+   "gast": "El Mokawloon",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.62,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-08-mr-008",
+   "datum": "2026-12-08",
+   "art": "moneyrace",
+   "heim": "Cambridge United",
+   "gast": "Exeter City",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-08-mr-009",
+   "datum": "2026-12-08",
+   "art": "moneyrace",
+   "heim": "QPR",
+   "gast": "Wolves",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-08-mr-010",
+   "datum": "2026-12-08",
+   "art": "moneyrace",
+   "heim": "Millonarios",
+   "gast": "Deportivo Cali",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:2"
   }
  ]
 }
