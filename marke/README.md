@@ -19,7 +19,7 @@ Live unter https://sportwetten-radar.net (Startseite = 3D-Scroll-Fahrt in 4 Szen
 
 ## Bausteine
 - Glas-Kachel: dunkel, fast deckend (95 %), 1 px Linie, Radius 16, Label oben (Plex Mono) + große Zahl + Mint-Balken
-- Telegram-Handy-Mockup mit Meldung „Live-Wette · Über 2,5 Tore · Minute 68 · Quote 1,85“ und Etikett „Beispielansicht“
+- Telegram-Handy-Mockup mit Meldung „Live-Wette · Über 2,5 Tore · Minute 68 · Quote 1,55“ und Etikett „Beispielansicht“
 - Große Zahl mit Verlauf Weiß→Mint (Trefferquote), darunter Kennzahlen-Reihe (Live-Wetten, Treffer, Ø-Quote, Gewinnschwelle in Rot)
 
 ## Regeln (verbindlich)
