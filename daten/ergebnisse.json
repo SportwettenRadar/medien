@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-08T08:10:03+01:00",
+ "stand": "2026-12-09T08:10:00+01:00",
  "tage": [
   {
    "datum": "2026-09-01",
@@ -2370,6 +2370,46 @@
     "rendite": 3.8,
     "gewinn": 12.1
    }
+  },
+  {
+   "datum": "2026-12-08",
+   "rueckrechnung": false,
+   "live": {
+    "wetten": 3,
+    "treffer": 1,
+    "rendite": -40.0,
+    "gewinn": -1.2,
+    "quote": 1.85
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 4
+   },
+   "moneyrace": {
+    "basis": "betriebstag",
+    "tipps": 10,
+    "treffer": 6,
+    "quote": 1.31,
+    "verlustserie": 3,
+    "abgebrochen": 0,
+    "serien": {
+     "gestartet": 4,
+     "beendet_step1": 2,
+     "beendet_step2": 1,
+     "beendet_step3_4": 1,
+     "beendet_ab5": 0,
+     "erreicht5": 0,
+     "erreicht10": 0,
+     "erreicht15": 0,
+     "erreicht20": 0
+    }
+   },
+   "seitStart": {
+    "wetten": 321,
+    "treffer": 179,
+    "rendite": 3.4,
+    "gewinn": 10.9
+   }
   }
  ],
  "wochen": [
@@ -2808,10 +2848,10 @@
    "jahr": 2026,
    "basis": "betriebstag",
    "ab": "2026-11-20",
-   "bis": "2026-12-07",
-   "tipps": 325,
-   "treffer": 247,
-   "quote": 1.29,
+   "bis": "2026-12-08",
+   "tipps": 335,
+   "treffer": 253,
+   "quote": 1.3,
    "verlustserie": 3,
    "abgebrochen": 1
   }
