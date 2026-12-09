@@ -1,12 +1,160 @@
 {
  "version": 1,
- "stand": "2026-12-08T08:10:16+01:00",
+ "stand": "2026-12-09T08:10:15+01:00",
  "ligen": [
+  {
+   "liga": "Bundesliga",
+   "spieltag": 12,
+   "stand": {
+    "datum": "2026-12-09",
+    "spieltage": 12,
+    "spiele": 108
+   },
+   "kennzahlen": {
+    "heim_ungeschlagen": [
+     {
+      "team": "Bayern München",
+      "heimspiele": 6,
+      "siege": 4,
+      "remis": 2,
+      "niederlagen": 0
+     },
+     {
+      "team": "Werder Bremen",
+      "heimspiele": 6,
+      "siege": 4,
+      "remis": 2,
+      "niederlagen": 0
+     }
+    ],
+    "auswaerts_immer_getroffen": [
+     {
+      "team": "FSV Mainz 05",
+      "auswaertsspiele": 6
+     },
+     {
+      "team": "FC Augsburg",
+      "auswaertsspiele": 5
+     },
+     {
+      "team": "SC Freiburg",
+      "auswaertsspiele": 5
+     }
+    ],
+    "heim_immer_getroffen": [
+     {
+      "team": "FC Augsburg",
+      "heimspiele": 7
+     },
+     {
+      "team": "SC Freiburg",
+      "heimspiele": 7
+     },
+     {
+      "team": "Bayer Leverkusen",
+      "heimspiele": 6
+     },
+     {
+      "team": "Bayern München",
+      "heimspiele": 6
+     },
+     {
+      "team": "Borussia Dortmund",
+      "heimspiele": 6
+     },
+     {
+      "team": "Eintracht Frankfurt",
+      "heimspiele": 6
+     },
+     {
+      "team": "RB Leipzig",
+      "heimspiele": 6
+     },
+     {
+      "team": "Werder Bremen",
+      "heimspiele": 6
+     }
+    ],
+    "tore_schnitt": {
+     "wert": 3.43,
+     "spiele": 108
+    },
+    "ueber_2_5_anteil": {
+     "wert": 0.69,
+     "spiele": 108
+    }
+   },
+   "spiele_heute": []
+  },
+  {
+   "liga": "2. Bundesliga",
+   "spieltag": 14,
+   "stand": {
+    "datum": "2026-12-09",
+    "spieltage": 14,
+    "spiele": 126
+   },
+   "kennzahlen": {
+    "heim_ungeschlagen": [
+     {
+      "team": "1. FC Heidenheim",
+      "heimspiele": 7,
+      "siege": 4,
+      "remis": 3,
+      "niederlagen": 0
+     },
+     {
+      "team": "Hertha BSC",
+      "heimspiele": 6,
+      "siege": 6,
+      "remis": 0,
+      "niederlagen": 0
+     }
+    ],
+    "auswaerts_immer_getroffen": [
+     {
+      "team": "1. FC Heidenheim",
+      "auswaertsspiele": 7
+     },
+     {
+      "team": "1. FC Nürnberg",
+      "auswaertsspiele": 6
+     }
+    ],
+    "heim_immer_getroffen": [
+     {
+      "team": "1. FC Magdeburg",
+      "heimspiele": 7
+     },
+     {
+      "team": "FC St. Pauli",
+      "heimspiele": 7
+     },
+     {
+      "team": "Dynamo Dresden",
+      "heimspiele": 6
+     },
+     {
+      "team": "Hertha BSC",
+      "heimspiele": 6
+     }
+    ],
+    "tore_schnitt": {
+     "wert": 2.94,
+     "spiele": 126
+    },
+    "ueber_2_5_anteil": {
+     "wert": 0.6,
+     "spiele": 126
+    }
+   },
+   "spiele_heute": []
+  },
   {
    "liga": "La Liga",
    "spieltag": 23,
    "stand": {
-    "datum": "2026-12-08",
+    "datum": "2026-12-09",
     "spieltage": 23,
     "spiele": 151
    },
@@ -48,15 +196,179 @@
      "spiele": 151
     }
    },
+   "spiele_heute": [
+    {
+     "heim": "Rayo Vallecano",
+     "gast": "Athletic Club",
+     "anstoss": "20:00"
+    }
+   ]
+  },
+  {
+   "liga": "Serie A",
+   "spieltag": 14,
+   "stand": {
+    "datum": "2026-12-09",
+    "spieltage": 14,
+    "spiele": 140
+   },
+   "kennzahlen": {
+    "heim_ungeschlagen": [
+     {
+      "team": "AS Roma",
+      "heimspiele": 7,
+      "siege": 6,
+      "remis": 1,
+      "niederlagen": 0
+     },
+     {
+      "team": "Inter",
+      "heimspiele": 7,
+      "siege": 7,
+      "remis": 0,
+      "niederlagen": 0
+     },
+     {
+      "team": "Lazio",
+      "heimspiele": 7,
+      "siege": 5,
+      "remis": 2,
+      "niederlagen": 0
+     },
+     {
+      "team": "Como",
+      "heimspiele": 6,
+      "siege": 5,
+      "remis": 1,
+      "niederlagen": 0
+     }
+    ],
+    "auswaerts_immer_getroffen": [
+     {
+      "team": "AC Milan",
+      "auswaertsspiele": 7
+     },
+     {
+      "team": "Inter",
+      "auswaertsspiele": 7
+     },
+     {
+      "team": "Lazio",
+      "auswaertsspiele": 7
+     }
+    ],
+    "heim_immer_getroffen": [
+     {
+      "team": "AC Milan",
+      "heimspiele": 7
+     },
+     {
+      "team": "AS Roma",
+      "heimspiele": 7
+     },
+     {
+      "team": "Inter",
+      "heimspiele": 7
+     },
+     {
+      "team": "Lazio",
+      "heimspiele": 7
+     }
+    ],
+    "tore_schnitt": {
+     "wert": 3.09,
+     "spiele": 140
+    },
+    "ueber_2_5_anteil": {
+     "wert": 0.6,
+     "spiele": 140
+    }
+   },
+   "spiele_heute": []
+  },
+  {
+   "liga": "Ligue 1",
+   "spieltag": 13,
+   "stand": {
+    "datum": "2026-12-09",
+    "spieltage": 13,
+    "spiele": 117
+   },
+   "kennzahlen": {
+    "heim_ungeschlagen": [
+     {
+      "team": "Paris FC",
+      "heimspiele": 7,
+      "siege": 5,
+      "remis": 2,
+      "niederlagen": 0
+     },
+     {
+      "team": "Monaco",
+      "heimspiele": 6,
+      "siege": 3,
+      "remis": 3,
+      "niederlagen": 0
+     }
+    ],
+    "auswaerts_immer_getroffen": [
+     {
+      "team": "Paris Saint Germain",
+      "auswaertsspiele": 8
+     },
+     {
+      "team": "Auxerre",
+      "auswaertsspiele": 7
+     },
+     {
+      "team": "Stade Brestois 29",
+      "auswaertsspiele": 7
+     },
+     {
+      "team": "Lille",
+      "auswaertsspiele": 6
+     }
+    ],
+    "heim_immer_getroffen": [
+     {
+      "team": "Marseille",
+      "heimspiele": 7
+     },
+     {
+      "team": "Rennes",
+      "heimspiele": 7
+     },
+     {
+      "team": "Lyon",
+      "heimspiele": 6
+     },
+     {
+      "team": "Monaco",
+      "heimspiele": 6
+     },
+     {
+      "team": "Paris Saint Germain",
+      "heimspiele": 5
+     }
+    ],
+    "tore_schnitt": {
+     "wert": 2.96,
+     "spiele": 117
+    },
+    "ueber_2_5_anteil": {
+     "wert": 0.55,
+     "spiele": 117
+    }
+   },
    "spiele_heute": []
   },
   {
    "liga": "Champions League",
-   "spieltag": 5,
+   "spieltag": 6,
    "stand": {
-    "datum": "2026-12-08",
-    "spieltage": 5,
-    "spiele": 180
+    "datum": "2026-12-09",
+    "spieltage": 6,
+    "spiele": 189
    },
    "kennzahlen": {
     "heim_ungeschlagen": [
@@ -92,58 +404,58 @@
      }
     ],
     "tore_schnitt": {
-     "wert": 3.27,
-     "spiele": 180
+     "wert": 3.3,
+     "spiele": 189
     },
     "ueber_2_5_anteil": {
      "wert": 0.6,
-     "spiele": 180
+     "spiele": 189
     }
    },
    "spiele_heute": [
     {
-     "heim": "Viking",
-     "gast": "Feyenoord",
+     "heim": "Real Betis",
+     "gast": "Como",
      "anstoss": "18:45"
     },
     {
-     "heim": "Villarreal",
-     "gast": "Sabah FA",
+     "heim": "Slovan Bratislava",
+     "gast": "Shakhtar Donetsk",
      "anstoss": "18:45"
     },
     {
-     "heim": "AEK Athens FC",
-     "gast": "Galatasaray",
+     "heim": "Arsenal",
+     "gast": "Real Madrid",
      "anstoss": "21:00"
     },
     {
-     "heim": "AS Roma",
-     "gast": "Sporting CP",
+     "heim": "Borussia Dortmund",
+     "gast": "Inter",
      "anstoss": "21:00"
     },
     {
-     "heim": "Aston Villa",
-     "gast": "Paris Saint Germain",
+     "heim": "Lask Linz",
+     "gast": "Fenerbahçe",
      "anstoss": "21:00"
     },
     {
-     "heim": "Barcelona",
-     "gast": "Manchester City",
+     "heim": "Lens",
+     "gast": "Bodo/Glimt",
      "anstoss": "21:00"
     },
     {
-     "heim": "Bayern München",
-     "gast": "Slavia Praha",
+     "heim": "Liverpool",
+     "gast": "FC Porto",
      "anstoss": "21:00"
     },
     {
-     "heim": "Manchester United",
-     "gast": "RB Leipzig",
+     "heim": "PSV Eindhoven",
+     "gast": "Atletico Madrid",
      "anstoss": "21:00"
     },
     {
-     "heim": "Napoli",
-     "gast": "Club Brugge KV",
+     "heim": "VfB Stuttgart",
+     "gast": "Lille",
      "anstoss": "21:00"
     }
    ]
@@ -152,7 +464,7 @@
    "liga": "Europa League",
    "spieltag": 5,
    "stand": {
-    "datum": "2026-12-08",
+    "datum": "2026-12-09",
     "spieltage": 5,
     "spiele": 170
    },
