@@ -1,12 +1,12 @@
 {
  "version": 1,
- "stand": "2026-12-09T08:10:15+01:00",
+ "stand": "2026-12-10T08:10:18+01:00",
  "ligen": [
   {
    "liga": "Bundesliga",
    "spieltag": 12,
    "stand": {
-    "datum": "2026-12-09",
+    "datum": "2026-12-10",
     "spieltage": 12,
     "spiele": 108
    },
@@ -90,7 +90,7 @@
    "liga": "2. Bundesliga",
    "spieltag": 14,
    "stand": {
-    "datum": "2026-12-09",
+    "datum": "2026-12-10",
     "spieltage": 14,
     "spiele": 126
    },
@@ -151,12 +151,83 @@
    "spiele_heute": []
   },
   {
+   "liga": "Premier League",
+   "spieltag": 14,
+   "stand": {
+    "datum": "2026-12-10",
+    "spieltage": 14,
+    "spiele": 140
+   },
+   "kennzahlen": {
+    "heim_ungeschlagen": [
+     {
+      "team": "Hull City",
+      "heimspiele": 7,
+      "siege": 2,
+      "remis": 5,
+      "niederlagen": 0
+     },
+     {
+      "team": "Leeds",
+      "heimspiele": 7,
+      "siege": 4,
+      "remis": 3,
+      "niederlagen": 0
+     },
+     {
+      "team": "Arsenal",
+      "heimspiele": 6,
+      "siege": 5,
+      "remis": 1,
+      "niederlagen": 0
+     }
+    ],
+    "auswaerts_immer_getroffen": [
+     {
+      "team": "Manchester City",
+      "auswaertsspiele": 7
+     },
+     {
+      "team": "Bournemouth",
+      "auswaertsspiele": 6
+     },
+     {
+      "team": "Newcastle",
+      "auswaertsspiele": 6
+     }
+    ],
+    "heim_immer_getroffen": [
+     {
+      "team": "Brentford",
+      "heimspiele": 8
+     },
+     {
+      "team": "Arsenal",
+      "heimspiele": 6
+     },
+     {
+      "team": "Fulham",
+      "heimspiele": 6
+     }
+    ],
+    "tore_schnitt": {
+     "wert": 2.75,
+     "spiele": 140
+    },
+    "ueber_2_5_anteil": {
+     "wert": 0.49,
+     "spiele": 140
+    }
+   },
+   "spiele_heute": []
+  },
+  {
    "liga": "La Liga",
    "spieltag": 23,
    "stand": {
-    "datum": "2026-12-09",
+    "datum": "2026-12-10",
     "spieltage": 23,
-    "spiele": 151
+    "spiele": 152
    },
    "kennzahlen": {
     "auswaerts_immer_getroffen": [
@@ -188,27 +259,21 @@
      }
     ],
     "tore_schnitt": {
-     "wert": 3.04,
-     "spiele": 151
+     "wert": 3.05,
+     "spiele": 152
     },
     "ueber_2_5_anteil": {
-     "wert": 0.58,
-     "spiele": 151
+     "wert": 0.59,
+     "spiele": 152
     }
    },
-   "spiele_heute": [
-    {
-     "heim": "Rayo Vallecano",
-     "gast": "Athletic Club",
-     "anstoss": "20:00"
-    }
-   ]
+   "spiele_heute": []
   },
   {
    "liga": "Serie A",
    "spieltag": 14,
    "stand": {
-    "datum": "2026-12-09",
+    "datum": "2026-12-10",
     "spieltage": 14,
     "spiele": 140
    },
@@ -290,7 +355,7 @@
    "liga": "Ligue 1",
    "spieltag": 13,
    "stand": {
-    "datum": "2026-12-09",
+    "datum": "2026-12-10",
     "spieltage": 13,
     "spiele": 117
    },
@@ -363,108 +428,10 @@
    "spiele_heute": []
   },
   {
-   "liga": "Champions League",
-   "spieltag": 6,
-   "stand": {
-    "datum": "2026-12-09",
-    "spieltage": 6,
-    "spiele": 189
-   },
-   "kennzahlen": {
-    "heim_ungeschlagen": [
-     {
-      "team": "Fenerbahçe",
-      "heimspiele": 6,
-      "siege": 3,
-      "remis": 3,
-      "niederlagen": 0
-     },
-     {
-      "team": "Bodo/Glimt",
-      "heimspiele": 5,
-      "siege": 3,
-      "remis": 2,
-      "niederlagen": 0
-     }
-    ],
-    "heim_immer_getroffen": [
-     {
-      "team": "Sabah FA",
-      "heimspiele": 7
-     },
-     {
-      "team": "Fenerbahçe",
-      "heimspiele": 6
-     }
-    ],
-    "zu_null_serie": [
-     {
-      "team": "Inter",
-      "serie": 3
-     }
-    ],
-    "tore_schnitt": {
-     "wert": 3.3,
-     "spiele": 189
-    },
-    "ueber_2_5_anteil": {
-     "wert": 0.6,
-     "spiele": 189
-    }
-   },
-   "spiele_heute": [
-    {
-     "heim": "Real Betis",
-     "gast": "Como",
-     "anstoss": "18:45"
-    },
-    {
-     "heim": "Slovan Bratislava",
-     "gast": "Shakhtar Donetsk",
-     "anstoss": "18:45"
-    },
-    {
-     "heim": "Arsenal",
-     "gast": "Real Madrid",
-     "anstoss": "21:00"
-    },
-    {
-     "heim": "Borussia Dortmund",
-     "gast": "Inter",
-     "anstoss": "21:00"
-    },
-    {
-     "heim": "Lask Linz",
-     "gast": "Fenerbahçe",
-     "anstoss": "21:00"
-    },
-    {
-     "heim": "Lens",
-     "gast": "Bodo/Glimt",
-     "anstoss": "21:00"
-    },
-    {
-     "heim": "Liverpool",
-     "gast": "FC Porto",
-     "anstoss": "21:00"
-    },
-    {
-     "heim": "PSV Eindhoven",
-     "gast": "Atletico Madrid",
-     "anstoss": "21:00"
-    },
-    {
-     "heim": "VfB Stuttgart",
-     "gast": "Lille",
-     "anstoss": "21:00"
-    }
-   ]
-  },
-  {
    "liga": "Europa League",
    "spieltag": 5,
    "stand": {
-    "datum": "2026-12-09",
+    "datum": "2026-12-10",
     "spieltage": 5,
     "spiele": 170
    },
@@ -527,7 +494,98 @@
      "spiele": 170
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "AZ Alkmaar",
+     "gast": "Sturm Graz",
+     "anstoss": "18:45"
+    },
+    {
+     "heim": "Anderlecht",
+     "gast": "1899 Hoffenheim",
+     "anstoss": "18:45"
+    },
+    {
+     "heim": "Ararat-Armenia",
+     "gast": "NEC Nijmegen",
+     "anstoss": "18:45"
+    },
+    {
+     "heim": "Celje",
+     "gast": "Olympiakos Piraeus",
+     "anstoss": "18:45"
+    },
+    {
+     "heim": "Hapoel Beer Sheva",
+     "gast": "Juventus",
+     "anstoss": "18:45"
+    },
+    {
+     "heim": "Jagiellonia",
+     "gast": "Crystal Palace",
+     "anstoss": "18:45"
+    },
+    {
+     "heim": "Marseille",
+     "gast": "Celta Vigo",
+     "anstoss": "18:45"
+    },
+    {
+     "heim": "Omonia Nicosia",
+     "gast": "Celtic",
+     "anstoss": "18:45"
+    },
+    {
+     "heim": "Rennes",
+     "gast": "Dinamo Zagreb",
+     "anstoss": "18:45"
+    },
+    {
+     "heim": "AC Milan",
+     "gast": "Sunderland",
+     "anstoss": "21:00"
+    },
+    {
+     "heim": "Bayer Leverkusen",
+     "gast": "Beşiktaş",
+     "anstoss": "21:00"
+    },
+    {
+     "heim": "Benfica",
+     "gast": "OFI",
+     "anstoss": "21:00"
+    },
+    {
+     "heim": "Bournemouth",
+     "gast": "Plzen",
+     "anstoss": "21:00"
+    },
+    {
+     "heim": "Lech Poznan",
+     "gast": "Ferencvarosi TC",
+     "anstoss": "21:00"
+    },
+    {
+     "heim": "Levski Sofia",
+     "gast": "Lillestrom",
+     "anstoss": "21:00"
+    },
+    {
+     "heim": "Lyon",
+     "gast": "Union St. Gilloise",
+     "anstoss": "21:00"
+    },
+    {
+     "heim": "Real Sociedad",
+     "gast": "Torreense",
+     "anstoss": "21:00"
+    },
+    {
+     "heim": "Red Bull Salzburg",
+     "gast": "Sparta Praha",
+     "anstoss": "21:00"
+    }
+   ]
   }
  ]
 }
