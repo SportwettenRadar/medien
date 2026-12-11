@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-11T07:11:00+01:00",
+ "stand": "2026-12-11T08:10:22+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -11911,6 +11911,215 @@
    "quote": 1.3,
    "ergebnis": "gewonnen",
    "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-10-001",
+   "datum": "2026-12-10",
+   "art": "einzel",
+   "heim": "Radnicki 1923",
+   "gast": "FK Partizan",
+   "markt": "X2",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "1:3"
+  },
+  {
+   "id": "2026-12-10-002",
+   "datum": "2026-12-10",
+   "art": "einzel",
+   "heim": "Abha",
+   "gast": "Al Riyadh",
+   "markt": "Über 1.5 Tore",
+   "quote": 1.25,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-10-003",
+   "datum": "2026-12-10",
+   "art": "einzel",
+   "heim": "Al-Faisaly FC",
+   "gast": "Al Khaleej Saihat",
+   "markt": "Heim trifft",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "3:1"
+  },
+  {
+   "id": "2026-12-10-004",
+   "datum": "2026-12-10",
+   "art": "einzel",
+   "heim": "Kairat Almaty",
+   "gast": "Universitatea Craiova",
+   "markt": "X2",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "0:3"
+  },
+  {
+   "id": "2026-12-10-005",
+   "datum": "2026-12-10",
+   "art": "einzel",
+   "heim": "Anderlecht",
+   "gast": "1899 Hoffenheim",
+   "markt": "X2",
+   "quote": 1.5,
+   "ergebnis": "gewonnen",
+   "endstand": "1:4"
+  },
+  {
+   "id": "2026-12-10-006",
+   "datum": "2026-12-10",
+   "art": "live",
+   "heim": "Abha",
+   "gast": "Al Riyadh",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.5,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-10-007",
+   "datum": "2026-12-10",
+   "art": "live",
+   "heim": "Brann",
+   "gast": "SC Braga",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.6,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-10-008",
+   "datum": "2026-12-10",
+   "art": "live",
+   "heim": "AZ Alkmaar",
+   "gast": "Sturm Graz",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.5,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-10-009",
+   "datum": "2026-12-10",
+   "art": "live",
+   "heim": "Aarhus",
+   "gast": "Twente",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.52,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-10-010",
+   "datum": "2026-12-10",
+   "art": "live",
+   "heim": "Lech Poznan",
+   "gast": "Ferencvarosi TC",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.5,
+   "ergebnis": "verloren",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-10-mr-001",
+   "datum": "2026-12-10",
+   "art": "moneyrace",
+   "heim": "Abha",
+   "gast": "Al Riyadh",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-10-mr-002",
+   "datum": "2026-12-10",
+   "art": "moneyrace",
+   "heim": "Chennaiyin",
+   "gast": "Churchill Brothers",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "3:0"
+  },
+  {
+   "id": "2026-12-10-mr-003",
+   "datum": "2026-12-10",
+   "art": "moneyrace",
+   "heim": "Al-Faisaly FC",
+   "gast": "Al Khaleej Saihat",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "3:1"
+  },
+  {
+   "id": "2026-12-10-mr-004",
+   "datum": "2026-12-10",
+   "art": "moneyrace",
+   "heim": "Asyut Petrol",
+   "gast": "Masr",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.5,
+   "ergebnis": "verloren",
+   "endstand": "0:2"
+  },
+  {
+   "id": "2026-12-10-mr-005",
+   "datum": "2026-12-10",
+   "art": "moneyrace",
+   "heim": "Al Diriyah",
+   "gast": "Al-Fayha",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "verloren",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-10-mr-006",
+   "datum": "2026-12-10",
+   "art": "moneyrace",
+   "heim": "Ghazl El Mehalla",
+   "gast": "Al Ahly",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.4,
+   "ergebnis": "gewonnen",
+   "endstand": "1:2"
+  },
+  {
+   "id": "2026-12-10-mr-007",
+   "datum": "2026-12-10",
+   "art": "moneyrace",
+   "heim": "Levski Sofia",
+   "gast": "Lillestrom",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.35,
+   "ergebnis": "gewonnen",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-10-mr-008",
+   "datum": "2026-12-10",
+   "art": "moneyrace",
+   "heim": "Heart Of Midlothian",
+   "gast": "Borac Banja Luka",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-10-mr-009",
+   "datum": "2026-12-10",
+   "art": "moneyrace",
+   "heim": "Cruz Azul",
+   "gast": "Guadalajara Chivas",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
   }
  ]
 }
