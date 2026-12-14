@@ -50,3 +50,9 @@ Kalenderjahr:        Wetten, Treffer (%), Ø-Quote, Einsätze, Rendite (Einsätz
 - Hinweise auf Kanal/Warteliste: nur "Alle Auswertungen im Ergebnis-Kanal. Link in der Bio." Warteliste nie in Beiträgen, nur auf der Zielseite hinter der Bio. Bezahlte Reichweite (Anzeigen) zurückgestellt, bis die Meta-Regeln für Wett-Werbung geklärt sind.
 - Technik: `tools/ig_tagesbeitraege.py` (Modi tag/woche/monat, liest `daten/signale.json`, Ausgabe `ergebnis/<datum>/<modus>/`, manifest.json mit Texten). Geplante Aufgabe "Ergebnis-Beiträge Instagram, TikTok, YouTube (täglich 10:00)" läuft 09:22, baut, pusht, plant über Metricool ein, prüft. Bei fehlenden/unvollständigen Daten wird nichts eingeplant und Daniel benachrichtigt.
 - Beispiel-Generatoren: `ig_ergebnis_*.py`; Beispielgrafiken in `instagram_ergebnis_beispiele/`.
+
+## Änderung 14.12.2026 (Auftrag Code 3, Daniel freigegeben)
+- Testphasen-Hinweis ("18.09.–30.11. Testphase …"), Fußnoten und Sternchen entfallen überall. Zahlen aus der Nachrechnung 18.09.–30.11. werden nicht mehr gezeigt (UWG-Risiko); betroffene Beiträge ändern oder löschen, nicht nur Fußnote streichen. Konstante TESTHW in ig_tagesbeitraege.py und marke_vorlagen.py ist leer.
+- Mitgliederkanal zeigt keine Rendite/Einheiten mehr. Wenn überhaupt eine Kennzahl: Treffer, Ø-Quote, Break-even (= 1 ÷ Ø-Quote). Instagram bleibt bei "n von m".
+- Keine Modellnamen/-wechsel/-erklärung und keine festen Werte (Quotenbereich, Minuten, Signale pro Tag) nach außen.
+- Bio-Link bleibt die Website. Ab 08.01.2027 "Warteliste" -> "Jetzt Mitglied werden" (Scheduled Task trig_01AXc6aFYNBUGKTTvvL3bn1B, HL_START=1 in highlight_stories.py).
