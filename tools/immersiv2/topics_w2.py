@@ -126,6 +126,28 @@ def _():
 # ---------- Reel 4: Wochenbilanz aus echten Ergebnissen (Ergebnis-Regeln: nur "n von m", keine Prozente/Summen/Beträge) ----------
 import json, datetime
 WT=['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag']
+@reg('2026-12-23_schwache-tage')
+def _():
+    n=40; pwin=.55
+    for sd in range(1,500):
+        r=random.Random(sd); seq=[1 if r.random()<pwin else 0 for _ in range(n)]
+        run=m=0
+        for x in seq:
+            run=0 if x else run+1; m=max(m,run)
+        if m==4 and 20<=sum(seq)<=24: break
+    q=1-pwin;k=4;st=[0.0]*k;st[0]=1.0;hit=0.0
+    for _ in range(n):
+        nx=[0.0]*k
+        for j in range(k):
+            nx[0]+=st[j]*pwin
+            if j+1<k: nx[j+1]+=st[j]*q
+            else: hit+=st[j]*q
+        st=nx
+    p=round(hit*100,0)
+    s1=bigf('4 Pleiten in Folge bei 55 % Trefferquote',p,0,' %',top='SO OFT IN 40 WETTEN',fr=30,c='w',sub='Auch ein guter Durchschnitt hat schwache Phasen.',d=3.6,subT=1.3)
+    s2=dotsf('Simulation: 40 Wetten, Trefferquote 55 % (grün = Treffer)',seq,10,.3,3.0,'TREFFER','TREFFERQUOTE',d=4.2,note='Eine Serie aus 4 Verlusten ist normal.',noteT=2.8)
+    return B('2026-12-23_schwache-tage','MYTHOS · SCHWACHE TAGE','Auch gute Systeme','haben schwache Tage',[s1,s2],pun(['Schwache Phasen','t'],['sind normal.','a']),END('Zufall schwankt.','Das ist kein Fehler.','Simulation, vereinfachtes Modell · 18+ · Keine Gewinngarantie'),bpm=100,key=1,prog=0)
+
 def wochenbilanz(von, medien='/home/claude/medien'):
     """von = Montag (JJJJ-MM-TT). Liest daten/ergebnisse.json (Tage der Woche, Live-Wetten). Exit 3 bei unvollständigen Daten."""
     d0=datetime.date.fromisoformat(von); tage={x['datum']:x for x in json.load(open(f'{medien}/daten/ergebnisse.json'))['tage']}

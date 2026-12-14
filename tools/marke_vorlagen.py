@@ -52,7 +52,7 @@ SC_STORY = "linear-gradient(180deg,rgba(5,13,19,.92) 0%,rgba(5,13,19,.88) 22%,rg
 # ---------- 1 Ergebnis-Post ----------
 def ergebnis():
     rows = [("FC Beispielstadt – SV Musterburg","Ü 1,5","1,80",1),("Muster United – Probe Rovers","Ü 0,5","1,82",0),
-            ("Demo City – Testdorf 04","Ü 2,5","1,85",1),("Platzhalter SC – Beispiel Athletic","Ü 1,5","1,78",0),
+            ("Demo City – Testdorf 04","Ü 2,5","1,60",1),("Platzhalter SC – Beispiel Athletic","Ü 1,5","1,78",0),
             ("Vorlage Town – Entwurf FC","Ü 0,5","1,88",1),("Probe Rovers II – Muster Sporting","Ü 1,5","1,81",0)]
     r = ""
     for i,(s,m,q,w) in enumerate(rows):
@@ -96,8 +96,8 @@ def kar_cover():
     return page(1080,1350,"2-daten_feed-1080x1350.jpg",inner,sc)
 
 def kar_inhalt():
-    steps = [("1","Quote lesen","Quote 1,85 heißt: Für 1 gesetzten Betrag kommen im Gewinnfall 1,85 zurück."),
-             ("2","In Chance umrechnen","1 ÷ 1,85 = 0,54. Der Markt rechnet mit etwa 54 %."),
+    steps = [("1","Quote lesen","Quote 1,60 heißt: Für 1 gesetzten Betrag kommen im Gewinnfall 1,60 zurück."),
+             ("2","In Chance umrechnen","1 ÷ 1,60 = 0,625. Der Markt rechnet mit etwa 62,5 %."),
              ("3","Gewinnschwelle kennen","Erst wenn die echte Trefferquote darüber liegt, lohnt es sich auf Dauer.")]
     s = ""
     for n,t,x in steps:
@@ -107,8 +107,8 @@ def kar_inhalt():
               f'<div style="font-size:38px;font-weight:600;letter-spacing:-.02em">{t}</div>'
               f'<div class="note" style="font-size:29px;margin-top:8px">{x}</div></div></div>')
     big = ('<div class="tile" style="padding:26px 34px;margin-top:20px;border-color:rgba(239,106,92,.5)">'
-           '<div class="lab" style="font-size:22px;color:#ef6a5c">Gewinnschwelle bei Quote 1,85</div>'
-           '<div style="font-size:84px;font-weight:600;letter-spacing:-.04em;margin-top:6px;color:#eaf3f8">54,1 %</div></div>')
+           '<div class="lab" style="font-size:22px;color:#ef6a5c">Gewinnschwelle bei Quote 1,60</div>'
+           '<div style="font-size:84px;font-weight:600;letter-spacing:-.04em;margin-top:6px;color:#eaf3f8">62,5 %</div></div>')
     inner = (head() + '<div class="lab" style="margin-top:50px">03 · Wissen · 2/3</div>'
         '<h1 style="font-size:78px;margin-top:12px">Quote in <span class="g">Chance</span> umrechnen</h1>' + s + big + '<div style="height:24px"></div>' + foot())
     return page(1080,1350,"2-daten_feed-1080x1350.jpg",inner,"linear-gradient(180deg,rgba(5,13,19,.88) 0%,rgba(5,13,19,.62) 50%,rgba(5,13,19,.9) 100%)")
