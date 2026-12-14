@@ -108,14 +108,18 @@ function start() {
         crowd.setColorAt(ci, col); if (Math.random() < .012) flashes.push(ci); ci++;
       }
     }
-    const led = new THREE.Mesh(new THREE.BoxGeometry(len, .9, .1), new THREE.MeshBasicMaterial({color: new THREE.Color(.1, .42, .3)}));
-    led.position.set(0, .55, 1.0); g.add(led); ledBands.push(led);
-    const roof = new THREE.Mesh(new THREE.BoxGeometry(len + 6, .35, .35), new THREE.MeshBasicMaterial({color: new THREE.Color(.22, .45, .55)}));
-    roof.position.set(0, 31, -1); g.add(roof);
     const slab = new THREE.Mesh(new THREE.BoxGeometry(len + 6, .6, 16), new THREE.MeshStandardMaterial({color: '#0a141b', roughness: .8}));
     slab.position.set(0, 31.6, -14); g.add(slab);
   }
   stand(0, -(PW / 2 + 9), PL + 18, 0); stand(0, PW / 2 + 9, PL + 18, Math.PI); stand(-(PL / 2 + 11), 0, PW + 18, Math.PI / 2); stand(PL / 2 + 11, 0, PW + 18, -Math.PI / 2);
+  // Bande und Dachkante als geschlossene Rechtecke: Ecken treffen sich exakt, nichts überlappt
+  function rail(A, B, y, h, t, mat) {
+    const parts = [[2 * A + t, t, 0, B], [2 * A + t, t, 0, -B], [t, 2 * B - t, A, 0], [t, 2 * B - t, -A, 0]];
+    for (const [w, d, x, z] of parts) { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y, z); S.add(m); if (h > .5) ledBands.push(m); }
+  }
+  const ledMat = new THREE.MeshBasicMaterial({color: new THREE.Color(.1, .42, .3)});
+  rail(PL / 2 + 10, PW / 2 + 8, .55, .9, .12, ledMat);
+  rail(PL / 2 + 12, PW / 2 + 10, 31, .35, .35, new THREE.MeshBasicMaterial({color: new THREE.Color(.22, .45, .55)}));
   crowd.count = ci; crowd.instanceMatrix.needsUpdate = true; crowd.instanceColor.needsUpdate = true; S.add(crowd);
 
   /* ---------- Flutlicht ---------- */
@@ -186,12 +190,12 @@ function start() {
   });
 
   /* ---------- Druck-Heatmap ---------- */
-  const GX = 15, GZ = 9, heat = new THREE.InstancedMesh(new THREE.BoxGeometry(5.6, 1, 5.6), new THREE.MeshStandardMaterial({roughness: .55, metalness: .05, transparent: true, opacity: .92}), GX * GZ);
+  const GX = 11, GZ = 7, heat = new THREE.InstancedMesh(new THREE.BoxGeometry(4.2, 1, 4.2), new THREE.MeshStandardMaterial({roughness: .55, metalness: .05, transparent: true, opacity: .92}), GX * GZ);
   const hv = [];
   for (let i = 0; i < GX; i++) for (let j = 0; j < GZ; j++) {
-    const x = -PL / 2 + 4 + i * (PL - 8) / (GX - 1), z = -PW / 2 + 4 + j * (PW - 8) / (GZ - 1);
-    const v = Math.exp(-((x - 30) ** 2 / 260 + (z + 3) ** 2 / 160)) + Math.exp(-((x - 8) ** 2 / 300 + (z - 14) ** 2 / 120)) * .45 + Math.random() * .06;
-    hv.push([x, z, v]); heat.setColorAt(hv.length - 1, new THREE.Color('#1d5b66').lerp(AC, Math.min(1, Math.max(0, (v - .35) * 1.6))).multiplyScalar(.55 + v * .45));
+    const x = -PL / 2 + 6 + i * (PL - 12) / (GX - 1), z = -PW / 2 + 6 + j * (PW - 12) / (GZ - 1);
+    const v = Math.exp(-((x - 30) ** 2 / 260 + (z + 3) ** 2 / 160)) + Math.exp(-((x - 8) ** 2 / 300 + (z - 14) ** 2 / 120)) * .45 + Math.random() * .03;
+    hv.push([x, z, v]); heat.setColorAt(hv.length - 1, new THREE.Color('#1f6470').lerp(AC, Math.min(1, Math.max(0, (v - .3) * 1.5))).multiplyScalar(.6 + v * .4));
   }
   S.add(heat);
 
@@ -297,7 +301,7 @@ function start() {
     const bt = t * .9; ball.position.set(20 + Math.sin(bt) * 9 + s3 * 10, .42 + Math.abs(Math.sin(bt * 2.2)) * 1.8 * (1 - s3), -2 + Math.cos(bt * .8) * 6); ball.rotation.set(bt * 4, bt * 3, 0); ball.visible = s4 < .95;
     const hOn = s2 * (1 - seg(p, .36, .44));
     if (hOn > .001) {
-      hv.forEach(([x, z, v], k) => { const hh = v < .38 ? .0001 : Math.max(.02, (v * 5.5 + Math.sin(t * 1.2 + x * .15 + z * .2) * .25 * v) * hOn); dummy.position.set(x, hh / 2, z); const sx = hh < .01 ? 0 : .86 * cl(hOn * 1.4); dummy.scale.set(sx, hh, sx); dummy.updateMatrix(); heat.setMatrixAt(k, dummy.matrix); });
+      hv.forEach(([x, z, v], k) => { const hh = v < .3 ? .0001 : Math.max(.02, (1.2 + v * 7 + Math.sin(t * 1.2 + x * .15 + z * .2) * .3 * v) * hOn); dummy.position.set(x, hh / 2, z); const sx = hh < .01 ? 0 : .62 * cl(hOn * 1.4); dummy.scale.set(sx, hh, sx); dummy.updateMatrix(); heat.setMatrixAt(k, dummy.matrix); });
       heat.instanceMatrix.needsUpdate = true;
     }
     heat.visible = hOn > .01; heat.material.opacity = .92 * cl(hOn * 1.6);
@@ -314,7 +318,7 @@ function start() {
       const hp = cCurve.getPointAt(cl(g2, 0, .9999)); head.position.copy(hp); halo.position.copy(hp); halo.lookAt(C.position); halo.scale.setScalar(1 + Math.sin(t * 3) * .15);
     }
     lineMat.opacity = .62 * (1 - s4 * .65); pitch.material.color.setScalar(1 - s4 * .55);
-    ledBands.forEach((l, i) => l.material.color.setRGB(.1, .42 + .04 * Math.sin(t * 1.5 + i), .3));
+    ledMat.color.setRGB(.1, .42 + .04 * Math.sin(t * 1.5), .3);
     for (let k = 0; k < flashes.length; k++) { const on = Math.sin(t * 7 + k * 13.7) > .985; col.setScalar(on ? 3 : .12); crowd.setColorAt(flashes[k], col); }
     crowd.instanceColor.needsUpdate = true;
     dust.rotation.y = t * .01;
