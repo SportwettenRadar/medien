@@ -42,7 +42,7 @@ def _():
     s2=vbarsf('Jede Stufe doppelt so hoch',its,64,d=4.0,xl='Einsatz je Verlustwette · Summe 127')
     s3=bigf('Die achte Wette',128,0,'',top='NÄCHSTER EINSATZ',c='b',sub='Doppelt so viel wie die letzte Stufe.',d=3.2,subT=1.1)
     s4=dotsf('100 Wetten bei 55 % Trefferquote',seq,17,.3,2.6,'MIT 7ER-SERIE','ANTEIL',d=4.2,note='7er-Serie in 100 Wetten: 18 % (bei 55 % Trefferquote)',noteT=2.7)
-    items=[dict(l='Verdoppeln',v=127,dec=0,pre='−',suf='',c='w'),dict(l='Gleicher Einsatz',v=7,dec=0,pre='−',suf='',c='a')]
+    items=[dict(l='Verdoppeln',v=127,dec=0,pre='−',suf='',c='w'),dict(l='Fester Einsatz',v=7,dec=0,pre='−',suf='',c='a')]
     s5=barsf('Nach derselben Serie',items,127,d=4.0)
     return B('2026-12-15_verdoppeln','MYTHOS · VERDOPPELN','−127 Einheiten','nach 7 Verlusten',[s1,s2,s3,s4,s5],pun(['7 statt 127.','a']),END('Sportwetten Radar'),bpm=100,key=2,prog=1)
 
@@ -118,9 +118,9 @@ def _():
 
 @reg('2027-01-10_regeln')
 def _():
-    items=[dict(l='Verdoppeln',v=127,dec=0,pre='−',suf='',c='w'),dict(l='Gleicher Einsatz',v=7,dec=0,pre='−',suf='',c='a')]
+    items=[dict(l='Verdoppeln',v=127,dec=0,pre='−',suf='',c='w'),dict(l='Fester Einsatz',v=7,dec=0,pre='−',suf='',c='a')]
     return B('2027-01-10_regeln','VERANTWORTUNG · REGELN','3 Regeln','vor dem Anpfiff',
-        [wordf('3 Regeln',2.2,'a',fs=170),wordf('1 · Monatslimit festlegen',3.0,'t',fs=96),wordf('2 · Einsatz bleibt gleich',3.0,'t',fs=96),wordf('3 · Stoppzeit setzen',3.0,'t',fs=96),barsf('Nach 7 Verlusten in Folge',items,127,d=4.0)],
+        [wordf('3 Regeln',2.2,'a',fs=170),wordf('1 · Monatslimit festlegen',3.0,'t',fs=96),wordf('2 · Einsatz vorher festlegen',3.0,'t',fs=96),wordf('3 · Stoppzeit setzen',3.0,'t',fs=96),barsf('Nach 7 Verlusten in Folge',items,127,d=4.0)],
         pun(['Regeln vorher.','a'],['Nicht danach.','t']),END('Sportwetten Radar',None,'18+ · Keine Gewinngarantie · check-dein-spiel.de'),note='Hilfe: check-dein-spiel.de · 0800 1 37 27 00 (kostenfrei)',bpm=92,key=0,prog=0)
 
 
