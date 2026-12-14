@@ -78,30 +78,31 @@ def eio(t): t=min(1,max(0,t)); return 4*t*t*t if t<.5 else 1-(-2*t+2)**3/2
 def rvs(n,d,start=.9,tail=1.4):
     if n==1: return [start]
     return [round(start+i*(d-tail-start)/(n-1),2) for i in range(n)]
-def build(name,eb,t1,t2,scenes,punch,end,note='Rechenbeispiel · vereinfachtes Modell · keine Empfehlung',bpm=None,key=None,prog=None,sparse=False):
+def build(name,eb,t1,t2,scenes,punch,end,note='Rechenbeispiel · vereinfachtes Modell · keine Empfehlung',bpm=None,key=None,prog=None,sparse=False,v2=False):
     import datetime
     n=datetime.date.fromisoformat(name[:10]).toordinal()
     bpm=bpm or [92,96,100,104,98][n%5]; key=[0,2,-2,3,-3,5,1][n%7] if key is None else key; prog=n%3 if prog is None else prog
-    t=1.6
+    t=0.0 if v2 else 1.6
     for S in scenes:
         S['t0']=round(t,2); S['t1']=round(t+S['d'],2); t=S['t1']
     pt=t+.1; pstep=.9
     t=pt+.3+len(punch)*pstep+1.2
     E=dict(end); E['t0']=round(t,2); dur=round(t+3.0,2)
-    cfg=dict(name=name,eb=eb,t1=t1,t2=t2,scenes=scenes,punch=dict(t0=round(pt,2),step=pstep,lines=punch),end=E,note=note,dur=dur,bpm=bpm,key=key,prog=prog,sparse=sparse)
+    cfg=dict(name=name,eb=eb,t1=t1,t2=t2,scenes=scenes,punch=dict(t0=round(pt,2),step=pstep,lines=punch),end=E,note=note,dur=dur,bpm=bpm,key=key,prog=prog,sparse=sparse,v2=v2)
     return cfg
 def audio(cfg):
     D=cfg['dur']; m=music(D,cfg.get('bpm',96),1.0,.9,key=cfg.get('key',0),prog=cfg.get('prog',0),sparse=cfg.get('sparse',False))
     for S in cfg['scenes']:
         t0=S['t0']; ty=S['type']
-        put(m,whoosh(.45,.3,True,300,3000),t0-.05); put(m,pop(520,.28),t0+.05)
+        put(m,whoosh(.45,.3,True,300,3000),max(0,t0-.05)); put(m,pop(520,.28),t0+.05)
         if ty in('bars','vbars','steps'):
             for i,r in enumerate(S['rv']): put(m,pop(480+i*55,.36),t0+r); put(m,tick(.3,2200+i*60),t0+r+.03)
             if ty=='bars':
                 for i,r in enumerate(S['rv']):
                     for k in range(8): put(m,tick(.12,1600+k*180),t0+r+.1+k*.1)
         elif ty=='big':
-            put(m,riser(1.9,.32,300,5000),t0+.5); put(m,ding(880,.4,1.5),t0+2.4); put(m,ding(1318.5,.15,1.3),t0+2.45)
+            if S.get('fast'): put(m,riser(1.4,.34,300,5000),t0+.05); put(m,ding(880,.4,1.5),t0+1.5); put(m,ding(1318.5,.15,1.3),t0+1.55)
+            else: put(m,riser(1.9,.32,300,5000),t0+.5); put(m,ding(880,.4,1.5),t0+2.4); put(m,ding(1318.5,.15,1.3),t0+2.45)
         elif ty=='curve':
             for a,b in zip(S['path'][:-1],S['path'][1:]):
                 if b[1]!=a[1]:
