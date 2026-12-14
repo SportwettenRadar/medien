@@ -123,8 +123,42 @@ def _():
         [wordf('3 Regeln',2.2,'a',fs=170),wordf('1 · Monatslimit festlegen',3.0,'t',fs=96),wordf('2 · Einsatz bleibt gleich',3.0,'t',fs=96),wordf('3 · Stoppzeit setzen',3.0,'t',fs=96),barsf('Nach 7 Verlusten in Folge',items,127,d=4.0)],
         pun(['Regeln vorher.','a'],['Nicht danach.','t']),END('Sportwetten Radar',None,'18+ · Keine Gewinngarantie · check-dein-spiel.de'),note='Hilfe: check-dein-spiel.de · 0800 1 37 27 00 (kostenfrei)',bpm=92,key=0,prog=0)
 
+# ---------- Reel 4: Wochenbilanz aus echten Ergebnissen (Ergebnis-Regeln: nur "n von m", keine Prozente/Summen/Beträge) ----------
+import json, datetime
+WT=['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag']
+def wochenbilanz(von, medien='/home/claude/medien'):
+    """von = Montag (JJJJ-MM-TT). Liest daten/ergebnisse.json (Tage der Woche, Live-Wetten). Exit 3 bei unvollständigen Daten."""
+    d0=datetime.date.fromisoformat(von); tage={x['datum']:x for x in json.load(open(f'{medien}/daten/ergebnisse.json'))['tage']}
+    rows=[]
+    for i in range(7):
+        ds=(d0+datetime.timedelta(days=i)).isoformat()
+        if ds not in tage: print('FEHLT',ds); sys.exit(3)
+        l=tage[ds]['live']; rows.append((ds,i,int(l['treffer']),int(l['wetten'])))
+    akt=[r for r in rows if r[3]>0]
+    if not akt: print('keine Wetten in der Woche'); sys.exit(3)
+    worst=min(akt,key=lambda r:(r[2]/r[3],r[2],-r[3]))
+    n,m=worst[2],worst[3]; N=sum(r[2] for r in akt); M=sum(r[3] for r in akt)
+    end=d0+datetime.timedelta(days=6); name=f'{(end+datetime.timedelta(days=1)).isoformat()}_wochenbilanz'
+    s1=bigf('Aus den echten Ergebnissen der Woche',n,0,f' von {m}',top='UNSER SCHLECHTESTER TAG',c='w',fs=230,mw=760,d=3.4,sub=WT[worst[1]],subT=1.0)
+    items=[dict(l=WT[r[1]][:2],v=r[2],dec=0,suf=f' von {r[3]}',c='w' if r is worst else 'a') for r in akt]
+    s2=barsf('Jeder Tag der Woche: Treffer von Wetten',items,max(r[3] for r in akt),d=4.6)
+    s3=bigf('Die ganze Woche',N,0,f' von {M}',top='WOCHE · TREFFER',c='a',fs=230,mw=760,d=3.4,sub='Alle Tage zählen.',subT=1.2)
+    cfg=B(name,'AUSWERTUNG · WOCHENBILANZ','Unser schlechtester','Tag der Woche',[s1,s2,s3],pun(['Auch dieser','t'],['Tag zählt.','a']),END('Sportwetten Radar',None,'18+ · Keine Gewinngarantie'),note='Aus den echten Ergebnissen der Woche · keine Empfehlung',bpm=96,key=0,prog=1)
+    fm=lambda dd:f'{dd.day:02d}.{dd.month:02d}.'
+    cap=(f"Welcher Tag wäre bei dir der schlechteste gewesen?\n\nWochenbilanz {fm(d0)} bis {fm(end)}: {N} von {M} Treffern. Schlechtester Tag: {WT[worst[1]]} mit {n} von {m}. Jede Auswertung steht vollständig im Ergebnis-Kanal, Link in der Bio.\n\n"
+         "18+ · Keine Gewinngarantie. Wetten kann Geld kosten. Hilfe bei Spielproblemen: check-dein-spiel.de\n\n#Fußball #Statistik #Analyse")
+    return cfg, cap, dict(worst=WT[worst[1]],n=n,m=m,N=N,M=M)
+
 if __name__=='__main__':
-    mode,name=sys.argv[1],sys.argv[2]; cfg=V[name]()
+    mode,name=sys.argv[1],sys.argv[2]
+    if mode in ('wochen-frames','wochen-video'):
+        cfg,cap,info=wochenbilanz(name); print(info)
+        if mode=='wochen-frames':
+            frames(cfg,[0.0,1.0,5.0,9.5,13.0]); print(cfg['name'],cfg['dur'])
+        else:
+            out=video(cfg,'/home/claude/medien/immersiv'); open(f"/home/claude/medien/immersiv/{cfg['name']}.json",'w').write(json.dumps(dict(caption=cap,info=info),ensure_ascii=False,indent=1)); print(out)
+        sys.exit(0)
+    cfg=V[name]()
     if mode=='frames':
         ts=[float(x) for x in sys.argv[3].split(',')] if len(sys.argv)>3 else None
         if ts is None:
