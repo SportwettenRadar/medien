@@ -5,19 +5,20 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import marke_vorlagen as M
 from playwright.sync_api import sync_playwright
 
-OUT = os.path.join(M.ROOT, "highlights")
+START = os.environ.get("HL_START") == "1"  # ab 08.01.2027: "Warteliste/Buchbar ab" -> "Jetzt Mitglied werden"
+OUT = os.path.join(M.ROOT, "highlights_start" if START else "highlights")
 BGS = ["1-stadion_story-1080x1920.jpg","2-daten_story-1080x1920.jpg","3-meldung_story-1080x1920.jpg"]
 S = [  # datei, label, titel (letztes Wort/Teil mit *...* = Verlauf), text
- ("so-gehts-1","So geht's · 1/4","Wir beobachten laufende *Spiele.*","Druckphasen, Torchancen, Quoten."),
+ ("so-gehts-1","So geht's · 1/4","Wir beobachten laufende *Spiele.*","Live, Minute für Minute."),
  ("so-gehts-2","So geht's · 2/4","Abweichung? *Meldung.*","Zeigen die Zahlen eine Abweichung, kommt eine Meldung per Telegram. Die Entscheidung triffst du."),
  ("so-gehts-3","So geht's · 3/4","Was wir *nicht* sind.","Kein Wettanbieter. Keine Vermittlung. Keine Garantie."),
- ("so-gehts-4","So geht's · 4/4","Start am *8. Januar.*","Alle Infos auf der Website: Link in der Bio."),
+ ("so-gehts-4","So geht's · 4/4",("*Jetzt* Mitglied werden." if START else "Start am *8. Januar.*"),"Alle Infos auf der Website: Link in der Bio."),
  ("spielerschutz-1","Spielerschutz · 1/3","Wetten soll *Unterhaltung* bleiben.","Wenn nicht, gibt es Hilfe."),
  ("spielerschutz-2","Spielerschutz · 2/3","Kostenlos und *anonym.*","check-dein-spiel.de · 0800 1 37 27 00"),
  ("spielerschutz-3","Spielerschutz · 3/3","Spielersperre *OASIS.*","Gilt bei allen erlaubten Anbietern in Deutschland. Antrag beim Anbieter oder beim Regierungspräsidium Darmstadt."),
  ("faq-1","FAQ · 1/4","Seid ihr ein *Wettanbieter?*","Nein. Wir analysieren nur. Wir vermitteln keine Wetten und empfehlen keinen Anbieter."),
  ("faq-2","FAQ · 2/4","Gewinnt man mit *euch?*","Das kann niemand versprechen. Unsere Trefferquote steht offen auf der Website, mit Break-even."),
- ("faq-3","FAQ · 3/4","Was *kostet* es?","Alle Infos zum Angebot auf der Website: Link in der Bio. Buchbar ab 8. Januar."),
+ ("faq-3","FAQ · 3/4","Was *kostet* es?","Alle Infos zum Angebot auf der Website: Link in der Bio." + (" Jetzt Mitglied werden." if START else " Buchbar ab 8. Januar.")),
  ("faq-4","FAQ · 4/4","Ab welchem *Alter?*","Nur ab 18."),
 ]
 def seite(i, lab, titel, text):
