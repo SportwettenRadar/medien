@@ -1,4 +1,4 @@
-# Sportwetten Radar · Design (Stand 06.12.2026)
+# Sportwetten Radar · Design (Stand 14.12.2026)
 
 Gilt für Homepage, Instagram, TikTok, YouTube-Thumbnails, Telegram-Grafiken. Ziel: alles aus einem Guss.
 
@@ -12,13 +12,19 @@ Live unter https://sportwetten-radar.net (Startseite = 3D-Scroll-Fahrt in 4 Szen
 - Warnrot #ef6a5c nur für Break-even/Gewinnschwelle, Gelb #f2c14e nur für Hilfe-Hinweise
 - Text #eaf3f8, Fließtext #bccdd8, leise #8aa2b2
 
-## Schrift
-- Überschriften: Inter 600, eng (Laufweite −0,04 em), große Zeilen, Schlüsselwort im Mint→Blau-Verlauf (z. B. „In Echtzeit **ausgewertet.**“)
-- Kleine Labels: IBM Plex Mono, VERSALIEN, gesperrt, Mint, mit Nummer: „01 · DATEN“
+## Schrift (Design 2, 14.12.2026)
+- Überschriften: Schibsted Grotesk 600, Laufweite −0,02 em. Kein Verlauf in Wörtern; höchstens ein Akzentwort pro Seite in Mint (Startseite: „ausgewertet.“).
+- Fließtext und alle Zahlen: Inter (Zahlen mit gleich breiten Ziffern).
+- Kleine Labels: Inter 500, 13 px, normale Schreibung, kurze Linie davor („— Trackrecord“). Keine Nummern, kein Mono mehr.
 - Wortmarke: Baloo 2 800 („Sportwetten“ weiß, „Radar“ mint), nur im Logo
 
+## Fotos (Design 2)
+Echte Fotos aus Adobe Stock (kostenlose Sammlung, lizenziert 14.12.2026), im Nachtstadion-Look gegradet: dunkle, kühle Tiefen, entsättigtes Grün, Vignette, leichtes Korn.
+Dateien: marke/fotos/web/ und Homepage assets/fotos/ (flutlicht, mast, rasen, tribuene, netz, eckfahne, nebel; je -quer 2400 px und -hoch 1080 px).
+Einsatz: großes Fotoband vor den Preisen, Foto-Kopf über dem Trackrecord, Kopfbild der Unterseiten. Immer mit Schleier hinter Text.
+
 ## Bausteine
-- Glas-Kachel: dunkel, fast deckend (95 %), 1 px Linie, Radius 16, Label oben (Plex Mono) + große Zahl + Mint-Balken
+- Kachel: dunkel und deckend (#0c1c29), 1 px Linie, Radius 10–12, kein Glas, kein Schatten. Sparsam einsetzen., Label oben (Plex Mono) + große Zahl + Mint-Balken
 - Telegram-Handy-Mockup mit Meldung „Live-Wette · Über 2,5 Tore · Minute 68 · Quote 1,55“ und Etikett „Beispielansicht“
 - Große Zahl mit Verlauf Weiß→Mint (Trefferquote), darunter Kennzahlen-Reihe (Live-Wetten, Treffer, Ø-Quote, Gewinnschwelle in Rot)
 
