@@ -138,7 +138,7 @@ def article_ld(title, desc, path, date):
                           "logo": {"@type": "ImageObject", "url": BASE + "assets/logo-icon.png"}}}
 
 
-FUSSNOTE = "* 18.09.–30.11.: Testphase, mit den Regeln vom 30.11.2026 berechnet. Die einzelnen Signal-Posts aus dieser Zeit im Ergebnis-Kanal stammen von den damals laufenden Modellen."
+FUSSNOTE = "* 18.09.–30.11.: nachträglich berechnet, nicht live verschickt."
 
 
 def tr_block(monat=None, fallback="", liste=False):
@@ -172,7 +172,7 @@ def month_pages(months):
 {('    <tr><th>Abgebrochen oder verschoben</th><td>' + str(MR['abgebrochen']) + '</td></tr>') if MR.get('abgebrochen') is not None else ''}
   </table>
   <p>Money Race meldet immer nur einen Tipp zur selben Zeit. Die Trefferquote gilt je Tipp, abgebrochene oder verschobene Tipps
-  zählen wir getrennt und nicht als Treffer. Ein Tag läuft wie bei den Live-Wetten von 08:00 bis 08:00 Uhr. Einsätze und Rendite: im Mitgliederkanal. Die Statistik ist von der der Live-Wetten getrennt.</p>
+  zählen wir getrennt und nicht als Treffer. Ein Tag läuft wie bei den Live-Wetten von 08:00 bis 08:00 Uhr. Die Statistik ist von der der Live-Wetten getrennt.</p>
 """
         n_ein = "03" if mr_teil else "02"
         n_ord = "04" if mr_teil else "03"
@@ -194,9 +194,9 @@ def month_pages(months):
         if i < len(months) - 1:
             nachbarn.append(f'<a href="monatsbericht-{months[i+1]["monat"]}.html">{mname(months[i+1]["monat"])} →</a>')
         if m.get("rueckrechnung"):
-            testsatz = (" Die Live-Wetten dieses Monats sind ab dem 18.09. mit den Regeln vom 30.11.2026 berechnet (Testphase); davor fehlen die Eingangsdaten."
+            testsatz = (" Die Live-Wetten dieses Monats sind ab dem 18.09. nachträglich berechnet und wurden nicht live verschickt; davor fehlen die Eingangsdaten."
                         if m["monat"] == "2026-09" else
-                        " Die Live-Wetten dieses Monats sind mit den Regeln vom 30.11.2026 berechnet (Testphase). Die einzelnen Signal-Posts aus dieser Zeit im Ergebnis-Kanal stammen von den damals laufenden Modellen. Ab dem 01.12.2026 zählt jede verschickte Live-Wette.")
+                        " Die Live-Wetten dieses Monats sind nachträglich berechnet und wurden nicht live verschickt. Ab dem 01.12.2026 zählt jede verschickte Live-Wette.")
         else:
             testsatz = ""
         inner = f"""
@@ -212,8 +212,8 @@ def month_pages(months):
 {('    <tr><th>Ø-Quote</th><td>' + de(qu, 2) + '</td></tr>') if qu else ''}
     <tr><th>Längste Verlustserie</th><td>{L['verlustserie']} in Folge</td></tr>
   </table>
-  <p>Ø-Quote ist der Durchschnitt der Quoten aller gesetzten Live-Wetten des Monats. Einsätze und Rendite: im Mitgliederkanal. Auf dieser Webseite zeigen wir sie nicht. Im Mitgliederkanal steht der Monat zusätzlich im Monatsbericht; ein einzelner Monat ist stark vom Zufall abhängig.
-  Verlustserien gehören dazu. Wie wir rechnen, erklären wir unter
+  <p>Ø-Quote ist der Durchschnitt der Quoten aller gesetzten Live-Wetten des Monats. Eine Rendite zeigen wir nicht, sie hängt von deiner eigenen Quote ab. Ein einzelner Monat ist stark vom Zufall abhängig.
+  Verlustserien gehören dazu. Wie du deine eigene Rendite rechnest, erklären wir unter
   <a href="rendite-erklaert.html">Rendite erklärt</a>.</p>
 
 {mr_teil}
@@ -295,47 +295,54 @@ WISSEN = [
 """, "2026-10-27"),
     ("rendite-erklaert.html",
      "Rendite bei Sportwetten erklärt: Trefferquote, Quote und Einsätze — Sportwetten Radar",
-     "Wie berechnet man die Rendite bei Sportwetten? Warum reicht die Trefferquote allein nicht? Mit Rechenbeispiel und Erklärung, was „Einsätze“ bedeuten.",
+     "Wie berechnet man die Rendite bei Sportwetten selbst? Break-even, Formel und Rechenbeispiel, und warum nur die eigene Quote zählt.",
      "Wissen", "Rendite bei Sportwetten erklärt",
      """
   <p>Viele Tippgeber werben mit Trefferquoten. Die Trefferquote allein sagt aber nicht, ob am Ende Geld
-  übrig bleibt. Dafür braucht es die Rendite. Hier erklären wir, wie wir sie rechnen.</p>
+  übrig bleibt. Dafür braucht es die Rendite. Hier erklären wir, wie du sie mit deinen eigenen Wetten selbst rechnest.</p>
 
-  <h2><span class="num">01</span>Gleicher Einsatz pro Wette</h2>
-  <p>Wir rechnen so, als wäre jede Live-Wette mit demselben Einsatz gespielt worden. Diesen Grundeinsatz
-  nennen wir „1 Einsatz“. Wie viel du einsetzt, entscheidest du eigenverantwortlich. Wir geben keine Einsatzempfehlung. Beträge nennen wir nur als Rechenbeispiel. So bleiben die Zahlen für jeden vergleichbar.</p>
+  <h2><span class="num">01</span>Nur mit deinen eigenen Wetten rechnen</h2>
+  <p>Die Quote in einer Meldung ist die Einstiegsquote zum Zeitpunkt der Meldung. Du steigst womöglich zu einer anderen
+  Quote ein. Deshalb zeigen wir keine Rendite, sondern Treffer, Ø-Quote und Break-even. Deine Rendite rechnest du
+  mit deinen eigenen Wetten: mit deiner eigenen Quote und deinen eigenen Treffern.</p>
+  <p>Wichtig: Wer auf eine höhere Quote wartet, verpasst die Spiele, in denen das Tor schnell fällt. Unsere Trefferquote
+  mit einer eigenen, höheren Quote zu verrechnen, ergibt deshalb eine falsche Rendite.</p>
+  <p>Am einfachsten rechnest du mit gleichem Einsatz pro Wette. Diesen Grundeinsatz nennen wir „1 Einheit“.
+  Wie viel du einsetzt, entscheidest du eigenverantwortlich. Wir geben keine Einsatzempfehlung. Beträge nennen wir nur als Rechenbeispiel.</p>
 
   <h2><span class="num">02</span>Rechenbeispiel</h2>
-  <p>Angenommen, du spielst 10 Wetten mit je 1 Einsatz zu einer Quote von 1,60:</p>
+  <p>Angenommen, du spielst 10 Wetten mit je 1 Einheit zu einer Quote von 1,60:</p>
   <ul>
-    <li>7 Treffer bringen je 0,60 Einsätze Gewinn: zusammen +4,2 Einsätze.</li>
-    <li>3 Fehlschläge kosten je 1 Einsatz: zusammen −3,0 Einsätze.</li>
-    <li>Ergebnis: +1,2 Einsätze bei 10 eingesetzten Einsätzen, also eine Rendite von +12 %.</li>
+    <li>7 Treffer bringen je 0,60 Einheiten Gewinn: zusammen +4,2 Einheiten.</li>
+    <li>3 Fehlschläge kosten je 1 Einheit: zusammen −3,0 Einheiten.</li>
+    <li>Ergebnis: +1,2 Einheiten bei 10 eingesetzten Einheiten, also eine Rendite von +12 %.</li>
   </ul>
-  <p>Mit nur 6 Treffern sähe es anders aus: 6 × 0,60 = +3,6 Einsätze, 4 Fehlschläge = −4,0 Einsätze,
-  Ergebnis −0,4 Einsätze, also −4 %. Ein Treffer weniger von zehn macht aus einem Plus ein Minus.</p>
+  <p>Mit nur 6 Treffern sähe es anders aus: 6 × 0,60 = +3,6 Einheiten, 4 Fehlschläge = −4,0 Einheiten,
+  Ergebnis −0,4 Einheiten, also −4 %. Ein Treffer weniger von zehn macht aus einem Plus ein Minus.</p>
 
-  <h2><span class="num">03</span>Die Formel</h2>
-  <p>Rendite = (Summe aller Gewinne und Verluste in Einsätzen) ÷ (Anzahl der Wetten) × 100.
-  Der Gewinn in Einsätzen ist umgekehrt Rendite × Anzahl der Wetten ÷ 100. Bei 200 Live-Wetten und
-  +5 % Rendite sind das +10 Einsätze.</p>
+  <h2><span class="num">03</span>Die Formeln</h2>
+  <ul>
+    <li><strong>Break-even = 1 ÷ Ø-Quote.</strong> Beispiel: 1 ÷ 1,60 = 62,5 %. Ab dieser Trefferquote gleichen Treffer und Fehlschläge sich aus.</li>
+    <li><strong>Rendite = Trefferquote × Ø-Quote − 1.</strong> Beispiel: 0,65 × 1,60 − 1 = +4 %.</li>
+    <li><strong>Gewinn in Einheiten = Rendite × Anzahl Wetten.</strong> Beispiel: 4 % von 200 Wetten = +8 Einheiten.</li>
+  </ul>
+  <p>Setze immer deine eigenen Zahlen ein: deine Trefferquote und die Ø-Quote, zu der du selbst gewettet hast.</p>
 
   <h2><span class="num">04</span>Warum die Trefferquote nicht reicht</h2>
   <p>Ab welcher Trefferquote du im Plus bist, hängt von der Quote ab: bei 1,60 ab 62,5 %, bei 1,80
   ab 55,6 %, bei 1,40 erst ab 71,4 %. Wer eine hohe Trefferquote mit niedrigen Quoten erreicht, kann
   trotzdem verlieren (wie eine Quote in eine Wahrscheinlichkeit übersetzt wird, steht unter
-  <a href="quote-1-70-bedeutung.html">Was bedeutet Quote 1,70?</a>). Deshalb zeigen wir für Live-Wetten neben der Trefferquote immer die Durchschnittsquote (Ø-Quote). Mit beiden kannst du selbst nachrechnen, ob die Treffer reichen: Die Gewinnschwelle liegt bei 1 ÷ Quote. Einsätze und Rendite: im Mitgliederkanal. Die Jahres-Rendite gilt ohne Progression, also bei gleichem Einsatz auf jede Live-Wette. Auf dieser Webseite zeigen wir sie nicht. Für Tage und Wochen zeigen wir sie nirgends, weil kurze Zeiträume stark vom Zufall abhängen. Im Monatsbericht des Mitgliederkanals steht zusätzlich der Monat.
+  <a href="quote-1-70-bedeutung.html">Was bedeutet Quote 1,70?</a>). Deshalb zeigen wir für Live-Wetten neben der Trefferquote immer die Durchschnittsquote (Ø-Quote) und den Break-even. Eine Rendite zeigen wir nirgends.
   Für <a href="index.html#produkt">Einzelspiele zum Kombinieren</a> zeigen wir nur die Trefferquote, weil
   jeder seinen Wettschein selbst zusammenstellt und es keine einheitliche Quote gibt.</p>
 
   <h2><span class="num">05</span>Was die Rendite nicht ist</h2>
-  <p>Die Rendite beschreibt die Vergangenheit, nicht die Zukunft. Sie gilt ohne Progression, also nur, wenn wirklich jede Live-Wette mit gleichem Einsatz mitgespielt wurde. Deine Quote beim Buchmacher kann leicht von der Quote zum
-  Zeitpunkt unserer Analyse abweichen. Und auch ein starker Zeitraum schützt nicht vor schwachen Wochen,
-  siehe <a href="verlustserien.html">Verlustserien</a>.</p>
+  <p>Die Rendite beschreibt die Vergangenheit, nicht die Zukunft. Sie gilt nur für deine eigenen Wetten zu deinen eigenen Quoten.
+  Und auch ein starker Zeitraum schützt nicht vor schwachen Wochen, siehe <a href="verlustserien.html">Verlustserien</a>.</p>
 
   <h2><span class="num">06</span>Einsatzmodelle und Progression</h2>
-  <p>Im Mitgliederkanal zeigen wir zusätzlich ein Rechenbeispiel, bei dem der Einsatz nach Verlusten steigt (Progression),
-  immer im Vergleich „ohne Progression“. Das ist keine Einsatzempfehlung, die Nutzung erfolgt eigenverantwortlich.
+  <p>Im angehefteten Beitrag des Mitgliederkanals steht als Rechenbeispiel ein Einsatzmodell, bei dem der Einsatz nach Verlusten steigt (Progression).
+  Wir werten es nicht aus. Das ist keine Einsatzempfehlung, die Nutzung erfolgt eigenverantwortlich.
   Progressionsmodelle können schneller zu hohen Verlusten führen und brauchen mehr Kapital. Weder die Analyse noch ein Einsatzmodell verändert die Wahrscheinlichkeit, dass eine Wette gewinnt. Vergangene Ergebnisse sind kein
   Versprechen für die Zukunft.</p>
 """, "2026-10-27"),
@@ -368,7 +375,7 @@ WISSEN = [
 
   <h2><span class="num">03</span>Einsatz und Verlustserien</h2>
   <p>Nach einer Serie ist die Versuchung groß, den Einsatz zu erhöhen, um Verluste „zurückzuholen“.
-  Genau das kann aus einer normalen Serie einen großen Verlust machen. Unsere Jahres-Rendite gilt ohne Progression, also für einen gleichen Einsatz pro Wette. Wir geben keine Einsatzempfehlung: Wie viel du einsetzt, entscheidest du eigenverantwortlich. Ein Modell mit steigenden Einsätzen nach Verlusten (Progression) kann Verluste schneller vergrößern und braucht mehr Kapital. Bei längeren Serien, auch 6 oder 7 Fehlschläge in Folge sind möglich, kann eine Progression Verluste vergrößern. Setze nur, was du bereit bist zu verlieren.</p>
+  Genau das kann aus einer normalen Serie einen großen Verlust machen. Wir geben keine Einsatzempfehlung: Wie viel du einsetzt, entscheidest du eigenverantwortlich. Ein Modell mit steigenden Einsätzen nach Verlusten (Progression) kann Verluste schneller vergrößern und braucht mehr Kapital. Bei längeren Serien, auch 6 oder 7 Fehlschläge in Folge sind möglich, kann eine Progression Verluste vergrößern. Setze nur, was du bereit bist zu verlieren.</p>
 
   <h2><span class="num">04</span>Wenn es sich nicht mehr gut anfühlt</h2>
   <p>Wenn du merkst, dass du Verlusten hinterherjagst oder mehr setzt als geplant, mach eine Pause.
@@ -425,7 +432,7 @@ WISSEN = [
 
   <h2><span class="num">05</span>Unsere Zahlen</h2>
   <p>Alle Ergebnisse stehen im <a href="index.html#trackrecord">Trackrecord</a> und in den
-  <a href="monatsberichte.html">Monatsberichten</a>, auch die schwachen Monate. Einsätze und Rendite: im Mitgliederkanal, auf der Webseite zeigen wir sie nicht. Wie wir Rendite rechnen, erklären wir unter
+  <a href="monatsberichte.html">Monatsberichten</a>, auch die schwachen Monate. Wir zeigen Treffer, Ø-Quote und Break-even. Wie du deine eigene Rendite rechnest, erklären wir unter
   <a href="rendite-erklaert.html">Rendite erklärt</a>.</p>
 """, "2026-11-11"),
     ("seriose-tippgeber-erkennen.html",
@@ -440,7 +447,7 @@ WISSEN = [
   <h2><span class="num">01</span>8 Merkmale seriöser Tippgeber</h2>
   <ul>
     <li><strong>Erkennbarer Betreiber:</strong> Impressum mit ladungsfähiger Anschrift, Datenschutzerklärung und AGB.</li>
-    <li><strong>Alle Ergebnisse, dauerhaft:</strong> Gewinne und Verluste bleiben sichtbar. Nichts wird gelöscht. Zeiträume der Testphase sind als solche gekennzeichnet.</li>
+    <li><strong>Alle Ergebnisse, dauerhaft:</strong> Gewinne und Verluste bleiben sichtbar. Nichts wird gelöscht. Nachträglich berechnete Zeiträume sind als solche gekennzeichnet.</li>
     <li><strong>Trefferquote und Quote zusammen:</strong> Eine hohe Trefferquote allein sagt wenig – entscheidend ist das Verhältnis zur Quote. Seriöse Anbieter nennen deshalb auch die Durchschnittsquote und legen offen, wie sie die Rendite rechnen (<a href="rendite-erklaert.html">Rendite erklärt</a>).</li>
     <li><strong>Verlustserien werden genannt:</strong> Wer offenlegt, wie tief es zwischendurch ging, ist ehrlich (<a href="verlustserien.html">Verlustserien</a>).</li>
     <li><strong>Keine Gewinngarantie:</strong> Sportwetten sind mit einem Verlustrisiko verbunden. Wer etwas anderes verspricht, ist unseriös.</li>
@@ -537,7 +544,7 @@ WISSEN = [
     <li>Mit 5 Treffern: +3,5 Einsätze minus 5,0 Einsätze, Ergebnis −1,5 Einsätze, also −15 %.</li>
   </ul>
   <p>Schon 6 statt 5 Treffer von zehn entscheidet zwischen einem kleinen Plus und einem deutlichen Minus.
-  Bei so knapper Marge zählt jede einzelne Wette. Wie wir daraus die Rendite rechnen, steht unter
+  Bei so knapper Marge zählt jede einzelne Wette. Wie du daraus deine Rendite rechnest, steht unter
   <a href="rendite-erklaert.html">Rendite erklärt</a>.</p>
 
   <h2><span class="num">04</span>Die Quote ist nicht die ganze Wahrheit</h2>
@@ -688,7 +695,7 @@ WISSEN = [
   <ul>
     <li>Alle Wetten sind enthalten, auch die verlorenen. Nichts wird nachträglich gelöscht.</li>
     <li>Die Trefferquote wird zusammen mit der Durchschnittsquote gezeigt, die Rendite mit offengelegter Rechenweise, über einen langen Zeitraum und nicht für einzelne Tage.</li>
-    <li>Der Zeitraum ist klar, und es wird gesagt, welche Zahlen nachträglich nach den Regeln vom 30.11.2026 berechnet wurden.</li>
+    <li>Der Zeitraum ist klar, und es wird gesagt, welche Zahlen nachträglich berechnet wurden.</li>
     <li>Es gibt keine Gewinnversprechen. Mehr dazu unter
     <a href="seriose-tippgeber-erkennen.html">Seriöse Tippgeber erkennen</a>.</li>
   </ul>

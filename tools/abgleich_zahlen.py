@@ -126,7 +126,7 @@ def main():
         cmp(f"Jahr {jahr} Stand", H["stand"], tj[-1]["datum"])
         for k in ("gewinn", "rendite"):
             if k in H:
-                f.append(f"Jahr {jahr}: Feld {k} darf auf der Homepage nicht stehen (Einsätze/Rendite nur in Telegram)")
+                f.append(f"Jahr {jahr}: Feld {k} darf auf der Homepage nicht stehen (Einsätze/Rendite werden nirgends gezeigt)")
         if wj >= ae.JAHR_MIN_WETTEN:
             for t in tj:
                 wt, tt = ss(t)["wetten"] - v["wetten"], ss(t)["treffer"] - v["treffer"]
@@ -148,6 +148,9 @@ def main():
         qj = ae.quote_zeitraum(d, tj[0]["datum"], tj[-1]["datum"])
         if qj is not None:
             cmp(f"Jahr {jahr} Ø-Quote", H.get("quote"), qj, 0.0051)
+            if H.get("quote") and qj:
+                be = lambda q: __import__("math").floor(1000 / round(q, 2) + 0.5) / 10  # Break-even wie Bot/Homepage
+                cmp(f"Jahr {jahr} Break-even", be(H["quote"]), be(qj), 0)
     # Statische Monatsseiten: Wetten, Treffer, Ø-Quote, Verlustserie; keine Einsätze/Rendite
     for m in d.get("monate", []):
         p = os.path.join(hp, f"monatsbericht-{m['monat']}.html")

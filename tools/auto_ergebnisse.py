@@ -8,15 +8,15 @@ Ausgabe: JSON-Zusammenfassung auf stdout (status ok|stopp, fehler[], aenderungen
 Bei status "stopp" wird NICHTS geschrieben.
 Commit/Push und das Einplanen in Metricool übernimmt die Claude-Sitzung.
 """
-import argparse, datetime as dt, json, os, re, subprocess, sys
+import argparse, datetime as dt, json, math, os, re, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import v3_nachrechnung
 
 TOL = 0.15  # Toleranz Gewinn vs. Rendite x Wetten / 100 (Rundung)
-JAHR_MIN_WETTEN = 100  # Einsätze und Rendite werden je Kalenderjahr erst ab dieser Zahl gewerteter Live-Wetten ausgewiesen
-HINWEIS_JAHR = ("Einsätze und Rendite weisen wir je Kalenderjahr aus, sobald 100 Live-Wetten vorliegen. "
-                "Für Tage, Wochen und Monate nicht, weil kurze Zeiträume stark vom Zufall abhängen.")
+JAHR_MIN_WETTEN = 100  # Jahreskurve erst ab dieser Zahl gewerteter Live-Wetten
+# Rendite/Einsätze werden seit 14.12.2026 nirgends mehr ausgewiesen (auch nicht im Mitgliederkanal).
+# Die Felder gewinn/rendite in ergebnisse.json bleiben bestehen, dürfen aber nie angezeigt oder weitergegeben werden.
 MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
           "September", "Oktober", "November", "Dezember"]
 
@@ -233,7 +233,7 @@ def js_block(o, ind="  "):
 
 # Die eine Fußnote (Daniel, 02.11.2026). Sie erscheint nur, wo Tage vor dem 11.10.2026 enthalten sind
 # (Erkennung ausschließlich über das Feld "rueckrechnung" in ergebnisse.json, das Feld selbst wird nie angezeigt).
-FUSSNOTE_TEXT = "* {a}–{b}: Testphase, mit den Regeln vom 30.11.2026 berechnet. Die einzelnen Signal-Posts aus dieser Zeit im Ergebnis-Kanal stammen von den damals laufenden Modellen."
+FUSSNOTE_TEXT = "* {a}–{b}: nachträglich berechnet, nicht live verschickt."
 
 
 def fussnote(data, von=None, bis=None):
@@ -242,12 +242,12 @@ def fussnote(data, von=None, bis=None):
     if not tl:
         return None
     im_zeitraum = [t for t in data.get("tage", []) if von is None or von <= t["datum"] <= bis]
-    if len(tl) == len(im_zeitraum):  # komplett Testphase (z. B. September): Zeitraum der ganzen Testphase nennen
+    if len(tl) == len(im_zeitraum):  # komplett nachgerechnet (z. B. September): ganzen Zeitraum nennen
         tl = [t["datum"] for t in data.get("tage", []) if t.get("rueckrechnung")]
     a, b = max(min(tl), v3_nachrechnung.AB), v3_nachrechnung.BIS
     f = lambda x: f"{x[8:10]}.{x[5:7]}."
     return FUSSNOTE_TEXT.format(a=f(a), b=f(b))
-PFLICHT = "Alle Zahlen gelten bei gleichem Einsatz auf jede Live-Wette. Verlustserien gehören dazu."
+PFLICHT = "Verlustserien gehören dazu."
 QUOTE_DEF = "Ø-Quote: Durchschnitt der Quoten aller gesetzten Live-Wetten im Zeitraum."
 
 
@@ -435,7 +435,7 @@ def baue_mr(data):
 
 
 def jahre_homepage(jahre):
-    """Jahresblöcke für die Homepage: ohne Einsätze und Rendite (die gibt es nur in Telegram)."""
+    """Jahresblöcke für die Homepage: ohne Einsätze und Rendite (die gibt es nirgends)."""
     return [{k: v for k, v in j.items() if k not in ("gewinn", "rendite")} for j in jahre]
 
 
@@ -445,7 +445,7 @@ KOPF = """/* ===================================================================
 
    Anzeige-Regeln (Daniel, 06.11.2026):
    - Tage, Wochen, Monate: Wetten, Treffer (mit Prozent) und Ø-Quote. KEINE Einsätze, KEINE Rendite.
-   - Einsätze und Rendite stehen NICHT auf der Homepage (nur im Mitgliederkanal).
+   - Einsätze und Rendite stehen nirgends (seit 14.12.2026 auch nicht im Mitgliederkanal); Jahr zusätzlich mit Break-even = 1 ÷ Ø-Quote.
    - Jahreskurve: kumulierte Trefferquote je Tag, erst ab 100 Live-Wetten im Jahr, Beginn ab 20 Wetten (Entscheidung 09.11.2026).
    - Ø-Quote = Durchschnitt der Quoten aller gesetzten Live-Wetten des Zeitraums.
    - Einzelspiele (Daniel, 14.11.2026): eigene Kurve der kumulierten Trefferquote (ohne Quote), gleiche Schwellen (Beginn ab 20, Veröffentlichung ab 100 Tipps im Jahr).
@@ -492,17 +492,14 @@ def zeilen(L, quote=None, klein=False, stern=""):
 
 
 def jahr_card(J, stern=""):
-    """Jahresübersicht: Einsätze und Rendite nur hier, und erst ab JAHR_MIN_WETTEN Live-Wetten im Jahr."""
+    """Jahresübersicht: Treffer, Ø-Quote, Break-even. Keine Einsätze, keine Rendite."""
     ab = "" if J["ab"][5:] == "01-01" else f" · ab {J['ab'][8:10]}.{J['ab'][5:7]}."
     q = J["treffer"] / J["wetten"] * 100 if J["wetten"] else 0
     z = f'<div class="z s"><b>{J["treffer"]} von {J["wetten"]}</b> Treffer ({de(q)} %)</div>'
     if J.get("quote"):
         z += f'<div class="z s">Ø-Quote <b>{de(J["quote"], 2)}</b></div>'
-    if J.get("gewinn") is not None:
-        z += (f'<div class="z s lead"><b>{signed(J["gewinn"])}</b> Einsätze{stern}</div>'
-              f'<div class="z s">Rendite <b>{signed(J["rendite"])} %</b></div>')
-    else:
-        z += f'<div class="z s">Einsätze und Rendite ab {JAHR_MIN_WETTEN} Wetten{stern}</div>'
+    if J.get("breakeven"):
+        z += f'<div class="z s">Break-even <b>{de(J["breakeven"])} %</b>{stern}</div>'
     return f'<div class="card"><div class="ct">Jahr {J["jahr"]}{ab}</div>{z}</div>'
 
 
@@ -634,7 +631,13 @@ def main():
         subprocess.run([sys.executable, gen, a.homepage], check=True, capture_output=True)
 
     def jahr_von(datum):
-        return next((j for j in (jahre_voll or []) if str(j["jahr"]) == datum[:4]), None)
+        j = next((j for j in (jahre_voll or []) if str(j["jahr"]) == datum[:4]), None)
+        if not j:
+            return None
+        j = {k: v for k, v in j.items() if k not in ("gewinn", "rendite")}  # nie weitergeben
+        if j.get("quote"):
+            j["breakeven"] = math.floor(1000 / round(j["quote"], 2) + 0.5) / 10  # wie Bot und Homepage: 1 ÷ Ø-Quote, 1 Nachkommastelle
+        return j
 
     def ausgabe(b, quote):
         """Nur die erlaubten Zahlen weitergeben (Wetten, Treffer, Ø-Quote) — Einsätze/Rendite nie aus Tag/Woche/Monat."""
