@@ -1,12 +1,12 @@
 {
  "version": 1,
- "stand": "2026-12-13T23:39:36+01:00",
+ "stand": "2026-12-14T08:10:26+01:00",
  "ligen": [
   {
    "liga": "Premier League",
    "spieltag": 15,
    "stand": {
-    "datum": "2026-12-13",
+    "datum": "2026-12-14",
     "spieltage": 15,
     "spiele": 149
    },
@@ -67,13 +67,19 @@
      "spiele": 149
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "Hull City",
+     "gast": "Tottenham",
+     "anstoss": "21:00"
+    }
+   ]
   },
   {
    "liga": "La Liga",
    "spieltag": 23,
    "stand": {
-    "datum": "2026-12-13",
+    "datum": "2026-12-14",
     "spieltage": 23,
     "spiele": 161
    },
@@ -111,13 +117,19 @@
      "spiele": 161
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "Espanyol",
+     "gast": "Celta Vigo",
+     "anstoss": "21:00"
+    }
+   ]
   },
   {
    "liga": "Serie A",
    "spieltag": 15,
    "stand": {
-    "datum": "2026-12-13",
+    "datum": "2026-12-14",
     "spieltage": 15,
     "spiele": 148
    },
@@ -193,7 +205,18 @@
      "spiele": 148
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "Atalanta",
+     "gast": "Genoa",
+     "anstoss": "18:30"
+    },
+    {
+     "heim": "Juventus",
+     "gast": "Monza",
+     "anstoss": "20:45"
+    }
+   ]
   }
  ]
 }
