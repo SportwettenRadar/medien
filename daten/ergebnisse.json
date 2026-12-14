@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-13T23:39:36+01:00",
+ "stand": "2026-12-14T08:10:01+01:00",
  "tage": [
   {
    "datum": "2026-09-01",
@@ -2570,6 +2570,46 @@
     "rendite": 1.4,
     "gewinn": 4.9
    }
+  },
+  {
+   "datum": "2026-12-13",
+   "rueckrechnung": false,
+   "live": {
+    "wetten": 12,
+    "treffer": 4,
+    "rendite": -50.0,
+    "gewinn": -6.0,
+    "quote": 1.53
+   },
+   "einzelspiele": {
+    "tipps": 5,
+    "treffer": 3
+   },
+   "moneyrace": {
+    "basis": "betriebstag",
+    "tipps": 21,
+    "treffer": 13,
+    "quote": 1.28,
+    "verlustserie": 3,
+    "abgebrochen": 0,
+    "serien": {
+     "gestartet": 8,
+     "beendet_step1": 2,
+     "beendet_step2": 4,
+     "beendet_step3_4": 1,
+     "beendet_ab5": 1,
+     "erreicht5": 0,
+     "erreicht10": 0,
+     "erreicht15": 0,
+     "erreicht20": 0
+    }
+   },
+   "seitStart": {
+    "wetten": 364,
+    "treffer": 199,
+    "rendite": -0.3,
+    "gewinn": -1.1
+   }
   }
  ],
  "wochen": [
@@ -2922,6 +2962,46 @@
      "erreicht20": 1
     }
    }
+  },
+  {
+   "von": "2026-12-07",
+   "bis": "2026-12-13",
+   "monat": "2026-12",
+   "rueckrechnung": false,
+   "live": {
+    "wetten": 51,
+    "treffer": 24,
+    "rendite": -25.0,
+    "gewinn": -12.8,
+    "quote": 1.6,
+    "verlustserie": 7,
+    "rueckgang": -13.2,
+    "besterTag": 1.0,
+    "schlechtesterTag": -6.0
+   },
+   "einzelspiele": {
+    "tipps": 35,
+    "treffer": 26
+   },
+   "moneyrace": {
+    "basis": "betriebstag",
+    "tipps": 104,
+    "treffer": 73,
+    "quote": 1.29,
+    "verlustserie": 3,
+    "abgebrochen": 0,
+    "serien": {
+     "gestartet": 31,
+     "beendet_step1": 7,
+     "beendet_step2": 11,
+     "beendet_step3_4": 7,
+     "beendet_ab5": 6,
+     "erreicht5": 4,
+     "erreicht10": 1,
+     "erreicht15": 0,
+     "erreicht20": 0
+    }
+   }
   }
  ],
  "monate": [
@@ -3008,9 +3088,9 @@
    "jahr": 2026,
    "basis": "betriebstag",
    "ab": "2026-11-20",
-   "bis": "2026-12-12",
-   "tipps": 395,
-   "treffer": 296,
+   "bis": "2026-12-13",
+   "tipps": 416,
+   "treffer": 309,
    "quote": 1.29,
    "verlustserie": 3,
    "abgebrochen": 1
