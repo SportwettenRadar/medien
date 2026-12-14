@@ -123,6 +123,23 @@ def _():
         [wordf('3 Regeln',2.2,'a',fs=170),wordf('1 · Monatslimit festlegen',3.0,'t',fs=96),wordf('2 · Einsatz bleibt gleich',3.0,'t',fs=96),wordf('3 · Stoppzeit setzen',3.0,'t',fs=96),barsf('Nach 7 Verlusten in Folge',items,127,d=4.0)],
         pun(['Regeln vorher.','a'],['Nicht danach.','t']),END('Sportwetten Radar',None,'18+ · Keine Gewinngarantie · check-dein-spiel.de'),note='Hilfe: check-dein-spiel.de · 0800 1 37 27 00 (kostenfrei)',bpm=92,key=0,prog=0)
 
+
+@reg('2026-12-31_rueckblick')
+def _():
+    it=[dict(h='1. Dezember: Erste echte Wetten',s='Ab jetzt zählt der echte Zeitpunkt.',b='1'),dict(h='Seitdem: Jedes Ergebnis wird öffentlich',s='Im Ergebnis-Kanal auf Telegram.',b='2'),dict(h='8. Januar 2027: Der Start',s='Live-Wetten-Analyse für Fußball per Telegram.',b='3')]
+    return B('2026-12-31_rueckblick','HINTER DEN KULISSEN · RÜCKBLICK','2026 in Bildern:','Der Weg zum Start',
+        [wordf('2026 in drei Stationen',2.6,'a',fs=120),stepsf('Der Weg zum Start',it,d=6.6,tl=True),wordf('Danke für 2026.',2.8,'t',fs=120,sub='Auf ein ehrliches 2027.',subT=.9)],
+        pun(['Ein Jahr.','t'],['Ein Plan.','a']),END('Danke für 2026.','Auf ein ehrliches 2027.','18+ · Keine Gewinngarantie'),bpm=96,key=0,prog=1)
+
+@reg('2027-01-09_breakeven')
+def _():
+    s1=bigf('60 % Treffer und trotzdem im Minus?',60,0,' %',top='TREFFERQUOTE',fr=40,c='a',fs=270,mw=720,d=3.4,sub='Klingt nach einem guten Wert.',subT=1.3)
+    items=[dict(l='Trefferquote',v=60,dec=0,suf=' %',c='a'),dict(l='Break-even bei Quote 1,60',v=62.5,dec=1,suf=' %',c='w')]
+    s2=barsf('Die Gewinnschwelle liegt höher',items,70,d=4.2)
+    s3=bigf('Nach 100 Wetten à 1 Einheit',4,0,'',pre='−',top='EINHEITEN',c='w',fs=270,mw=720,d=3.4,sub='60 Treffer bei Quote 1,60.',subT=1.2)
+    s4=wordf('Break-even = 1 ÷ Quote',3.2,'b',fs=100,sub='1 ÷ 1,60 = 62,5 %',subT=.9)
+    return B('2027-01-09_breakeven','MATHE · BREAK-EVEN','60 % Treffer',None,[s1,s2,s3,s4],pun(['Die Quote','t'],['entscheidet mit.','a']),END('Sportwetten Radar',None,'Rechenbeispiel · 18+ · Keine Gewinngarantie'),bpm=100,key=2,prog=0)
+
 # ---------- Reel 4: Wochenbilanz aus echten Ergebnissen (Ergebnis-Regeln: nur "n von m", keine Prozente/Summen/Beträge) ----------
 import json, datetime
 WT=['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag']

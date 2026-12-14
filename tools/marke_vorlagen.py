@@ -8,7 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HOME = "/home/claude/sportwetten-radar.net/assets"
 BG = os.path.join(ROOT, "marke", "stadion")
 OUT = os.path.join(ROOT, "marke", "vorlagen-entwurf")
-TESTHW = "Testphase 18.09.–30.11.2026, mit den Regeln vom 30.11.2026 berechnet."
+TESTHW = ""  # 14.12.2026 (Daniel/Code 3): Testphasen-Hinweis entfällt überall
 RECHT = "18+ · Statistische Einschätzung, keine Gewinngarantie"
 
 CSS = f"""
@@ -66,7 +66,7 @@ def ergebnis():
         '<h1 style="font-size:92px;margin-top:14px">Die Auswertung <span class="g">des Tages.</span></h1>'
         f'<div style="margin-top:22px">{r}</div>'
         '<div class="note" style="margin-top:20px">Alle Einträge, nichts aussortiert. ✓ gewonnen · ✕ verloren</div>'
-        + foot(f'<br>{TESTHW}'))
+        + foot(''))
     return page(1080,1350,"1-stadion_feed-1080x1350.jpg",inner,SC_FEED)
 
 # ---------- 2 Monatsbericht (ohne Zahlen, Punkte je Eintrag) ----------

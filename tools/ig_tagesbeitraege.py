@@ -27,12 +27,12 @@ HASH = "#Fußball #Statistik #Analyse"
 # V3-Umstellung (Bot 0112a, Daniel 01.12.2026): Live-Einträge bis Betriebstag 30.11. stammen von den damals laufenden Modellen,
 # Telegram/Homepage rechnen diese Zeit als Testphase nach. Instagram zeigt die echten Einträge, ohne Live-Zahl auf der Abschlusskarte.
 LIVE_V3_AB = dt.date(2026, 12, 1)
-TESTHW = "Live bis 30.11.: Einträge der damals laufenden Modelle (Testphase)."
+TESTHW = ""  # 14.12.2026 (Daniel/Code 3): Testphasen-Hinweis entfällt überall
 
 
 def mit_testhw(absaetze, flag):
     """Hängt den Testphase-Hinweis an den letzten Absatz (kein eigener Kasten, sonst Überlauf in die Fußzeile)."""
-    return absaetze[:-1] + [absaetze[-1] + " " + TESTHW] if flag else absaetze
+    return absaetze
 D = lambda x: dt.date.fromisoformat(x)
 dm = lambda d: d.strftime("%d.%m.")
 
