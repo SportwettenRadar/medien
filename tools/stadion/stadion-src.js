@@ -108,9 +108,9 @@ function start() {
         crowd.setColorAt(ci, col); if (Math.random() < .012) flashes.push(ci); ci++;
       }
     }
-    const led = new THREE.Mesh(new THREE.BoxGeometry(len, .9, .1), new THREE.MeshBasicMaterial({color: new THREE.Color(.15, .8, .55)}));
+    const led = new THREE.Mesh(new THREE.BoxGeometry(len, .9, .1), new THREE.MeshBasicMaterial({color: new THREE.Color(.1, .42, .3)}));
     led.position.set(0, .55, 1.0); g.add(led); ledBands.push(led);
-    const roof = new THREE.Mesh(new THREE.BoxGeometry(len + 6, .35, .35), new THREE.MeshBasicMaterial({color: new THREE.Color(.35, .8, 1.0)}));
+    const roof = new THREE.Mesh(new THREE.BoxGeometry(len + 6, .35, .35), new THREE.MeshBasicMaterial({color: new THREE.Color(.22, .45, .55)}));
     roof.position.set(0, 31, -1); g.add(roof);
     const slab = new THREE.Mesh(new THREE.BoxGeometry(len + 6, .6, 16), new THREE.MeshStandardMaterial({color: '#0a141b', roughness: .8}));
     slab.position.set(0, 31.6, -14); g.add(slab);
@@ -119,7 +119,7 @@ function start() {
   crowd.count = ci; crowd.instanceMatrix.needsUpdate = true; crowd.instanceColor.needsUpdate = true; S.add(crowd);
 
   /* ---------- Flutlicht ---------- */
-  const coneMat = new THREE.ShaderMaterial({transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, uniforms: {o: {value: .06}},
+  const coneMat = new THREE.ShaderMaterial({transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, uniforms: {o: {value: .03}},
     vertexShader: 'varying float v;varying vec3 n;varying vec3 p;void main(){v=uv.y;n=normalize(normalMatrix*normal);vec4 mv=modelViewMatrix*vec4(position,1.);p=mv.xyz;gl_Position=projectionMatrix*mv;}',
     fragmentShader: 'uniform float o;varying float v;varying vec3 n;varying vec3 p;void main(){float f=pow(abs(dot(n,normalize(-p))),1.6);gl_FragColor=vec4(vec3(.75,.92,1.)*o*f*pow(v,1.8),1.);}'});
   for (const [x, z] of [[-70, -52], [70, -52], [-70, 52], [70, 52]]) {
@@ -139,26 +139,26 @@ function start() {
   S.add(new THREE.HemisphereLight('#4fc3f7', '#03080b', .35));
 
   /* ---------- Staub im Licht ---------- */
-  const dN = small ? 900 : 2400, dP = new Float32Array(dN * 3);
+  const dN = small ? 500 : 1400, dP = new Float32Array(dN * 3);
   for (let i = 0; i < dN; i++) { dP[i * 3] = (Math.random() - .5) * 150; dP[i * 3 + 1] = Math.random() * 40; dP[i * 3 + 2] = (Math.random() - .5) * 110; }
   const dg = new THREE.BufferGeometry(); dg.setAttribute('position', new THREE.BufferAttribute(dP, 3));
-  const dust = new THREE.Points(dg, new THREE.PointsMaterial({size: .22, color: '#bfe9ff', transparent: true, opacity: .35, blending: THREE.AdditiveBlending, depthWrite: false})); S.add(dust);
+  const dust = new THREE.Points(dg, new THREE.PointsMaterial({size: .16, color: '#bfe9ff', transparent: true, opacity: .16, blending: THREE.AdditiveBlending, depthWrite: false})); S.add(dust);
 
   /* ---------- Spieler-Tracking ---------- */
   const form = [[-50, 0], [-36, -22], [-38, -7], [-38, 7], [-36, 22], [-20, -14], [-22, 0], [-20, 14], [-6, -24], [-4, 0], [-6, 24],
     [50, 0], [38, -20], [40, -6], [40, 8], [38, 21], [26, -12], [24, 2], [27, 15], [14, -22], [16, 0], [14, 22]];
   const pillarMat = c => new THREE.ShaderMaterial({transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: {c: {value: c}, o: {value: 1}},
     vertexShader: 'varying float v;void main(){v=uv.y;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-    fragmentShader: 'uniform vec3 c;uniform float o;varying float v;void main(){gl_FragColor=vec4(c*pow(1.-v,1.5)*.75*o,1.);}'});
+    fragmentShader: 'uniform vec3 c;uniform float o;varying float v;void main(){gl_FragColor=vec4(c*pow(1.-v,1.5)*.45*o,1.);}'});
   const players = [];
   const ringG = new THREE.RingGeometry(.9, 1.15, 40), discG = new THREE.CircleGeometry(.9, 40), pilG = new THREE.CylinderGeometry(.28, .28, 4.2, 16, 1, true), headG = new THREE.SphereGeometry(.34, 20, 14);
   const pmats = {};
   for (const home of [true, false]) {
     const c = (home ? AC : BL).clone();
     pmats[home] = {
-      ring: new THREE.MeshBasicMaterial({color: c.clone().multiplyScalar(2), transparent: true, blending: THREE.AdditiveBlending, depthWrite: false}),
-      disc: new THREE.MeshBasicMaterial({color: c, transparent: true, opacity: .18, blending: THREE.AdditiveBlending, depthWrite: false}),
-      pil: pillarMat(c), head: new THREE.MeshBasicMaterial({color: c.clone().multiplyScalar(2.2), transparent: true})
+      ring: new THREE.MeshBasicMaterial({color: c.clone().multiplyScalar(1.3), transparent: true, blending: THREE.AdditiveBlending, depthWrite: false}),
+      disc: new THREE.MeshBasicMaterial({color: c, transparent: true, opacity: .1, blending: THREE.AdditiveBlending, depthWrite: false}),
+      pil: pillarMat(c), head: new THREE.MeshBasicMaterial({color: c.clone().multiplyScalar(1.4), transparent: true})
     };
   }
   form.forEach(([x, z], i) => {
@@ -181,26 +181,26 @@ function start() {
   const arcs = [[24, -12], [16, 0], [27, 15], [20, -6]].map(([x, z], i) => {
     const a = new THREE.Vector3(x, .4, z), b = new THREE.Vector3(PL / 2, 1.2 + i * .4, -2 + i * 1.3), m = a.clone().lerp(b, .5); m.y = 5 + i * 1.5;
     const geo = new THREE.TubeGeometry(new THREE.QuadraticBezierCurve3(a, m, b), 80, .09, 8, false);
-    const mesh = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({color: (i === 3 ? AC : BL).clone().multiplyScalar(2.4), transparent: true, opacity: .9}));
+    const mesh = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({color: (i === 3 ? AC : BL).clone().multiplyScalar(1.5), transparent: true, opacity: .85}));
     S.add(mesh); return {mesh, n: geo.index.count, d: i * .12};
   });
 
   /* ---------- Druck-Heatmap ---------- */
-  const GX = 26, GZ = 17, heat = new THREE.InstancedMesh(new THREE.BoxGeometry(3.3, 1, 3.3), new THREE.MeshBasicMaterial({transparent: true, opacity: .4, blending: THREE.AdditiveBlending, depthWrite: false}), GX * GZ);
+  const GX = 15, GZ = 9, heat = new THREE.InstancedMesh(new THREE.BoxGeometry(5.6, 1, 5.6), new THREE.MeshStandardMaterial({roughness: .55, metalness: .05, transparent: true, opacity: .92}), GX * GZ);
   const hv = [];
   for (let i = 0; i < GX; i++) for (let j = 0; j < GZ; j++) {
-    const x = -PL / 2 + 2 + i * (PL - 4) / (GX - 1), z = -PW / 2 + 2 + j * (PW - 4) / (GZ - 1);
+    const x = -PL / 2 + 4 + i * (PL - 8) / (GX - 1), z = -PW / 2 + 4 + j * (PW - 8) / (GZ - 1);
     const v = Math.exp(-((x - 30) ** 2 / 260 + (z + 3) ** 2 / 160)) + Math.exp(-((x - 8) ** 2 / 300 + (z - 14) ** 2 / 120)) * .45 + Math.random() * .06;
-    hv.push([x, z, v]); heat.setColorAt(hv.length - 1, new THREE.Color().copy(BL).lerp(AC, Math.min(1, v * 1.2)).multiplyScalar(.25 + v * 1.3));
+    hv.push([x, z, v]); heat.setColorAt(hv.length - 1, new THREE.Color('#1d5b66').lerp(AC, Math.min(1, Math.max(0, (v - .35) * 1.6))).multiplyScalar(.55 + v * .45));
   }
   S.add(heat);
 
   /* ---------- Radar ---------- */
   const radarMat = new THREE.ShaderMaterial({transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: {t: {value: 0}, o: {value: 0}},
     vertexShader: 'varying vec2 u;void main(){u=uv*2.-1.;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-    fragmentShader: 'uniform float t;uniform float o;varying vec2 u;void main(){float r=length(u);if(r>1.)discard;float a=atan(u.y,u.x);float s=mod(a-t*1.8,6.2832);float sweep=exp(-s*2.2)*.9;float rings=smoothstep(.02,0.,abs(fract(r*5.)-.5)-.47)*.35;float edge=smoothstep(.015,0.,abs(r-.995))*.9;float ping=0.;for(int i=0;i<3;i++){float pr=fract(t*.45+float(i)/3.);ping+=smoothstep(.03,0.,abs(r-pr))*(1.-pr)*1.4;}gl_FragColor=vec4(vec3(.18,.9,.65)*(sweep*(1.-r*.4)+rings+edge+ping)*o,1.);}'});
-  const radar = new THREE.Mesh(new THREE.PlaneGeometry(26, 26), radarMat); radar.rotation.x = -Math.PI / 2; radar.position.set(HOT.x, .08, HOT.z); S.add(radar);
-  const beacon = new THREE.Mesh(new THREE.CylinderGeometry(.6, .6, 60, 24, 1, true), pillarMat(AC.clone().multiplyScalar(1.6))); beacon.position.set(HOT.x, 30, HOT.z); S.add(beacon);
+    fragmentShader: 'uniform float t;uniform float o;varying vec2 u;void main(){float r=length(u);if(r>1.)discard;float a=atan(u.y,u.x);float s=mod(a-t*1.8,6.2832);float sweep=exp(-s*2.6)*.45;float rings=smoothstep(.02,0.,abs(fract(r*4.)-.5)-.47)*.14;float edge=smoothstep(.015,0.,abs(r-.995))*.5;float ping=0.;for(int i=0;i<3;i++){float pr=fract(t*.45+float(i)/3.);ping+=smoothstep(.025,0.,abs(r-pr))*(1.-pr)*.6;}gl_FragColor=vec4(vec3(.18,.9,.65)*(sweep*(1.-r*.4)+rings+edge+ping)*o,1.);}'});
+  const radar = new THREE.Mesh(new THREE.PlaneGeometry(20, 20), radarMat); radar.rotation.x = -Math.PI / 2; radar.position.set(HOT.x, .08, HOT.z); S.add(radar);
+  const beacon = new THREE.Mesh(new THREE.CylinderGeometry(.22, .22, 34, 16, 1, true), pillarMat(AC.clone().multiplyScalar(1.1))); beacon.position.set(HOT.x, 17, HOT.z); S.add(beacon);
 
   /* ---------- 3D-Trackrecord (echte Jahreskurve der Live-Wetten) ---------- */
   const series = (window.TRACKRECORD_TAGE || []).map(s => s.q);
@@ -230,13 +230,13 @@ function start() {
 
   /* ---------- Nachbearbeitung ---------- */
   const comp = new EffectComposer(R); comp.addPass(new RenderPass(S, C));
-  const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), .48, .4, .8); comp.addPass(bloom); comp.addPass(new OutputPass());
+  const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), .3, .35, .88); comp.addPass(bloom); comp.addPass(new OutputPass());
 
   /* ---------- Kamera ---------- */
   const V = (x, y, z) => new THREE.Vector3(x, y, z);
   let portrait = false;
-  const KP = [[0, V(-40, 4.5, 30), V(12, 9, -12), 64], [.24, V(0, 150, 22), V(4, 0, 0), 50], [.46, V(14, 16, 30), V(38, 1, -4), 56], [.68, V(4, 30, 40), V(8, 12, -8), 72], [.92, V(0, 190, 210), V(0, 0, 0), 52]];
-  const KL = [[0, V(-46, 5.5, 30), V(14, 3, -6), 40], [.24, V(-6, 98, 30), V(4, 0, 0), 40], [.46, V(16, 13, 24), V(40, 1, -6), 44], [.68, V(-22, 12, 36), V(-12, 10, -8), 46], [.92, V(0, 130, 150), V(0, 0, 0), 40]];
+  const KP = [[0, V(-40, 4.5, 30), V(12, 9, -12), 64], [.24, V(-92, 88, 0), V(14, 0, 0), 50], [.46, V(14, 16, 30), V(38, 1, -4), 56], [.68, V(4, 30, 40), V(8, 12, -8), 72], [.92, V(0, 190, 210), V(0, 0, 0), 52]];
+  const KL = [[0, V(-46, 5.5, 30), V(14, 3, -6), 40], [.24, V(0, 96, 58), V(0, 0, 3), 40], [.46, V(16, 13, 24), V(40, 1, -6), 44], [.68, V(-22, 12, 36), V(-12, 10, -8), 46], [.92, V(0, 130, 150), V(0, 0, 0), 40]];
   function camAt(p, t) {
     const K = portrait ? KP : KL; let i = 0; while (i < K.length - 2 && p > K[i + 1][0]) i++;
     const a = K[i], b = K[i + 1], f = ease(cl((p - a[0]) / (b[0] - a[0])));
@@ -293,14 +293,14 @@ function start() {
     camAt(p, t);
     const s2 = seg(p, .12, .24), s3 = seg(p, .34, .46), s4 = seg(p, .56, .66);
     players.forEach(P => { const k = t * .5 + P.ph; P.g.position.set(P.x + Math.sin(k) * 2.2 + (P.home ? 3 : -1) * s3, 0, P.z + Math.cos(k * .8) * 1.6); P.g.visible = s4 < .98; });
-    for (const home of [true, false]) { const M = pmats[home]; M.ring.opacity = 1 - s4; M.disc.opacity = .18 * (1 - s4); M.pil.uniforms.o.value = 1 - s4; M.head.opacity = 1 - s4; }
+    for (const home of [true, false]) { const M = pmats[home]; M.ring.opacity = 1 - s4; M.disc.opacity = .1 * (1 - s4); M.pil.uniforms.o.value = 1 - s4; M.head.opacity = 1 - s4; }
     const bt = t * .9; ball.position.set(20 + Math.sin(bt) * 9 + s3 * 10, .42 + Math.abs(Math.sin(bt * 2.2)) * 1.8 * (1 - s3), -2 + Math.cos(bt * .8) * 6); ball.rotation.set(bt * 4, bt * 3, 0); ball.visible = s4 < .95;
     const hOn = s2 * (1 - seg(p, .36, .44));
     if (hOn > .001) {
-      hv.forEach(([x, z, v], k) => { const hh = v < .32 ? .0001 : Math.max(.02, (v * 9 + Math.sin(t * 1.6 + x * .2 + z * .3) * .6 * v) * hOn); dummy.position.set(x, hh / 2, z); const sx = hh < .01 ? 0 : Math.min(1, .35 + v); dummy.scale.set(sx, hh, sx); dummy.updateMatrix(); heat.setMatrixAt(k, dummy.matrix); });
+      hv.forEach(([x, z, v], k) => { const hh = v < .38 ? .0001 : Math.max(.02, (v * 5.5 + Math.sin(t * 1.2 + x * .15 + z * .2) * .25 * v) * hOn); dummy.position.set(x, hh / 2, z); const sx = hh < .01 ? 0 : .86 * cl(hOn * 1.4); dummy.scale.set(sx, hh, sx); dummy.updateMatrix(); heat.setMatrixAt(k, dummy.matrix); });
       heat.instanceMatrix.needsUpdate = true;
     }
-    heat.visible = hOn > .01;
+    heat.visible = hOn > .01; heat.material.opacity = .92 * cl(hOn * 1.6);
     arcs.forEach(a => { const f = cl((seg(p, .16, .3) - a.d) / (1 - a.d)) * (1 - seg(p, .5, .58)); a.mesh.geometry.setDrawRange(0, Math.floor(a.n * f / 3) * 3); a.mesh.visible = f > .01; });
     radarMat.uniforms.t.value = t; radarMat.uniforms.o.value = seg(p, .3, .42) * (1 - seg(p, .56, .64));
     beacon.material.uniforms.o.value = seg(p, .36, .46) * (1 - seg(p, .54, .6)) * (.8 + .2 * Math.sin(t * 6));
@@ -314,7 +314,7 @@ function start() {
       const hp = cCurve.getPointAt(cl(g2, 0, .9999)); head.position.copy(hp); halo.position.copy(hp); halo.lookAt(C.position); halo.scale.setScalar(1 + Math.sin(t * 3) * .15);
     }
     lineMat.opacity = .62 * (1 - s4 * .65); pitch.material.color.setScalar(1 - s4 * .55);
-    ledBands.forEach((l, i) => l.material.color.setRGB(.15 * (1 + .3 * Math.sin(t * 2 + i)), .8, .55));
+    ledBands.forEach((l, i) => l.material.color.setRGB(.1, .42 + .04 * Math.sin(t * 1.5 + i), .3));
     for (let k = 0; k < flashes.length; k++) { const on = Math.sin(t * 7 + k * 13.7) > .985; col.setScalar(on ? 3 : .12); crowd.setColorAt(flashes[k], col); }
     crowd.instanceColor.needsUpdate = true;
     dust.rotation.y = t * .01;
