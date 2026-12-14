@@ -31,12 +31,13 @@ function start() {
 
   let R;
   try {
-    R = new THREE.WebGLRenderer({canvas: cv, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: REC});
+    R = new THREE.WebGLRenderer({canvas: cv, antialias: false, stencil: false, powerPreference: 'high-performance', preserveDrawingBuffer: REC});
     if (!R.getContext()) throw new Error('kein Kontext');
   } catch (e) { return staticMode('kein WebGL'); }
 
   const small = Math.min(innerWidth, innerHeight) < 600 || (matchMedia('(pointer:coarse)').matches && innerWidth < 1100);
-  const DPR = REC ? 1 : Math.min(devicePixelRatio || 1, small ? 1.25 : 1.5);
+  let DPR = REC ? 1 : Math.min(devicePixelRatio || 1, small ? 1.25 : 1.5);
+  const DPR_MIN = small ? .7 : .85;
   R.setPixelRatio(DPR);
   R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = .95;
   const AC = new THREE.Color('#2ee6a6'), BL = new THREE.Color('#4fc3f7');
@@ -235,6 +236,7 @@ function start() {
   /* ---------- Nachbearbeitung ---------- */
   const comp = new EffectComposer(R); comp.addPass(new RenderPass(S, C));
   const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), .3, .35, .88); comp.addPass(bloom); comp.addPass(new OutputPass());
+  { const bs = bloom.setSize.bind(bloom), q = REC ? 1 : (small ? .5 : .6); bloom.setSize = (w, h) => bs(Math.round(w * q), Math.round(h * q)); }
 
   /* ---------- Kamera ---------- */
   const V = (x, y, z) => new THREE.Vector3(x, y, z);
@@ -254,13 +256,18 @@ function start() {
   /* ---------- HTML-Ebenen ---------- */
   const L = [1, 2, 3, 4].map(i => $('sc' + i));
   const chips = ['c1', 'c2', 'c3'].map($), ph = $('ph'), m2 = $('m2'), idx = Array.prototype.slice.call(document.querySelectorAll('.sc-idx i')), shade = $('st-shade');
+  const W$ = new WeakMap();
+  function st(el, k, v) { let m = W$.get(el); if (!m) W$.set(el, m = {}); if (m[k] !== v) { m[k] = v; el.style[k] = v; } }
+  function cls(el, c, on) { let m = W$.get(el); if (!m) W$.set(el, m = {}); const k = 'c:' + c; if (m[k] !== on) { m[k] = on; el.classList.toggle(c, on); } }
   function layer(el, p, inA, inB, outA, outB, dy) {
     if (!el) return;
     const i = seg(p, inA, inB), o = outA >= 1 ? 0 : seg(p, outA, outB), op = i * (1 - o);
-    el.style.opacity = op.toFixed(3); el.style.visibility = op < .01 ? 'hidden' : 'visible';
-    el.style.transform = 'translate3d(0,' + ((1 - i) * dy - o * dy).toFixed(1) + 'px,0)';
-    el.classList.toggle('is-on', op > .5);
+    st(el, 'opacity', op.toFixed(2)); st(el, 'visibility', op < .01 ? 'hidden' : 'visible');
+    if (op >= .01) st(el, 'transform', 'translate3d(0,' + ((1 - i) * dy - o * dy).toFixed(1) + 'px,0)');
+    cls(el, 'is-on', op > .5);
   }
+  const counts = Array.prototype.map.call(document.querySelectorAll('[data-count]'), e => ({e, to: parseFloat(e.getAttribute('data-count')), d: parseInt(e.getAttribute('data-dec') || '0', 10), v: null}));
+  let lastAct = -1;
   let vw = innerWidth, vh = innerHeight;
   function ui(p, t) {
     const w = vw, h = vh;
@@ -272,26 +279,28 @@ function start() {
     chips.forEach((c, k) => {
       if (!c) return;
       const f = seg(p, .15 + k * .025, .23 + k * .025), o = seg(p, .29, .35), s = k % 2 ? 1 : -1;
-      c.style.transform = 'translate3d(' + (cpos[k][0] + (1 - f) * s * w * .6).toFixed(1) + 'px,' + (cpos[k][1] + (1 - f) * 80 - o * 90 + Math.sin(t * .9 + k) * 5).toFixed(1) + 'px,0) perspective(900px) rotateY(' + ((1 - f) * -s * 35).toFixed(1) + 'deg) rotateZ(' + ((1 - f) * s * 14).toFixed(1) + 'deg)';
-      c.style.opacity = (f * (1 - o)).toFixed(3);
+      const co = f * (1 - o); st(c, 'opacity', co.toFixed(2)); if (co < .005) return;
+      st(c, 'transform', 'translate3d(' + (cpos[k][0] + (1 - f) * s * w * .6).toFixed(1) + 'px,' + (cpos[k][1] + (1 - f) * 80 - o * 90 + Math.sin(t * .9 + k) * 5).toFixed(1) + 'px,0) perspective(900px) rotateY(' + ((1 - f) * -s * 35).toFixed(1) + 'deg) rotateZ(' + ((1 - f) * s * 14).toFixed(1) + 'deg)');
     });
     if (ph) {
       const f3 = seg(p, .37, .47), o3 = seg(p, .52, .58), pw = portrait ? 244 : 320, phh = portrait ? 504 : 660;
       const ksc = portrait ? .72 : Math.min(1, (h * .8) / phh, (w * .3) / pw);
       const px = portrait ? w / 2 - pw / 2 : (w < 1180 ? w * .76 : Math.max(w * .66, w - (pw * ksc) / 2 - w * .12)) - pw / 2, py = portrait ? h * .13 : h / 2 - phh / 2;
-      ph.style.transform = 'translate3d(' + (px + (1 - f3) * w * .35).toFixed(1) + 'px,' + (py + (1 - f3) * h * .8 - o3 * h * .3 + Math.sin(t * .8) * 6).toFixed(1) + 'px,0) perspective(1600px) rotateX(' + ((1 - f3) * 50 + Math.sin(t * .6) * 2).toFixed(2) + 'deg) rotateY(' + ((1 - f3) * -55 - 14 + o3 * 30 + Math.sin(t * .5) * 3).toFixed(2) + 'deg) rotateZ(' + ((1 - f3) * 18 + 3).toFixed(2) + 'deg) scale(' + (ksc * (.7 + .3 * f3)).toFixed(3) + ')';
-      ph.style.opacity = (cl(f3 * 1.5) * (1 - o3)).toFixed(3);
-      if (m2) { const fm = seg(p, .45, .49); m2.style.transform = 'translateY(' + ((1 - fm) * 30).toFixed(1) + 'px) scale(' + (.9 + .1 * fm).toFixed(3) + ')'; m2.style.opacity = fm.toFixed(3); }
+      const po = cl(f3 * 1.5) * (1 - o3); st(ph, 'opacity', po.toFixed(2));
+      if (po > .005) st(ph, 'transform', 'translate3d(' + (px + (1 - f3) * w * .35).toFixed(1) + 'px,' + (py + (1 - f3) * h * .8 - o3 * h * .3 + Math.sin(t * .8) * 6).toFixed(1) + 'px,0) perspective(1600px) rotateX(' + ((1 - f3) * 50 + Math.sin(t * .6) * 2).toFixed(2) + 'deg) rotateY(' + ((1 - f3) * -55 - 14 + o3 * 30 + Math.sin(t * .5) * 3).toFixed(2) + 'deg) rotateZ(' + ((1 - f3) * 18 + 3).toFixed(2) + 'deg) scale(' + (ksc * (.7 + .3 * f3)).toFixed(3) + ')');
+      if (m2) { const fm = seg(p, .45, .49); st(m2, 'transform', 'translateY(' + ((1 - fm) * 30).toFixed(1) + 'px) scale(' + (.9 + .1 * fm).toFixed(3) + ')'); st(m2, 'opacity', fm.toFixed(2)); }
     }
     const fq = seg(p, .59, .66);
-    document.querySelectorAll('[data-count]').forEach(e => {
-      const to = parseFloat(e.getAttribute('data-count')), d = parseInt(e.getAttribute('data-dec') || '0', 10);
-      e.firstChild.nodeValue = (to * fq).toLocaleString('de-DE', {minimumFractionDigits: d, maximumFractionDigits: d});
+    counts.forEach(c => {
+      const v = (c.to * fq).toLocaleString('de-DE', {minimumFractionDigits: c.d, maximumFractionDigits: c.d});
+      if (v !== c.v) { c.v = v; c.e.firstChild.nodeValue = v; }
     });
-    const act = p < .12 ? 0 : p < .33 ? 1 : p < .55 ? 2 : 3; idx.forEach((e, k) => e.classList.toggle('on', k === act));
+    const act = p < .12 ? 0 : p < .33 ? 1 : p < .55 ? 2 : 3;
+    if (act !== lastAct) { lastAct = act; idx.forEach((e, k) => e.classList.toggle('on', k === act)); }
   }
 
   /* ---------- Bild ---------- */
+  let fc = 0;
   function frame(t, p, pUi) {
     portrait = vw < 760 || vh > vw;
     camAt(p, t);
@@ -319,8 +328,8 @@ function start() {
     }
     lineMat.opacity = .62 * (1 - s4 * .65); pitch.material.color.setScalar(1 - s4 * .55);
     ledMat.color.setRGB(.1, .42 + .04 * Math.sin(t * 1.5), .3);
-    for (let k = 0; k < flashes.length; k++) { const on = Math.sin(t * 7 + k * 13.7) > .985; col.setScalar(on ? 3 : .12); crowd.setColorAt(flashes[k], col); }
-    crowd.instanceColor.needsUpdate = true;
+    if ((++fc & 3) === 0) { for (let k = 0; k < flashes.length; k++) { const on = Math.sin(t * 7 + k * 13.7) > .985; col.setScalar(on ? 3 : .12); crowd.setColorAt(flashes[k], col); }
+      crowd.instanceColor.needsUpdate = true; }
     dust.rotation.y = t * .01;
     if (!POSTER) ui(pUi === undefined ? p : pUi, t);
     comp.render();
@@ -336,8 +345,12 @@ function start() {
   addEventListener('resize', () => resize(false)); resize(true);
 
   /* Szenen-Fortschritt: 0 … 1 im gepinnten Block, danach Fahrt in die Totale, dann Pause */
+  let bTop = 0, bH = 0, ih = innerHeight;
+  function measure() { bTop = box.offsetTop; bH = box.offsetHeight; ih = innerHeight; }
+  measure(); addEventListener('resize', measure); addEventListener('load', measure);
+  if (window.ResizeObserver) new ResizeObserver(measure).observe(box);
   function progress() {
-    const top = box.offsetTop, len = Math.max(1, box.offsetHeight - innerHeight), y = scrollY - top;
+    const top = bTop, innerHeight = ih, len = Math.max(1, bH - innerHeight), y = scrollY - top;
     const q = cl(y / len);
     const after = cl((y - len) / innerHeight);
     return {p: q * .78 + after * .14, pUi: q * .78, after, y, len};
@@ -356,10 +369,22 @@ function start() {
     const dt = Math.min(.25, (ms - last) / 1000); last = ms;
     sp += (pr.p - sp) * (1 - Math.exp(-dt * 7));
     frame((ms - t0) / 1000, sp, Math.min(sp, .78));
-    if (shade) shade.style.opacity = cl(pr.after * 1.15).toFixed(3);
+    if (shade) st(shade, 'opacity', cl(pr.after * 1.15).toFixed(2));
+    tune(dt);
     requestAnimationFrame(loop);
   }
-  function wake() { if (!running) { running = true; last = performance.now(); requestAnimationFrame(loop); } }
+  /* Adaptive Qualität: läuft es zu langsam, sinkt die Auflösung schrittweise (nie zurück nach oben) */
+  let acc = 0, n = 0, skip = 30;
+  function tune(dt) {
+    if (skip > 0) { skip--; return; }
+    acc += dt; n++;
+    if (n < 45) return;
+    const avg = acc / n; acc = 0; n = 0;
+    if (avg > 1 / 50 && DPR > DPR_MIN) {
+      DPR = Math.max(DPR_MIN, +(DPR - .2).toFixed(2)); R.setPixelRatio(DPR); comp.setPixelRatio(DPR); resize(true); skip = 20;
+    }
+  }
+  function wake() { if (!running) { running = true; last = performance.now(); skip = 20; requestAnimationFrame(loop); } }
   addEventListener('scroll', wake, {passive: true});
   document.addEventListener('visibilitychange', wake);
   requestAnimationFrame((ms) => { frame(0, sp, Math.min(sp, .78)); doc.classList.add('st-ready'); requestAnimationFrame(loop); });
