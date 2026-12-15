@@ -1099,6 +1099,63 @@ WISSEN = [
   Wetten kann Geld kosten. Ab 18. Hilfe bei Spielproblemen:
   <a href="https://www.check-dein-spiel.de" target="_blank" rel="noopener">check-dein-spiel.de</a> · 0800 1 37 27 00.</p>
 """, "2026-12-08"),
+    ("break-even-quote-sportwetten.html",
+     "Break-even bei Sportwetten: welche Trefferquote du brauchst — Sportwetten Radar",
+     "Was bedeutet Break-even bei Sportwetten, wie rechnest du ihn aus jeder Quote aus und warum ist eine Trefferquote ohne Quote wertlos? Mit Tabelle von Quote 1,40 bis 2,00.",
+     "Wissen", "Break-even bei Sportwetten",
+     """
+  <p>Break-even ist die Trefferquote, bei der du mit Wetten zu einer bestimmten Quote im Durchschnitt weder gewinnst
+  noch verlierst. Wer seine Trefferquote kennt, aber nicht den Break-even, weiß nicht, ob die Zahl gut oder schlecht ist.</p>
+
+  <h2><span class="num">01</span>Die Formel</h2>
+  <p>Break-even = 1 ÷ Quote. Bei Quote 1,70 sind das 1 ÷ 1,70 = 58,8 %. Von 100 Wetten zu dieser Quote müssen also
+  knapp 59 aufgehen, damit am Ende so viel zurückkommt, wie eingesetzt wurde. Liegt die Trefferquote darüber, bleibt
+  im Durchschnitt etwas übrig, liegt sie darunter, geht Geld verloren.</p>
+
+  <h2><span class="num">02</span>Break-even für gängige Quoten</h2>
+  <table class="kv">
+    <tr><th>Quote</th><td>Break-even</td><td>Treffer je 100 Wetten</td></tr>
+    <tr><th>1,40</th><td>71,4 %</td><td>mind. 72</td></tr>
+    <tr><th>1,50</th><td>66,7 %</td><td>mind. 67</td></tr>
+    <tr><th>1,60</th><td>62,5 %</td><td>mind. 63</td></tr>
+    <tr><th>1,70</th><td>58,8 %</td><td>mind. 59</td></tr>
+    <tr><th>1,80</th><td>55,6 %</td><td>mind. 56</td></tr>
+    <tr><th>2,00</th><td>50,0 %</td><td>mind. 50</td></tr>
+  </table>
+  <p class="wissen-note">Reine Rechnung, ohne Steuer oder Gebühren des Anbieters. Keine Prognose und keine Empfehlung.</p>
+  <p>Je niedriger die Quote, desto höher muss die Trefferquote sein. 65 % Treffer klingen stark, reichen bei Quote 1,40
+  aber nicht. Bei Quote 1,80 wären dieselben 65 % deutlich über dem Break-even.</p>
+
+  <h2><span class="num">03</span>Wenn die Quoten unterschiedlich sind</h2>
+  <p>In der Praxis hat jede Wette eine andere Quote. Dann rechnest du mit der Durchschnittsquote (Ø-Quote):
+  Break-even ≈ 1 ÷ Ø-Quote. Das ist eine Näherung. Sie passt gut, solange die Quoten nicht weit auseinanderliegen
+  und der Einsatz je Wette gleich ist. Bei stark schwankenden Quoten zählt am Ende, welche Wetten gewonnen haben:
+  Treffer zu hohen Quoten bringen mehr zurück als Treffer zu niedrigen.</p>
+
+  <h2><span class="num">04</span>Steuer und Marge verschieben die Schwelle</h2>
+  <p>In Deutschland wird auf Sportwetten eine Wettsteuer von 5,3 % erhoben. Gibt der Anbieter sie an dich weiter,
+  sinkt die tatsächliche Auszahlung, und der Break-even steigt. Dazu kommt die Marge des Anbieters, die schon in der
+  Quote steckt: Die Wahrscheinlichkeiten aller Ausgänge ergeben zusammen mehr als 100 %. Mehr dazu unter
+  <a href="erwartungswert-sportwetten.html">Erwartungswert bei Sportwetten</a>.</p>
+
+  <h2><span class="num">05</span>Warum wenige Wetten wenig sagen</h2>
+  <p>Ob jemand dauerhaft über dem Break-even liegt, zeigt sich erst über viele Wetten. Bei 50 Wetten kann die
+  Trefferquote allein durch Zufall um mehrere Prozentpunkte nach oben oder unten abweichen. Eine kurze Glückssträhne
+  beweist deshalb genauso wenig wie eine <a href="verlustserien.html">Verlustserie</a>.</p>
+  <ul>
+    <li>Prüfe immer beides: Trefferquote und Quote. Eine Zahl allein sagt nichts.</li>
+    <li>Zähle alle Wetten, auch die verlorenen. Fehlende Verlierer schönen jede Statistik.</li>
+    <li>Misstraue Angeboten, die nur Treffer zeigen oder „sichere“ Tipps versprechen. Woran du seriöse Angebote erkennst,
+    steht unter <a href="seriose-tippgeber-erkennen.html">Seriöse Tippgeber erkennen</a>.</li>
+  </ul>
+
+  <h2><span class="num">06</span>Was Sportwetten Radar daraus macht</h2>
+  <p>Im <a href="index.html#trackrecord">Trackrecord</a> stehen Trefferquote, Ø-Quote und der daraus berechnete Break-even
+  nebeneinander, auch in schwachen Phasen. So siehst du selbst, wie weit die Trefferquote über oder unter der Schwelle liegt.
+  Wir vermitteln keine Wetten und geben keine Einsatzempfehlung. Wetten kann Geld kosten. Setze nie mehr, als du bereit bist zu verlieren.
+  Ab 18. Hilfe bei Spielproblemen:
+  <a href="https://www.check-dein-spiel.de" target="_blank" rel="noopener">check-dein-spiel.de</a> · 0800 1 37 27 00.</p>
+""", "2026-12-15"),
 ]
 
 
@@ -1106,7 +1163,7 @@ WISSEN = [
 # nie als neuen Footer-Eintrag. Reihenfolge je Kategorie = Reihenfolge auf der Seite.
 WISSEN_KAT = [
     ("quoten", "Quoten & Rendite", "Wie du eine Quote liest und wie Rendite und Trefferquote zusammenhängen.",
-     ["quote-1-70-bedeutung.html", "rendite-erklaert.html", "einzelwette-oder-kombiwette.html", "erwartungswert-sportwetten.html"]),
+     ["quote-1-70-bedeutung.html", "rendite-erklaert.html", "einzelwette-oder-kombiwette.html", "erwartungswert-sportwetten.html", "break-even-quote-sportwetten.html"]),
     ("live", "Live-Wetten verstehen", "Wie Live-Wetten und Über/Unter funktionieren und was Spieldaten verraten.",
      ["live-wetten-ueber-unter.html", "ueber-1-5-tore.html", "tore-zweite-halbzeit.html", "lohnen-sich-live-wetten.html", "live-wetten-analyse.html"]),
     ("risiko", "Risiko & Verantwortung", "Verlustserien, Einsatz und der verantwortungsvolle Umgang mit Sportwetten.",
@@ -1130,7 +1187,7 @@ def wissen_hub():
     return page("wissen.html", t, d, "Wissen", "Wissen", "".join(teile), article_ld(t, d, "wissen.html", WISSEN_DATUM_HUB)), WISSEN_DATUM_HUB
 
 
-WISSEN_DATUM_HUB = "2026-11-24"
+WISSEN_DATUM_HUB = "2026-12-15"
 
 
 def wissen_pages(today):
