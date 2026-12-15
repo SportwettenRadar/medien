@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-15T08:03:22+01:00",
+ "stand": "2026-12-15T08:10:16+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -13319,6 +13319,193 @@
    "quote": 1.36,
    "ergebnis": "gewonnen",
    "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-14-001",
+   "datum": "2026-12-14",
+   "art": "einzel",
+   "heim": "Kifisia",
+   "gast": "OFI",
+   "markt": "1X",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:2"
+  },
+  {
+   "id": "2026-12-14-002",
+   "datum": "2026-12-14",
+   "art": "einzel",
+   "heim": "Vanspor FK",
+   "gast": "Esenler Erokspor",
+   "markt": "X2",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "0:2"
+  },
+  {
+   "id": "2026-12-14-003",
+   "datum": "2026-12-14",
+   "art": "einzel",
+   "heim": "Piast Gliwice",
+   "gast": "Zaglebie Lubin",
+   "markt": "1X",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "3:1"
+  },
+  {
+   "id": "2026-12-14-004",
+   "datum": "2026-12-14",
+   "art": "einzel",
+   "heim": "Felgueiras 1932",
+   "gast": "Torreense",
+   "markt": "X2",
+   "quote": 1.44,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-14-005",
+   "datum": "2026-12-14",
+   "art": "einzel",
+   "heim": "FC Volendam",
+   "gast": "FC Eindhoven",
+   "markt": "1X",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "4:0"
+  },
+  {
+   "id": "2026-12-14-006",
+   "datum": "2026-12-14",
+   "art": "live",
+   "heim": "Smouha SC",
+   "gast": "Zamalek SC",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.65,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-14-007",
+   "datum": "2026-12-14",
+   "art": "live",
+   "heim": "Gaziantep FK",
+   "gast": "Beşiktaş",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.6,
+   "ergebnis": "gewonnen",
+   "endstand": "1:3"
+  },
+  {
+   "id": "2026-12-14-008",
+   "datum": "2026-12-14",
+   "art": "live",
+   "heim": "Eldense",
+   "gast": "FC Andorra",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.55,
+   "ergebnis": "verloren",
+   "endstand": "1:2"
+  },
+  {
+   "id": "2026-12-14-009",
+   "datum": "2026-12-14",
+   "art": "live",
+   "heim": "Hull City",
+   "gast": "Tottenham",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.55,
+   "ergebnis": "verloren",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-14-mr-001",
+   "datum": "2026-12-14",
+   "art": "moneyrace",
+   "heim": "Kerala Blasters",
+   "gast": "Minerva Punjab",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.3,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-14-mr-002",
+   "datum": "2026-12-14",
+   "art": "moneyrace",
+   "heim": "Masr",
+   "gast": "Petrojet",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-14-mr-003",
+   "datum": "2026-12-14",
+   "art": "moneyrace",
+   "heim": "Gaziantep FK",
+   "gast": "Beşiktaş",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.18,
+   "ergebnis": "gewonnen",
+   "endstand": "0:2"
+  },
+  {
+   "id": "2026-12-14-mr-004",
+   "datum": "2026-12-14",
+   "art": "moneyrace",
+   "heim": "Piast Gliwice",
+   "gast": "Zaglebie Lubin",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.2,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-14-mr-005",
+   "datum": "2026-12-14",
+   "art": "moneyrace",
+   "heim": "Teplice",
+   "gast": "Sparta Praha",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-14-mr-006",
+   "datum": "2026-12-14",
+   "art": "moneyrace",
+   "heim": "Eldense",
+   "gast": "FC Andorra",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "gewonnen",
+   "endstand": "1:2"
+  },
+  {
+   "id": "2026-12-14-mr-007",
+   "datum": "2026-12-14",
+   "art": "moneyrace",
+   "heim": "Sochaux",
+   "gast": "Montpellier",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.33,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-14-mr-008",
+   "datum": "2026-12-14",
+   "art": "moneyrace",
+   "heim": "U. Catolica",
+   "gast": "Everton de Vina",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.17,
+   "ergebnis": "gewonnen",
+   "endstand": "1:2"
   }
  ]
 }
