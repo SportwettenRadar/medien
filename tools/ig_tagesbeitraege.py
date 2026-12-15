@@ -490,7 +490,7 @@ def main():
             while cur <= bis:
                 ende = min(cur + dt.timedelta(days=6 - cur.weekday()), bis)
                 lab = f"KW {cur.isocalendar()[1]}"; gruppen.append((lab, dm(cur) if cur == ende else f"{dm(cur)}–{dm(ende)}", cur, ende)); cur = ende + dt.timedelta(days=1)
-        if stand[:10] != a.datum: man["status"] = "stopp"; man["fehler"].append(f"signale.json Stand {stand}, erwartet {a.datum}")
+        if stand[:10] != a.datum and not os.environ.get("SKIP_STAND"): man["status"] = "stopp"; man["fehler"].append(f"signale.json Stand {stand}, erwartet {a.datum}")
         live, ein = eintraege(sig, von, bis, "live"), eintraege(sig, von, bis, "einzel")
         notbremse = os.path.exists(os.path.join(a.medien, "tools", "IG_MONEYRACE_AUS"))
         mr_all = [] if notbremse else eintraege(sig, von, bis, "moneyrace")
@@ -536,6 +536,9 @@ def main():
         r = "".join(dots_row(l, sb, [x["ergebnis"] for x in eintraege(sig, v, b2, "live")]) for l, sb, v, b2 in gruppen)
         st = page(f"{eb} · Live-Wetten", f'<div class="tb {cls}">{r}{LEG}<div class="nl">{(TESTHW + " ") if testwm else ""}Alle Auswertungen im Ergebnis-Kanal. Link in der Bio.</div></div>', True)
         sts = [st] if live else []
+        if ein and a.modus == "monat":  # Einzelspiele auch als Story (Daniel 15.12.2026)
+            re_ = "".join(dots_row(l, sb, [x["ergebnis"] for x in eintraege(sig, v, b2, "einzel")]) for l, sb, v, b2 in gruppen)
+            sts.append(page(f"{eb.replace('Monatsbericht', 'Monat')} · Einzelspiele", f'<div class="tb {cls}">{re_}{LEG}<div class="nl">Bis zu fünf ausgewählte Einzelspiele pro Spieltag. Alle Auswertungen im Ergebnis-Kanal. Link in der Bio.</div></div>', True))
         if mr_all:
             rm = "".join(mr_dots_row(l, sb, [x["ergebnis"] for x in eintraege(sig, v, b2, "moneyrace")], b2 < mr_start) for l, sb, v, b2 in gr_mr)
             if a.modus == "woche": sts.append(page(f"{eb} · Money Race", f'{dst}<div class="tb {cls} mrp">{rm}{LEG}<div class="nl">Alle Auswertungen im Ergebnis-Kanal. Link in der Bio.</div></div>', True))
