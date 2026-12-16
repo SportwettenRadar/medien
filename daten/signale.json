@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-16T07:30:14+01:00",
+ "stand": "2026-12-16T08:10:21+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -13506,6 +13506,83 @@
    "quote": 1.17,
    "ergebnis": "gewonnen",
    "endstand": "1:2"
+  },
+  {
+   "id": "2026-12-15-001",
+   "datum": "2026-12-15",
+   "art": "einzel",
+   "heim": "Chippa United",
+   "gast": "Amazulu",
+   "markt": "X2",
+   "quote": 1.28,
+   "ergebnis": "gewonnen",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-15-002",
+   "datum": "2026-12-15",
+   "art": "einzel",
+   "heim": "Stellenbosch",
+   "gast": "Milford FC",
+   "markt": "1X",
+   "quote": 1.28,
+   "ergebnis": "gewonnen",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-15-003",
+   "datum": "2026-12-15",
+   "art": "einzel",
+   "heim": "Colchester",
+   "gast": "Port Vale",
+   "markt": "X2",
+   "quote": 1.36,
+   "ergebnis": "verloren",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-15-004",
+   "datum": "2026-12-15",
+   "art": "einzel",
+   "heim": "Barnsley",
+   "gast": "Milton Keynes Dons",
+   "markt": "X2",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-15-005",
+   "datum": "2026-12-15",
+   "art": "einzel",
+   "heim": "Peterborough",
+   "gast": "Notts County",
+   "markt": "1X",
+   "quote": 1.36,
+   "ergebnis": "verloren",
+   "endstand": "1:4"
+  },
+  {
+   "id": "2026-12-15-006",
+   "datum": "2026-12-15",
+   "art": "live",
+   "heim": "Colchester",
+   "gast": "Port Vale",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.55,
+   "ergebnis": "gewonnen",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-15-mr-001",
+   "datum": "2026-12-15",
+   "art": "moneyrace",
+   "heim": "Doncaster",
+   "gast": "Oxford United",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
   }
  ]
 }
