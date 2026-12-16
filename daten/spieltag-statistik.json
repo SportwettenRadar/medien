@@ -1,5 +1,231 @@
 {
  "version": 1,
- "stand": "2026-12-15T11:29:35+01:00",
- "ligen": []
+ "stand": "2026-12-16T08:10:21+01:00",
+ "ligen": [
+  {
+   "liga": "Bundesliga",
+   "spieltag": 13,
+   "stand": {
+    "datum": "2026-12-16",
+    "spieltage": 13,
+    "spiele": 117
+   },
+   "kennzahlen": {
+    "heim_ungeschlagen": [
+     {
+      "team": "Bayern München",
+      "heimspiele": 6,
+      "siege": 4,
+      "remis": 2,
+      "niederlagen": 0
+     }
+    ],
+    "auswaerts_immer_getroffen": [
+     {
+      "team": "FC Augsburg",
+      "auswaertsspiele": 6
+     },
+     {
+      "team": "FSV Mainz 05",
+      "auswaertsspiele": 6
+     },
+     {
+      "team": "SC Freiburg",
+      "auswaertsspiele": 6
+     }
+    ],
+    "heim_immer_getroffen": [
+     {
+      "team": "Borussia Dortmund",
+      "heimspiele": 7
+     },
+     {
+      "team": "FC Augsburg",
+      "heimspiele": 7
+     },
+     {
+      "team": "SC Freiburg",
+      "heimspiele": 7
+     },
+     {
+      "team": "Bayer Leverkusen",
+      "heimspiele": 6
+     },
+     {
+      "team": "Bayern München",
+      "heimspiele": 6
+     },
+     {
+      "team": "Eintracht Frankfurt",
+      "heimspiele": 6
+     },
+     {
+      "team": "RB Leipzig",
+      "heimspiele": 6
+     }
+    ],
+    "tore_schnitt": {
+     "wert": 3.5,
+     "spiele": 117
+    },
+    "ueber_2_5_anteil": {
+     "wert": 0.71,
+     "spiele": 117
+    }
+   },
+   "spiele_heute": []
+  },
+  {
+   "liga": "2. Bundesliga",
+   "spieltag": 15,
+   "stand": {
+    "datum": "2026-12-16",
+    "spieltage": 15,
+    "spiele": 135
+   },
+   "kennzahlen": {
+    "heim_ungeschlagen": [
+     {
+      "team": "1. FC Heidenheim",
+      "heimspiele": 7,
+      "siege": 4,
+      "remis": 3,
+      "niederlagen": 0
+     },
+     {
+      "team": "Hertha BSC",
+      "heimspiele": 7,
+      "siege": 6,
+      "remis": 1,
+      "niederlagen": 0
+     }
+    ],
+    "auswaerts_immer_getroffen": [
+     {
+      "team": "1. FC Heidenheim",
+      "auswaertsspiele": 8
+     },
+     {
+      "team": "1. FC Nürnberg",
+      "auswaertsspiele": 7
+     }
+    ],
+    "heim_immer_getroffen": [
+     {
+      "team": "1. FC Magdeburg",
+      "heimspiele": 8
+     },
+     {
+      "team": "Dynamo Dresden",
+      "heimspiele": 7
+     },
+     {
+      "team": "FC St. Pauli",
+      "heimspiele": 7
+     },
+     {
+      "team": "Hertha BSC",
+      "heimspiele": 7
+     }
+    ],
+    "zu_null_serie": [
+     {
+      "team": "Holstein Kiel",
+      "serie": 3
+     }
+    ],
+    "tore_schnitt": {
+     "wert": 2.96,
+     "spiele": 135
+    },
+    "ueber_2_5_anteil": {
+     "wert": 0.59,
+     "spiele": 135
+    }
+   },
+   "spiele_heute": []
+  },
+  {
+   "liga": "Serie A",
+   "spieltag": 15,
+   "stand": {
+    "datum": "2026-12-16",
+    "spieltage": 15,
+    "spiele": 150
+   },
+   "kennzahlen": {
+    "heim_ungeschlagen": [
+     {
+      "team": "Inter",
+      "heimspiele": 8,
+      "siege": 7,
+      "remis": 1,
+      "niederlagen": 0
+     },
+     {
+      "team": "Lazio",
+      "heimspiele": 8,
+      "siege": 6,
+      "remis": 2,
+      "niederlagen": 0
+     },
+     {
+      "team": "AS Roma",
+      "heimspiele": 7,
+      "siege": 6,
+      "remis": 1,
+      "niederlagen": 0
+     },
+     {
+      "team": "Como",
+      "heimspiele": 7,
+      "siege": 6,
+      "remis": 1,
+      "niederlagen": 0
+     }
+    ],
+    "auswaerts_immer_getroffen": [
+     {
+      "team": "AC Milan",
+      "auswaertsspiele": 8
+     },
+     {
+      "team": "Inter",
+      "auswaertsspiele": 7
+     },
+     {
+      "team": "Lazio",
+      "auswaertsspiele": 7
+     }
+    ],
+    "heim_immer_getroffen": [
+     {
+      "team": "Inter",
+      "heimspiele": 8
+     },
+     {
+      "team": "Lazio",
+      "heimspiele": 8
+     },
+     {
+      "team": "AC Milan",
+      "heimspiele": 7
+     },
+     {
+      "team": "AS Roma",
+      "heimspiele": 7
+     }
+    ],
+    "tore_schnitt": {
+     "wert": 3.07,
+     "spiele": 150
+    },
+    "ueber_2_5_anteil": {
+     "wert": 0.6,
+     "spiele": 150
+    }
+   },
+   "spiele_heute": []
+  }
+ ]
 }
