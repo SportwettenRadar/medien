@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-17T07:11:04+01:00",
+ "stand": "2026-12-17T08:10:24+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -13583,6 +13583,138 @@
    "quote": 1.22,
    "ergebnis": "gewonnen",
    "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-16-001",
+   "datum": "2026-12-16",
+   "art": "einzel",
+   "heim": "Gamba Osaka",
+   "gast": "Kashiwa Reysol",
+   "markt": "X2",
+   "quote": 1.28,
+   "ergebnis": "verloren",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-16-002",
+   "datum": "2026-12-16",
+   "art": "einzel",
+   "heim": "Al-Fateh",
+   "gast": "Al Kholood",
+   "markt": "X2",
+   "quote": 1.5,
+   "ergebnis": "gewonnen",
+   "endstand": "1:2"
+  },
+  {
+   "id": "2026-12-16-003",
+   "datum": "2026-12-16",
+   "art": "einzel",
+   "heim": "Polokwane City",
+   "gast": "Golden Arrows",
+   "markt": "1X",
+   "quote": 1.4,
+   "ergebnis": "verloren",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-16-004",
+   "datum": "2026-12-16",
+   "art": "einzel",
+   "heim": "Jagiellonia",
+   "gast": "Pogon Szczecin",
+   "markt": "1X",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-16-005",
+   "datum": "2026-12-16",
+   "art": "einzel",
+   "heim": "Liverpool",
+   "gast": "Bournemouth",
+   "markt": "1X",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "4:2"
+  },
+  {
+   "id": "2026-12-16-006",
+   "datum": "2026-12-16",
+   "art": "live",
+   "heim": "Al-Fateh",
+   "gast": "Al Kholood",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.57,
+   "ergebnis": "gewonnen",
+   "endstand": "1:2"
+  },
+  {
+   "id": "2026-12-16-mr-001",
+   "datum": "2026-12-16",
+   "art": "moneyrace",
+   "heim": "Kashima",
+   "gast": "Machida Zelvia",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-16-mr-002",
+   "datum": "2026-12-16",
+   "art": "moneyrace",
+   "heim": "Al-Fateh",
+   "gast": "Al Kholood",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.2,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-16-mr-003",
+   "datum": "2026-12-16",
+   "art": "moneyrace",
+   "heim": "Al Shabab",
+   "gast": "NEOM",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "2:2"
+  },
+  {
+   "id": "2026-12-16-mr-004",
+   "datum": "2026-12-16",
+   "art": "moneyrace",
+   "heim": "Atromitos",
+   "gast": "AEK Athens FC",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.2,
+   "ergebnis": "gewonnen",
+   "endstand": "0:2"
+  },
+  {
+   "id": "2026-12-16-mr-005",
+   "datum": "2026-12-16",
+   "art": "moneyrace",
+   "heim": "AL Masry",
+   "gast": "Ghazl El Mehalla",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "1:2"
+  },
+  {
+   "id": "2026-12-16-mr-006",
+   "datum": "2026-12-16",
+   "art": "moneyrace",
+   "heim": "Bucaramanga",
+   "gast": "Santa Fe",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "1:3"
   }
  ]
 }
