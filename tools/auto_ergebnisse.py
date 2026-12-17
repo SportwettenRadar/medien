@@ -127,8 +127,11 @@ def pruefe_mr(data, fehler):
     for tag, m in tmr.items():
         if not (isinstance(m.get("tipps"), int) and isinstance(m.get("treffer"), int) and 0 <= m["treffer"] <= m["tipps"]):
             fehler.append(f"Tag {tag}: moneyrace tipps/treffer unplausibel")
-        if m.get("tipps", 0) > 0 and not (1.25 <= m.get("quote", 0) < 2.0):
-            fehler.append(f"Tag {tag}: moneyrace quote {m.get('quote')} außerhalb 1,25 bis <2,00")
+        # Quotenbereich je Bot-Version: bis 13.12. 1,25–<2,00; ab 14.12. (1412b) 1,15–<1,40; 1512a ab 15.12. 1,20–<1,40
+        # (15.12. lief bis zum Upload noch 1412b, daher ab 14.12. einheitlich 1,15 als Untergrenze)
+        qmin, qmax = (1.25, 2.0) if tag < "2026-12-14" else (1.15, 1.40)
+        if m.get("tipps", 0) > 0 and not (qmin <= m.get("quote", 0) < qmax):
+            fehler.append(f"Tag {tag}: moneyrace quote {m.get('quote')} außerhalb {qmin:.2f} bis <{qmax:.2f}".replace(".", ","))
     tl_ = sorted(tmr)
     for bj in data.get("jahre", []):
         if not tl_ or bj.get("bis") != tl_[-1]:
