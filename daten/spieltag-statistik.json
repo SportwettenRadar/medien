@@ -1,12 +1,12 @@
 {
  "version": 1,
- "stand": "2026-12-16T08:10:21+01:00",
+ "stand": "2026-12-17T08:10:24+01:00",
  "ligen": [
   {
    "liga": "Bundesliga",
    "spieltag": 13,
    "stand": {
-    "datum": "2026-12-16",
+    "datum": "2026-12-17",
     "spieltage": 13,
     "spiele": 117
    },
@@ -79,7 +79,7 @@
    "liga": "2. Bundesliga",
    "spieltag": 15,
    "stand": {
-    "datum": "2026-12-16",
+    "datum": "2026-12-17",
     "spieltage": 15,
     "spiele": 135
    },
@@ -146,10 +146,121 @@
    "spiele_heute": []
   },
   {
+   "liga": "Premier League",
+   "spieltag": 15,
+   "stand": {
+    "datum": "2026-12-17",
+    "spieltage": 15,
+    "spiele": 150
+   },
+   "kennzahlen": {
+    "heim_ungeschlagen": [
+     {
+      "team": "Hull City",
+      "heimspiele": 8,
+      "siege": 3,
+      "remis": 5,
+      "niederlagen": 0
+     },
+     {
+      "team": "Arsenal",
+      "heimspiele": 7,
+      "siege": 6,
+      "remis": 1,
+      "niederlagen": 0
+     },
+     {
+      "team": "Leeds",
+      "heimspiele": 7,
+      "siege": 4,
+      "remis": 3,
+      "niederlagen": 0
+     }
+    ],
+    "auswaerts_immer_getroffen": [
+     {
+      "team": "Bournemouth",
+      "auswaertsspiele": 7
+     },
+     {
+      "team": "Manchester City",
+      "auswaertsspiele": 7
+     },
+     {
+      "team": "Newcastle",
+      "auswaertsspiele": 7
+     }
+    ],
+    "heim_immer_getroffen": [
+     {
+      "team": "Brentford",
+      "heimspiele": 8
+     },
+     {
+      "team": "Arsenal",
+      "heimspiele": 7
+     }
+    ],
+    "tore_schnitt": {
+     "wert": 2.79,
+     "spiele": 150
+    },
+    "ueber_2_5_anteil": {
+     "wert": 0.5,
+     "spiele": 150
+    }
+   },
+   "spiele_heute": []
+  },
+  {
+   "liga": "La Liga",
+   "spieltag": 23,
+   "stand": {
+    "datum": "2026-12-17",
+    "spieltage": 23,
+    "spiele": 162
+   },
+   "kennzahlen": {
+    "auswaerts_immer_getroffen": [
+     {
+      "team": "Barcelona",
+      "auswaertsspiele": 8
+     },
+     {
+      "team": "Espanyol",
+      "auswaertsspiele": 8
+     }
+    ],
+    "heim_immer_getroffen": [
+     {
+      "team": "Barcelona",
+      "heimspiele": 9
+     },
+     {
+      "team": "Atletico Madrid",
+      "heimspiele": 8
+     },
+     {
+      "team": "Real Madrid",
+      "heimspiele": 8
+     }
+    ],
+    "tore_schnitt": {
+     "wert": 3.06,
+     "spiele": 162
+    },
+    "ueber_2_5_anteil": {
+     "wert": 0.57,
+     "spiele": 162
+    }
+   },
+   "spiele_heute": []
+  },
+  {
    "liga": "Serie A",
    "spieltag": 15,
    "stand": {
-    "datum": "2026-12-16",
+    "datum": "2026-12-17",
     "spieltage": 15,
     "spiele": 150
    },
