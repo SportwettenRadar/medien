@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-18T07:11:18+01:00",
+ "stand": "2026-12-18T08:10:26+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -13715,6 +13715,149 @@
    "quote": 1.33,
    "ergebnis": "gewonnen",
    "endstand": "1:3"
+  },
+  {
+   "id": "2026-12-17-001",
+   "datum": "2026-12-17",
+   "art": "einzel",
+   "heim": "Kongsvinger",
+   "gast": "Ham-Kam",
+   "markt": "X2",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-17-002",
+   "datum": "2026-12-17",
+   "art": "einzel",
+   "heim": "Wisla Plock",
+   "gast": "Lech Poznan",
+   "markt": "X2",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-17-003",
+   "datum": "2026-12-17",
+   "art": "einzel",
+   "heim": "Borac Banja Luka",
+   "gast": "Riga",
+   "markt": "1X",
+   "quote": 1.25,
+   "ergebnis": "verloren",
+   "endstand": "0:6"
+  },
+  {
+   "id": "2026-12-17-004",
+   "datum": "2026-12-17",
+   "art": "einzel",
+   "heim": "Crewe",
+   "gast": "Salford City",
+   "markt": "X2",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-17-005",
+   "datum": "2026-12-17",
+   "art": "einzel",
+   "heim": "Panathinaikos",
+   "gast": "Brighton",
+   "markt": "X2",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-17-006",
+   "datum": "2026-12-17",
+   "art": "live",
+   "heim": "FC Midtjylland",
+   "gast": "HNK Hajduk Split",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.57,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-17-007",
+   "datum": "2026-12-17",
+   "art": "live",
+   "heim": "FK Jablonec",
+   "gast": "FC Iberia 1999",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.55,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-17-008",
+   "datum": "2026-12-17",
+   "art": "live",
+   "heim": "Inter Club d'Escaldes",
+   "gast": "Aarhus",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.6,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-17-mr-001",
+   "datum": "2026-12-17",
+   "art": "moneyrace",
+   "heim": "Mumbai City",
+   "gast": "ATK Mohun Bagan",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.2,
+   "ergebnis": "gewonnen",
+   "endstand": "2:2"
+  },
+  {
+   "id": "2026-12-17-mr-002",
+   "datum": "2026-12-17",
+   "art": "moneyrace",
+   "heim": "Bengaluru",
+   "gast": "East Bengal II",
+   "markt": "Über 5,5 Tore",
+   "quote": 1.2,
+   "ergebnis": "gewonnen",
+   "endstand": "3:3"
+  },
+  {
+   "id": "2026-12-17-mr-003",
+   "datum": "2026-12-17",
+   "art": "moneyrace",
+   "heim": "Al-Hilal Saudi FC",
+   "gast": "Abha",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.2,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-17-mr-004",
+   "datum": "2026-12-17",
+   "art": "moneyrace",
+   "heim": "Universitatea Craiova",
+   "gast": "FC Copenhagen",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "gewonnen",
+   "endstand": "0:2"
+  },
+  {
+   "id": "2026-12-17-mr-005",
+   "datum": "2026-12-17",
+   "art": "moneyrace",
+   "heim": "FK Jablonec",
+   "gast": "FC Iberia 1999",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.3,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
   }
  ]
 }
