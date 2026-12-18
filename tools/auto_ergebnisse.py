@@ -119,6 +119,20 @@ def pruefe_block(name, b, fehler, voll=False):
                 fehler.append(f"{name}: live.{k} fehlt")
 
 
+# Money-Race-Quotenbereich je Bot-Version, geprüft wird der Tages-Ø der Quote. Gültig-ab = Tag (Betriebstag).
+#   2011a/2111b ab 20.11.: 1,25 bis <2,00 | 1412b ab 14.12.: 1,15 bis <1,40
+#   1512a (Mindestquote 1,20): Upload am 15.12., Uhrzeit nicht belegt -> 15.12. noch mit 1,15 (Übergangstag), 1,20 ab 16.12.
+MR_QUOTEN = [("0000-00-00", 1.25, 2.00), ("2026-12-14", 1.15, 1.40), ("2026-12-16", 1.20, 1.40)]
+
+
+def mr_quotenbereich(tag):
+    qmin, qmax = MR_QUOTEN[0][1:]
+    for ab, lo, hi in MR_QUOTEN:
+        if tag >= ab:
+            qmin, qmax = lo, hi
+    return qmin, qmax
+
+
 def pruefe_mr(data, fehler):
     """Money-Race-Block: Plausibilität und Summenprobe (Tage ergeben Woche und Monat, ab 'ab' angeschnitten)."""
     tmr = {t["datum"]: t["moneyrace"] for t in data.get("tage", []) if isinstance(t.get("moneyrace"), dict)}
@@ -127,9 +141,8 @@ def pruefe_mr(data, fehler):
     for tag, m in tmr.items():
         if not (isinstance(m.get("tipps"), int) and isinstance(m.get("treffer"), int) and 0 <= m["treffer"] <= m["tipps"]):
             fehler.append(f"Tag {tag}: moneyrace tipps/treffer unplausibel")
-        # Quotenbereich je Bot-Version: bis 13.12. 1,25–<2,00; ab 14.12. (1412b) 1,15–<1,40; 1512a ab 15.12. 1,20–<1,40
-        # (15.12. lief bis zum Upload noch 1412b, daher ab 14.12. einheitlich 1,15 als Untergrenze)
-        qmin, qmax = (1.25, 2.0) if tag < "2026-12-14" else (1.15, 1.40)
+        # Quotenbereich je Bot-Version (MR_QUOTEN, Gültig-ab-Tabelle; bei Bot-Regeländerung hier eine Zeile ergänzen)
+        qmin, qmax = mr_quotenbereich(tag)
         if m.get("tipps", 0) > 0 and not (qmin <= m.get("quote", 0) < qmax):
             fehler.append(f"Tag {tag}: moneyrace quote {m.get('quote')} außerhalb {qmin:.2f} bis <{qmax:.2f}".replace(".", ","))
     tl_ = sorted(tmr)
