@@ -1,12 +1,12 @@
 {
  "version": 1,
- "stand": "2026-12-17T08:10:24+01:00",
+ "stand": "2026-12-18T08:10:26+01:00",
  "ligen": [
   {
    "liga": "Bundesliga",
    "spieltag": 13,
    "stand": {
-    "datum": "2026-12-17",
+    "datum": "2026-12-18",
     "spieltage": 13,
     "spiele": 117
    },
@@ -73,13 +73,19 @@
      "spiele": 117
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "Bayern München",
+     "gast": "Werder Bremen",
+     "anstoss": "20:30"
+    }
+   ]
   },
   {
    "liga": "2. Bundesliga",
    "spieltag": 15,
    "stand": {
-    "datum": "2026-12-17",
+    "datum": "2026-12-18",
     "spieltage": 15,
     "spiele": 135
    },
@@ -143,13 +149,24 @@
      "spiele": 135
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "1. FC Nürnberg",
+     "gast": "VfL Osnabrück",
+     "anstoss": "18:30"
+    },
+    {
+     "heim": "Energie Cottbus",
+     "gast": "Holstein Kiel",
+     "anstoss": "18:30"
+    }
+   ]
   },
   {
    "liga": "Premier League",
    "spieltag": 15,
    "stand": {
-    "datum": "2026-12-17",
+    "datum": "2026-12-18",
     "spieltage": 15,
     "spiele": 150
    },
@@ -216,7 +233,7 @@
    "liga": "La Liga",
    "spieltag": 23,
    "stand": {
-    "datum": "2026-12-17",
+    "datum": "2026-12-18",
     "spieltage": 23,
     "spiele": 162
    },
@@ -260,7 +277,7 @@
    "liga": "Serie A",
    "spieltag": 15,
    "stand": {
-    "datum": "2026-12-17",
+    "datum": "2026-12-18",
     "spieltage": 15,
     "spiele": 150
    },
@@ -336,7 +353,18 @@
      "spiele": 150
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "Frosinone",
+     "gast": "Lazio",
+     "anstoss": "18:30"
+    },
+    {
+     "heim": "Lecce",
+     "gast": "Inter",
+     "anstoss": "20:45"
+    }
+   ]
   }
  ]
 }
