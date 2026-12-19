@@ -29,3 +29,10 @@
 - Video 15 "Trackrecord richtig lesen" (g0mjY48saHM, 26.10. veröffentlicht) enthält "Jeder Monat. Jede Woche."; korrigierte Fassung out_v2/15_Trackrecord_lesen_v3.mp4 gebaut, Austausch wartet auf Daniels Ja (alt in Studio löschen).
 - 01.11. getestet: Metricool-API übernimmt playlistId beim Anlegen/Aktualisieren NICHT (wird verworfen). Playlist immer manuell: in Metricool-Weboberfläche vor Veröffentlichung oder in YouTube Studio danach.
 - Video 15 neu: Metricool-ID 413289860, 02.11. 16:00, Playlist "So arbeitet Sportwetten Radar" noch manuell zu setzen; altes Video g0mjY48saHM löscht Daniel in Studio.
+
+## 19.12. Video 31 „Unsere schwächsten Tage“
+- Spec 31_Schwaechste_Tage.json, out_v2/31_Schwaechste_Tage.mp4 (+_thumb.png), Short shorts3_v2/31_Schwaechste_Tage.mp4
+- Entscheidung Daniel 19.12.: Zeitraum ab 18.09. (Fußnote „* 18.09.–30.11.: nachträglich berechnet, nicht live verschickt.“), nur Tage mit mind. 5 Live-Wetten, Ø-Quote je Tag weggelassen; keine Rendite/Einsätze (Regel 14.12.)
+- Zahlen Stand 18.12.2026 aus daten/ergebnisse.json: 03.12. 1/5, 04.12. 3/10, 29.11.* 3/9, 13.12. 4/12, 24.10.* 4/11; gesamt 204/373 (54,7 %), 28 Tage ≥5 Wetten. Rechenbeispiel p=0,547: ≤1 von 5 ≈13,4 %, ≤3 von 10 ≈10,6 %
+- Metricool: Short 23.12. 12:00 (ID 475673549), Video 23.12. 19:30 (ID 475673537). Playlist „Ergebnisse und Monatsberichte“ setzt Daniel manuell.
+- erklaervideo.py: Folientyp „liste“ kann jetzt „sub“ (Fußnote).
