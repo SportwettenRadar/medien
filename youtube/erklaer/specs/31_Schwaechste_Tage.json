@@ -1,0 +1,70 @@
+{
+ "titel": "Unsere schwächsten Tage: 1 von 5 Treffern und warum das dazugehört",
+ "thumb": {
+  "eyebrow": "Ehrlich gezählt",
+  "text": "Unsere [[schwächsten]]\nTage"
+ },
+ "folien": [
+  {
+   "typ": "hook",
+   "dauer": 2.6,
+   "text": "1 von 5 Treffern.\n[[Unser schwächster Tag.]]"
+  },
+  {
+   "typ": "titel",
+   "dauer": 5,
+   "eyebrow": "Ehrlich gezählt",
+   "text": "Unsere [[schwächsten]]\nTage"
+  },
+  {
+   "typ": "text",
+   "dauer": 13,
+   "eyebrow": "So haben wir gezählt",
+   "text": "Weniger Treffer,\nweiter vorne.",
+   "sub": "Alle 28 Tage seit 18.09. mit mindestens 5 Live-Wetten, sortiert nach Trefferquote. Stand 18.12.2026. * 18.09.–30.11.: nachträglich berechnet, nicht live verschickt."
+  },
+  {
+   "typ": "liste",
+   "dauer": 17,
+   "eyebrow": "Die schwächsten Tage",
+   "text": "Treffer je Tag",
+   "punkte": [
+    "03.12.: <b>1 von 5</b> Treffern (20,0 %)",
+    "04.12.: <b>3 von 10</b> Treffern (30,0 %)",
+    "29.11.*: <b>3 von 9</b> Treffern (33,3 %)",
+    "13.12.: <b>4 von 12</b> Treffern (33,3 %)",
+    "24.10.*: <b>4 von 11</b> Treffern (36,4 %)"
+   ],
+   "sub": "* 18.09.–30.11.: nachträglich berechnet, nicht live verschickt."
+  },
+  {
+   "typ": "text",
+   "dauer": 11,
+   "eyebrow": "Der ganze Zeitraum",
+   "text": "204 von 373.",
+   "sub": "Seit 18.09. haben 204 von 373 Live-Wetten getroffen, also 54,7 %. Ein einzelner Tag sagt darüber wenig. Stand 18.12.2026, * wie oben."
+  },
+  {
+   "typ": "liste",
+   "dauer": 16,
+   "eyebrow": "Rechenbeispiel",
+   "text": "Warum das normal ist",
+   "punkte": [
+    "Bei 54,7 % Trefferquote endet ein Tag mit 5 Wetten in rund <b>13 %</b> der Fälle mit höchstens 1 Treffer.",
+    "Bei 10 Wetten liegen höchstens 3 Treffer bei rund <b>11 %</b>.",
+    "Vereinfachtes Modell: gleiche Chance je Wette, Wetten unabhängig. Keine Prognose."
+   ]
+  },
+  {
+   "typ": "text",
+   "dauer": 11,
+   "eyebrow": "Was daraus folgt",
+   "text": "Der längere Zeitraum\nentscheidet.",
+   "sub": "Kurze Zeiträume streuen stark, schwache Tage gehören dazu. Wir zeigen jeden Tag, auch die schwachen: im Ergebnis-Kanal und im Trackrecord."
+  },
+  {
+   "typ": "ende",
+   "dauer": 8
+  }
+ ]
+}

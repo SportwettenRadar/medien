@@ -123,7 +123,8 @@ def folie_html(f, logo):
             f'<li><i>{i+1}</i><div>{esc(x).replace("&lt;b&gt;","<b>").replace("&lt;/b&gt;","</b>")}</div></li>'
             for i, x in enumerate(f["punkte"]))
         body = (f'<div class="main"><div class="eb">{esc(f.get("eyebrow",""))}</div>'
-                f'<h1 class="k">{esc(f["text"])}</h1><ul>{items}</ul></div>')
+                f'<h1 class="k">{esc(f["text"])}</h1><ul>{items}</ul>'
+                + (f'<div class="sub">{esc(f["sub"])}</div>' if f.get("sub") else "") + '</div>')
     elif t == "ende":
         body = ('<div class="main end"><div class="eb">Sportwetten Radar</div>'
                 '<h1 class="k">Start am <em>8. Januar 2027</em>.</h1><div class="rows">'
