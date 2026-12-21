@@ -14,7 +14,7 @@ Reihenfolge laut Auftrag. Erledigt = auf der Homepage veröffentlicht.
 | 8 | Warnsignale Spielsucht | warnsignale-spielsucht.html | veröffentlicht 08.12.2026, Indexierung beantragt 08.12.; Kategorie Risiko & Verantwortung; Video 9tY3Lks6zmw eingebettet |
 
 | 9 | Break-even bei Sportwetten (Daniel per Kachel gewählt 15.12.) | break-even-quote-sportwetten.html | veröffentlicht 15.12.2026, Indexierung beantragt 15.12.; Kategorie Quoten & Rendite; kein passendes deutsches Video gefunden |
-| 10 | Expected Goals (xG) erklärt (Daniel per Kachel 21.12., vorgezogen) | expected-goals-xg-erklaert.html | veröffentlicht 21.12.2026, Indexierung beantragen (Daniel); Video Bohndesliga oyK7495Z0B4; Kategorie Live-Wetten verstehen |
+| 10 | Expected Goals (xG) erklärt (Daniel per Kachel 21.12., vorgezogen) | expected-goals-xg-erklaert.html | veröffentlicht 21.12.2026, Indexierung beantragt 21.12.; Video Bohndesliga oyK7495Z0B4; Kategorie Live-Wetten verstehen |
 
 Danach eigene Vorschläge mit Begründung (Kacheln). Noch offene Vorschläge: Wie Wettquoten entstehen, Trefferquote vs. Quote (überschneidet sich mit S. 9).
 
