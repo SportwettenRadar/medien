@@ -1156,6 +1156,85 @@ WISSEN = [
   Ab 18. Hilfe bei Spielproblemen:
   <a href="https://www.check-dein-spiel.de" target="_blank" rel="noopener">check-dein-spiel.de</a> · 0800 1 37 27 00.</p>
 """, "2026-12-15"),
+    ("expected-goals-xg-erklaert.html",
+     "Expected Goals (xG) erklärt: was der Wert über ein Spiel sagt — Sportwetten Radar",
+     "Was Expected Goals (xG) messen, wie ein xG-Wert entsteht, warum ein Elfmeter rund 0,76 bis 0,79 xG hat und wo die Grenzen von xG für Live-Wetten liegen. Mit Rechenbeispiel.",
+     "Wissen", "Expected Goals (xG) erklärt",
+     """
+  <p>Expected Goals, kurz xG, bewerten die Qualität einer Torchance. Jeder Schuss bekommt einen Wert zwischen 0 und 1:
+  die Wahrscheinlichkeit, dass ein Schuss aus genau dieser Lage ein Tor wird. Addiert man alle Schüsse eines Teams,
+  erhält man seinen xG-Wert für das Spiel.</p>
+
+  <h2><span class="num">01</span>Wie ein xG-Wert entsteht</h2>
+  <p>Ein xG-Modell vergleicht jeden Schuss mit sehr vielen ähnlichen Schüssen aus der Vergangenheit. Wichtig sind vor allem
+  Entfernung und Winkel zum Tor, das Körperteil (Fuß oder Kopf), die Art der Vorlage und ob Gegenspieler oder der Torwart
+  im Weg stehen. Ein Schuss aus 30 Metern liegt meist weit unter 0,1 xG, eine freie Chance aus fünf Metern deutlich höher.</p>
+  <p>Elfmeter bekommen einen festen Wert, weil sie sich kaum unterscheiden. Je nach Datenanbieter liegt er bei rund
+  0,76 bis 0,79 xG, also bei der Quote, mit der Elfmeter historisch verwandelt werden.</p>
+
+  <h2><span class="num">02</span>Rechenbeispiel: vier Chancen, 0,60 xG</h2>
+  <table class="kv">
+    <tr><th>Chance</th><td>xG</td></tr>
+    <tr><th>Freie Chance im Strafraum</th><td>0,35</td></tr>
+    <tr><th>Kopfball nach Flanke</th><td>0,12</td></tr>
+    <tr><th>Schuss aus 16 Metern</th><td>0,08</td></tr>
+    <tr><th>Weitschuss</th><td>0,05</td></tr>
+    <tr><th>Summe</th><td>0,60</td></tr>
+  </table>
+  <p class="wissen-note">Rechenbeispiel mit erfundenen Werten, keine Daten eines echten Spiels. Echte Modelle weichen je nach Anbieter ab.</p>
+  <p>0,60 xG heißt nicht „60 % Chance auf ein Tor“. Rechnet man die vier Schüsse als unabhängig, ist die Chance auf
+  mindestens ein Tor 1 − (0,65 × 0,88 × 0,92 × 0,95) ≈ 50 %. Der xG-Wert ist die durchschnittliche Zahl an Toren,
+  die solche Chancen bringen, keine Wahrscheinlichkeit für das ganze Spiel.</p>
+
+  <h2><span class="num">03</span>Warum xG und Ergebnis oft auseinanderliegen</h2>
+  <p>Ein Team kann mit 2,1 xG 0:1 verlieren, wenn es seine Chancen vergibt und der Gegner mit einem Weitschuss trifft. In einem
+  einzelnen Spiel ist das normal, denn Tore sind seltene Ereignisse. Über viele Spiele gleicht sich das stärker aus:
+  Teams, die dauerhaft mehr xG erspielen, schießen meist auch mehr Tore. Wer nur auf ein Spiel schaut, sieht vor allem Zufall.</p>
+
+  <h2><span class="num">04</span>Was xG für Live-Wetten bedeutet und was nicht</h2>
+  <ul>
+    <li>xG beschreibt, was passiert ist, nicht was passieren wird. Ein hoher xG-Wert zur Halbzeit ist kein Versprechen auf Tore in der zweiten Hälfte.</li>
+    <li>Der Spielstand verändert das Spiel. Ein Team in Führung zieht sich oft zurück, damit sinken seine Chancen und die des Gegners steigen.</li>
+    <li>Die Quote kennt die Spieldaten meist auch. Ein auffälliger xG-Wert ist oft schon eingepreist.</li>
+    <li>Live-xG-Werte unterscheiden sich je nach Anbieter. Zwei Seiten können für dasselbe Spiel verschiedene Werte zeigen.</li>
+  </ul>
+
+  <h2><span class="num">05</span>Das Video dazu</h2>
+  <div class="yt-embed" data-yt="oyK7495Z0B4">
+    <button type="button" class="yt-load" aria-label="Video von YouTube laden">▶ Video laden: Expected Goals im Check</button>
+    <p class="wissen-note">Video von Bohndesliga (nicht von uns). Mit dem Klick lädst du das Video von YouTube (Google). Dabei werden Daten an YouTube übertragen.
+    Mehr dazu in der <a href="datenschutz.html#youtube">Datenschutzerklärung</a>.</p>
+  </div>
+  <style>
+    .yt-embed { margin-top: 16px; }
+    .yt-embed .yt-load { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0a1620; color: #fff; border: 1px solid var(--line); border-radius: 12px; font: inherit; font-size: 16px; cursor: pointer; }
+    .yt-embed .yt-load:hover, .yt-embed .yt-load:focus-visible { border-color: var(--accent); }
+    .yt-embed iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px; }
+  </style>
+  <script>
+  (function () {
+    document.querySelectorAll(".yt-embed").forEach(function (box) {
+      var btn = box.querySelector(".yt-load");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var f = document.createElement("iframe");
+        f.src = "https://www.youtube-nocookie.com/embed/" + box.getAttribute("data-yt") + "?autoplay=1&rel=0";
+        f.title = "Expected Goals im Check: Wie funktionieren die Modelle?";
+        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        f.allowFullscreen = true;
+        btn.replaceWith(f);
+      });
+    });
+  })();
+  </script>
+
+  <h2><span class="num">06</span>Was Sportwetten Radar daraus macht</h2>
+  <p>Unsere Live-Wetten beruhen auf einer eigenen statistischen Einschätzung laufender Spiele, nicht auf einer einzelnen Kennzahl.
+  Ob eine Einschätzung über längere Zeit trägt, zeigt der <a href="index.html#trackrecord">Trackrecord</a> mit Trefferquote,
+  Ø-Quote und <a href="break-even-quote-sportwetten.html">Break-even</a>, auch in schwachen Phasen.
+  Wir vermitteln keine Wetten und geben keine Einsatzempfehlung. Wetten kann Geld kosten. Ab 18. Hilfe bei Spielproblemen:
+  <a href="https://www.check-dein-spiel.de" target="_blank" rel="noopener">check-dein-spiel.de</a> · 0800 1 37 27 00.</p>
+""", "2026-12-21"),
 ]
 
 
@@ -1165,7 +1244,7 @@ WISSEN_KAT = [
     ("quoten", "Quoten & Rendite", "Wie du eine Quote liest und wie Rendite und Trefferquote zusammenhängen.",
      ["quote-1-70-bedeutung.html", "rendite-erklaert.html", "einzelwette-oder-kombiwette.html", "erwartungswert-sportwetten.html", "break-even-quote-sportwetten.html"]),
     ("live", "Live-Wetten verstehen", "Wie Live-Wetten und Über/Unter funktionieren und was Spieldaten verraten.",
-     ["live-wetten-ueber-unter.html", "ueber-1-5-tore.html", "tore-zweite-halbzeit.html", "lohnen-sich-live-wetten.html", "live-wetten-analyse.html"]),
+     ["live-wetten-ueber-unter.html", "ueber-1-5-tore.html", "tore-zweite-halbzeit.html", "lohnen-sich-live-wetten.html", "live-wetten-analyse.html", "expected-goals-xg-erklaert.html"]),
     ("risiko", "Risiko & Verantwortung", "Verlustserien, Einsatz und der verantwortungsvolle Umgang mit Sportwetten.",
      ["verlustserien.html", "budget-sportwetten-festlegen.html", "warnsignale-spielsucht.html"]),
     ("serioes", "Seriosität & Telegram", "Woran du seriöse Angebote erkennst und wie Wett-Analysen auf Telegram funktionieren.",
@@ -1187,7 +1266,7 @@ def wissen_hub():
     return page("wissen.html", t, d, "Wissen", "Wissen", "".join(teile), article_ld(t, d, "wissen.html", WISSEN_DATUM_HUB)), WISSEN_DATUM_HUB
 
 
-WISSEN_DATUM_HUB = "2026-12-15"
+WISSEN_DATUM_HUB = "2026-12-21"
 
 
 def wissen_pages(today):
