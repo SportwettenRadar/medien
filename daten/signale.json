@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-22T07:49:00+01:00",
+ "stand": "2026-12-22T08:10:18+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -14683,6 +14683,149 @@
    "quote": 1.3,
    "ergebnis": "gewonnen",
    "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-21-001",
+   "datum": "2026-12-21",
+   "art": "einzel",
+   "heim": "Mardin 1969",
+   "gast": "Pendikspor",
+   "markt": "1X",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-21-002",
+   "datum": "2026-12-21",
+   "art": "einzel",
+   "heim": "Manisa F.K.",
+   "gast": "Sarıyer",
+   "markt": "1X",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "6:2"
+  },
+  {
+   "id": "2026-12-21-003",
+   "datum": "2026-12-21",
+   "art": "einzel",
+   "heim": "Al-Ittihad FC",
+   "gast": "Al Shabab",
+   "markt": "1X",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "4:4"
+  },
+  {
+   "id": "2026-12-21-004",
+   "datum": "2026-12-21",
+   "art": "einzel",
+   "heim": "Athletic Club",
+   "gast": "Real Betis",
+   "markt": "1X",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-21-005",
+   "datum": "2026-12-21",
+   "art": "einzel",
+   "heim": "Chelsea",
+   "gast": "Aston Villa",
+   "markt": "1X",
+   "quote": 1.3,
+   "ergebnis": "verloren",
+   "endstand": "0:2"
+  },
+  {
+   "id": "2026-12-21-006",
+   "datum": "2026-12-21",
+   "art": "live",
+   "heim": "Al-Ittihad FC",
+   "gast": "Al Shabab",
+   "markt": "Über 5,5 Tore",
+   "quote": 1.57,
+   "ergebnis": "gewonnen",
+   "endstand": "4:4"
+  },
+  {
+   "id": "2026-12-21-mr-001",
+   "datum": "2026-12-21",
+   "art": "moneyrace",
+   "heim": "Mardin 1969",
+   "gast": "Pendikspor",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "gewonnen",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-21-mr-002",
+   "datum": "2026-12-21",
+   "art": "moneyrace",
+   "heim": "Al Riyadh",
+   "gast": "Al-Hilal Saudi FC",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.2,
+   "ergebnis": "gewonnen",
+   "endstand": "0:4"
+  },
+  {
+   "id": "2026-12-21-mr-003",
+   "datum": "2026-12-21",
+   "art": "moneyrace",
+   "heim": "Trabzonspor",
+   "gast": "Kocaelispor",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-21-mr-004",
+   "datum": "2026-12-21",
+   "art": "moneyrace",
+   "heim": "Rio Ave",
+   "gast": "Benfica",
+   "markt": "Über 4,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:4"
+  },
+  {
+   "id": "2026-12-21-mr-005",
+   "datum": "2026-12-21",
+   "art": "moneyrace",
+   "heim": "Celta de Vigo II",
+   "gast": "Eldense",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "gewonnen",
+   "endstand": "1:3"
+  },
+  {
+   "id": "2026-12-21-mr-006",
+   "datum": "2026-12-21",
+   "art": "moneyrace",
+   "heim": "Chelsea",
+   "gast": "Aston Villa",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.2,
+   "ergebnis": "verloren",
+   "endstand": "0:2"
+  },
+  {
+   "id": "2026-12-21-mr-007",
+   "datum": "2026-12-21",
+   "art": "moneyrace",
+   "heim": "Famalicao",
+   "gast": "FC Porto",
+   "markt": "Über 5,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "gewonnen",
+   "endstand": "3:4"
   }
  ]
 }
