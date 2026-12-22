@@ -298,6 +298,20 @@ def hinweis_seite(eb, kopf, absaetze):
                 "".join(f'<div class="p">{a}</div>' for a in absaetze) + "</div>")
 
 
+def keine_live_seite(wt):
+    """Story 1 an Tagen ohne Live-Wette (Daniel, 23.12.2026): Transparenz statt stillem Weglassen. Keine Zahl, keine Kriterien."""
+    return page(f"Live-Wetten · {wt}",
+                "<div class='tb'><h1 style='font-family:B;font-weight:800;font-size:88px;line-height:1.05;margin-top:40px'>Keine Live-Wette.</h1>"
+                "<div class='p' style='margin-top:36px'>Gestern gab es keine Meldung. Auch das gehört zur Auswertung.</div>"
+                "<div class='p'>Die Einzelspiele und Money Race des Tages folgen.</div></div>", True)
+
+
+def blockliste(live, mr):
+    """Nennt in Captions nur die Blöcke, die an dem Tag Einträge haben."""
+    teile = (["Live-Wetten"] if live else []) + ["Einzelspielen"] + (["Money Race"] if mr else [])
+    return ", ".join(teile[:-1]) + " und " + teile[-1] if len(teile) > 1 else teile[0]
+
+
 def dots_row(lab, sub, ds):
     if not ds: return f'<div class="wr"><b>{lab}<small>{sub}</small></b><div class="dt" style="color:#6f8399;font-size:24px">keine Einträge</div></div>'
     return (f'<div class="wr"><b>{lab}<small>{sub}</small></b><div class="dt">' +
@@ -467,6 +481,7 @@ def main():
             ss += sl; ns += [len(lr[i:i + STORY_MAX]) for i in range(0, len(lr), STORY_MAX)]
         if er: ss.append(einzel_seite(f"Einzelspiele · {wt}", er, story=True, hinweis=HW)); ns.append(len(er))
         ss = skal(ss, ns)
+        if not lr and (er or mrr): ss.insert(0, keine_live_seite(wt))
         if mrr: ss += mr_seiten(f"Money Race · {wt}", mrr, story=True)
         if abdat: ss.append(abschluss_seite(wt, abdat, story=True))
         man["karussell"] = render_html(ks, css, 1350, a.out, "k"); man["stories"] = render_html(ss, css, 1920, a.out, "s")
@@ -474,10 +489,10 @@ def main():
             man["reel_sekunden"] = round(reel(lr, er, WT[tag.weekday()], os.path.join(a.out, "reel.mp4")), 1); man["reel"] = "reel.mp4"
         long = f"{WT[tag.weekday()]}, {tag.strftime('%d.%m.%Y')}"
         man["texte"] = {
-            "instagram": f"Auswertung vom {long}: alle Einträge von {'Live-Wetten, Einzelspielen und Money Race' if mrr else 'Live-Wetten und Einzelspielen'}, gewonnen wie verloren. Nichts wird aussortiert.\n\nAlle Auswertungen öffentlich im Ergebnis-Kanal. Link in der Bio.\n\n{PFLICHT}\n\n{HASH}",
+            "instagram": f"Auswertung vom {long}: alle Einträge von {blockliste(lr, mrr)}, gewonnen wie verloren. Nichts wird aussortiert.\n\nAlle Auswertungen öffentlich im Ergebnis-Kanal. Link in der Bio.\n\n{PFLICHT}\n\n{HASH}",
             "tiktok": f"Auswertung vom {long}: alle Einträge, gewonnen wie verloren. Link in der Bio. {PFLICHT} #Fußball #Statistik",
             "youtube_titel": f"Auswertung {WK[tag.weekday()]} {dm(tag)}: alle Einträge",
-            "youtube": f"Auswertung vom {long}: alle Live-Wetten und Einzelspiele, gewonnen wie verloren. Nichts wird aussortiert oder nachträglich geändert.\nAlle Auswertungen öffentlich im Ergebnis-Kanal, Link in der Kanalbeschreibung.\n\n{PFLICHT}"}
+            "youtube": f"Auswertung vom {long}: {'alle Live-Wetten und Einzelspiele' if lr else 'alle Einzelspiele'}, gewonnen wie verloren. Nichts wird aussortiert oder nachträglich geändert.\nAlle Auswertungen öffentlich im Ergebnis-Kanal, Link in der Kanalbeschreibung.\n\n{PFLICHT}"}
         man["anzahl"] = {"live": len(lr), "einzel": len(er), "moneyrace": len(mrr)}
     else:
         if a.modus == "woche":
