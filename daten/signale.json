@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-23T07:48:36+01:00",
+ "stand": "2026-12-23T08:11:00+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -14826,6 +14826,138 @@
    "quote": 1.28,
    "ergebnis": "gewonnen",
    "endstand": "3:4"
+  },
+  {
+   "id": "2026-12-22-001",
+   "datum": "2026-12-22",
+   "art": "einzel",
+   "heim": "FC Porto B",
+   "gast": "Sporting CP B",
+   "markt": "X2",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:2"
+  },
+  {
+   "id": "2026-12-22-002",
+   "datum": "2026-12-22",
+   "art": "live",
+   "heim": "Bengaluru",
+   "gast": "Minerva Punjab",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.55,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-22-003",
+   "datum": "2026-12-22",
+   "art": "live",
+   "heim": "Goa",
+   "gast": "ATK Mohun Bagan",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.57,
+   "ergebnis": "verloren",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-22-004",
+   "datum": "2026-12-22",
+   "art": "live",
+   "heim": "National Bank of Egypt",
+   "gast": "Olympic El Qanah",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.57,
+   "ergebnis": "gewonnen",
+   "endstand": "2:2"
+  },
+  {
+   "id": "2026-12-22-mr-001",
+   "datum": "2026-12-22",
+   "art": "moneyrace",
+   "heim": "Bengaluru",
+   "gast": "Minerva Punjab",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-22-mr-002",
+   "datum": "2026-12-22",
+   "art": "moneyrace",
+   "heim": "Goa",
+   "gast": "ATK Mohun Bagan",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "verloren",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-22-mr-003",
+   "datum": "2026-12-22",
+   "art": "moneyrace",
+   "heim": "Asyut Petrol",
+   "gast": "Enppi",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-22-mr-004",
+   "datum": "2026-12-22",
+   "art": "moneyrace",
+   "heim": "National Bank of Egypt",
+   "gast": "Olympic El Qanah",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-22-mr-005",
+   "datum": "2026-12-22",
+   "art": "moneyrace",
+   "heim": "SC Braga",
+   "gast": "Academico Viseu",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.2,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-22-mr-006",
+   "datum": "2026-12-22",
+   "art": "moneyrace",
+   "heim": "Wycombe",
+   "gast": "Arsenal U21",
+   "markt": "Über 4,5 Tore",
+   "quote": 1.2,
+   "ergebnis": "verloren",
+   "endstand": "3:1"
+  },
+  {
+   "id": "2026-12-22-mr-007",
+   "datum": "2026-12-22",
+   "art": "moneyrace",
+   "heim": "Mansfield Town",
+   "gast": "Leyton Orient",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-22-mr-008",
+   "datum": "2026-12-22",
+   "art": "moneyrace",
+   "heim": "Sporting CP",
+   "gast": "Estoril",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "gewonnen",
+   "endstand": "2:1"
   }
  ]
 }
