@@ -90,7 +90,7 @@ EX2 = """
 .story .th span:nth-child(1){width:56px}.story .th span:nth-child(3){width:172px}.story .th span:nth-child(4){width:124px}.story .th span:nth-child(5){width:84px}
 .story .tr,.story .big .tr{height:108px;margin-top:9px;border-radius:24px;padding:0 24px;font-size:33px}
 .story .tr em,.story .big .tr em{font-size:27px;width:56px}
-.story .tr div{white-space:normal;line-height:1.1;overflow:hidden}
+.story .tr div{white-space:normal;line-height:1.1;overflow:hidden;flex:1;min-width:0;margin-right:16px}
 .story .tr span,.story .big .tr span{font-size:28px;width:172px}
 .story .tr b,.story .big .tr b{font-size:36px;width:124px}
 .story .tr u,.story .big .tr u{width:62px;height:62px;margin-left:22px;font-size:40px}
@@ -120,7 +120,7 @@ body>div:not(.story) .th{font-size:22px;padding:0 24px 8px}
 body>div:not(.story) .th span:nth-child(1){width:56px}body>div:not(.story) .th span:nth-child(3){width:166px}body>div:not(.story) .th span:nth-child(4){width:120px}body>div:not(.story) .th span:nth-child(5){width:84px}
 body>div:not(.story) .tr,body>div:not(.story) .big .tr{margin-top:8px;border-radius:22px;padding:0 24px}
 body>div:not(.story) .tr em,body>div:not(.story) .big .tr em{width:56px}
-body>div:not(.story) .tr div{white-space:normal;line-height:1.1;overflow:hidden}
+body>div:not(.story) .tr div{white-space:normal;line-height:1.1;overflow:hidden;flex:1;min-width:0;margin-right:16px}
 body>div:not(.story) .tr span,body>div:not(.story) .big .tr span{width:166px}
 body>div:not(.story) .tr b,body>div:not(.story) .big .tr b{width:120px}
 body>div:not(.story) .tr u,body>div:not(.story) .big .tr u{margin-left:20px}
