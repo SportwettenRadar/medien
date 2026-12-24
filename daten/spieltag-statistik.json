@@ -1,5 +1,73 @@
 {
  "version": 1,
- "stand": "2026-12-23T08:11:00+01:00",
- "ligen": []
+ "stand": "2026-12-24T08:10:43+01:00",
+ "ligen": [
+  {
+   "liga": "Premier League",
+   "spieltag": 16,
+   "stand": {
+    "datum": "2026-12-24",
+    "spieltage": 16,
+    "spiele": 160
+   },
+   "kennzahlen": {
+    "heim_ungeschlagen": [
+     {
+      "team": "Arsenal",
+      "heimspiele": 8,
+      "siege": 7,
+      "remis": 1,
+      "niederlagen": 0
+     },
+     {
+      "team": "Hull City",
+      "heimspiele": 8,
+      "siege": 3,
+      "remis": 5,
+      "niederlagen": 0
+     },
+     {
+      "team": "Leeds",
+      "heimspiele": 8,
+      "siege": 5,
+      "remis": 3,
+      "niederlagen": 0
+     }
+    ],
+    "auswaerts_immer_getroffen": [
+     {
+      "team": "Newcastle",
+      "auswaertsspiele": 8
+     },
+     {
+      "team": "Bournemouth",
+      "auswaertsspiele": 7
+     },
+     {
+      "team": "Manchester City",
+      "auswaertsspiele": 7
+     }
+    ],
+    "heim_immer_getroffen": [
+     {
+      "team": "Brentford",
+      "heimspiele": 9
+     },
+     {
+      "team": "Arsenal",
+      "heimspiele": 8
+     }
+    ],
+    "tore_schnitt": {
+     "wert": 2.83,
+     "spiele": 160
+    },
+    "ueber_2_5_anteil": {
+     "wert": 0.52,
+     "spiele": 160
+    }
+   },
+   "spiele_heute": []
+  }
+ ]
 }
