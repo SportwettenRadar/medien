@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-24T07:17:34+01:00",
+ "stand": "2026-12-24T08:10:43+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -14958,6 +14958,116 @@
    "quote": 1.22,
    "ergebnis": "gewonnen",
    "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-23-001",
+   "datum": "2026-12-23",
+   "art": "einzel",
+   "heim": "Hatta SC",
+   "gast": "Dubai United",
+   "markt": "X2",
+   "quote": 1.3,
+   "ergebnis": "verloren",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-23-002",
+   "datum": "2026-12-23",
+   "art": "einzel",
+   "heim": "Al-Ittihad Kalba",
+   "gast": "Baniyas SC",
+   "markt": "1X",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-23-003",
+   "datum": "2026-12-23",
+   "art": "einzel",
+   "heim": "Portimonense",
+   "gast": "Lusitânia Lourosa",
+   "markt": "1X",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-23-004",
+   "datum": "2026-12-23",
+   "art": "einzel",
+   "heim": "Tondela",
+   "gast": "Benfica B",
+   "markt": "1X",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:2"
+  },
+  {
+   "id": "2026-12-23-005",
+   "datum": "2026-12-23",
+   "art": "live",
+   "heim": "Smouha SC",
+   "gast": "Pyramids FC",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.55,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-23-006",
+   "datum": "2026-12-23",
+   "art": "live",
+   "heim": "Zamalek SC",
+   "gast": "El Geish",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.61,
+   "ergebnis": "verloren",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-23-007",
+   "datum": "2026-12-23",
+   "art": "live",
+   "heim": "Olympiakos Piraeus",
+   "gast": "AEK Athens FC",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.57,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-23-mr-001",
+   "datum": "2026-12-23",
+   "art": "moneyrace",
+   "heim": "AL Masry",
+   "gast": "El Gouna FC",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "3:1"
+  },
+  {
+   "id": "2026-12-23-mr-002",
+   "datum": "2026-12-23",
+   "art": "moneyrace",
+   "heim": "Renaissance Berkane",
+   "gast": "Widad Témara",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "verloren",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-23-mr-003",
+   "datum": "2026-12-23",
+   "art": "moneyrace",
+   "heim": "Olympiakos Piraeus",
+   "gast": "AEK Athens FC",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.2,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
   }
  ]
 }
