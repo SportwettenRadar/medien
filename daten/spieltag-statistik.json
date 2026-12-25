@@ -1,12 +1,12 @@
 {
  "version": 1,
- "stand": "2026-12-24T08:10:43+01:00",
+ "stand": "2026-12-25T08:10:23+01:00",
  "ligen": [
   {
    "liga": "Premier League",
    "spieltag": 16,
    "stand": {
-    "datum": "2026-12-24",
+    "datum": "2026-12-25",
     "spieltage": 16,
     "spiele": 160
    },
