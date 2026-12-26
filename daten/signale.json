@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-26T07:11:08+01:00",
+ "stand": "2026-12-26T08:10:29+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -15123,6 +15123,17 @@
    "quote": 1.36,
    "ergebnis": "verloren",
    "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-25-001",
+   "datum": "2026-12-25",
+   "art": "einzel",
+   "heim": "Shabab Al Ahli Dubai",
+   "gast": "Al Wahda FC",
+   "markt": "1X",
+   "quote": 1.28,
+   "ergebnis": "verloren",
+   "endstand": "1:2"
   }
  ]
 }
