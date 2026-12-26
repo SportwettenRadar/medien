@@ -263,6 +263,22 @@ def luecken(medien, von, bis, notbremse=False):
     return fehl
 
 
+def mr_null_bestaetigt(medien, tag):
+    """Money Race: Bot hat den Betriebstag abgeschlossen UND meldet 0 Tipps (Daniel 26.12.2026: kein Fehlalarm bei Tagen ohne Wetten).
+    Nur True, wenn ergebnisse.json (Stand nach dem Betriebstag) fuer den Tag einen moneyrace-Block mit basis=betriebstag und tipps==0 hat.
+    Fehlt der Block, ist der Stand zu alt oder die Datei unlesbar -> False (Warnung bleibt, wie bisher)."""
+    try:
+        e = json.load(open(os.path.join(medien, "daten", "ergebnisse.json"), encoding="utf-8"))
+        if dt.date.fromisoformat(str(e.get("stand", ""))[:10]) <= tag: return False
+        for z in e.get("tage", []):
+            if z.get("datum") == tag.isoformat():
+                m = z.get("moneyrace")
+                return isinstance(m, dict) and m.get("basis") == "betriebstag" and m.get("tipps") == 0
+    except Exception:
+        return False
+    return False
+
+
 def abschluss_seite(wt, daten, story=False):
     bl = "".join(f'<div class="bk"><div class="bl">{lab}</div><div class="bn"><i>{tr}</i> von {ges}<s>Treffer</s></div>' +
                  (f'<div class="bs">{bas}</div>' if bas else '<div class="bs">&nbsp;</div>') + '</div>' for lab, tr, ges, bas in daten)
@@ -473,7 +489,7 @@ def main():
                    "Ein einzelner Tag sagt wenig. Die komplette Auswertung steht im Ergebnis-Kanal, Link in der Bio."], testtag)))
         gruppen = {"live": live, "einzel": ein, "moneyrace": mr}
         abdat, abwarn = abschluss_daten(a.medien, tag, gruppen)
-        man["warnungen"] = abwarn + ([] if (mrr or notbremse) else [f"Money Race: keine Einträge für {tag} in signale.json (Betriebstag evtl. noch nicht freigegeben)"])
+        man["warnungen"] = abwarn + ([] if (mrr or notbremse or mr_null_bestaetigt(a.medien, tag)) else [f"Money Race: keine Einträge für {tag} in signale.json (Betriebstag evtl. noch nicht freigegeben)"])
         if abdat: ks.append(abschluss_seite(wt, abdat))
         ns = []
         if lr:
