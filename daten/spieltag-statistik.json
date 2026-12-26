@@ -1,12 +1,12 @@
 {
  "version": 1,
- "stand": "2026-12-25T08:10:23+01:00",
+ "stand": "2026-12-26T08:10:29+01:00",
  "ligen": [
   {
    "liga": "Premier League",
    "spieltag": 16,
    "stand": {
-    "datum": "2026-12-25",
+    "datum": "2026-12-26",
     "spieltage": 16,
     "spiele": 160
    },
@@ -67,7 +67,43 @@
      "spiele": 160
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "Aston Villa",
+     "gast": "Leeds",
+     "anstoss": "13:30"
+    },
+    {
+     "heim": "Everton",
+     "gast": "Sunderland",
+     "anstoss": "16:00"
+    },
+    {
+     "heim": "Fulham",
+     "gast": "Brighton",
+     "anstoss": "16:00"
+    },
+    {
+     "heim": "Ipswich",
+     "gast": "Brentford",
+     "anstoss": "16:00"
+    },
+    {
+     "heim": "Tottenham",
+     "gast": "Bournemouth",
+     "anstoss": "16:00"
+    },
+    {
+     "heim": "Hull City",
+     "gast": "Liverpool",
+     "anstoss": "18:30"
+    },
+    {
+     "heim": "Newcastle",
+     "gast": "Manchester City",
+     "anstoss": "21:00"
+    }
+   ]
   }
  ]
 }
