@@ -1,29 +1,29 @@
 {
  "version": 1,
- "stand": "2026-12-26T08:10:29+01:00",
+ "stand": "2026-12-27T08:10:39+01:00",
  "ligen": [
   {
    "liga": "Premier League",
-   "spieltag": 16,
+   "spieltag": 17,
    "stand": {
-    "datum": "2026-12-26",
-    "spieltage": 16,
-    "spiele": 160
+    "datum": "2026-12-27",
+    "spieltage": 17,
+    "spiele": 167
    },
    "kennzahlen": {
     "heim_ungeschlagen": [
+     {
+      "team": "Hull City",
+      "heimspiele": 9,
+      "siege": 3,
+      "remis": 6,
+      "niederlagen": 0
+     },
      {
       "team": "Arsenal",
       "heimspiele": 8,
       "siege": 7,
       "remis": 1,
-      "niederlagen": 0
-     },
-     {
-      "team": "Hull City",
-      "heimspiele": 8,
-      "siege": 3,
-      "remis": 5,
       "niederlagen": 0
      },
      {
@@ -36,16 +36,12 @@
     ],
     "auswaerts_immer_getroffen": [
      {
-      "team": "Newcastle",
+      "team": "Manchester City",
       "auswaertsspiele": 8
      },
      {
-      "team": "Bournemouth",
-      "auswaertsspiele": 7
-     },
-     {
-      "team": "Manchester City",
-      "auswaertsspiele": 7
+      "team": "Newcastle",
+      "auswaertsspiele": 8
      }
     ],
     "heim_immer_getroffen": [
@@ -58,50 +54,36 @@
       "heimspiele": 8
      }
     ],
+    "zu_null_serie": [
+     {
+      "team": "Aston Villa",
+      "serie": 3
+     }
+    ],
     "tore_schnitt": {
-     "wert": 2.83,
-     "spiele": 160
+     "wert": 2.8,
+     "spiele": 167
     },
     "ueber_2_5_anteil": {
-     "wert": 0.52,
-     "spiele": 160
+     "wert": 0.51,
+     "spiele": 167
     }
    },
    "spiele_heute": [
     {
-     "heim": "Aston Villa",
-     "gast": "Leeds",
-     "anstoss": "13:30"
+     "heim": "Coventry",
+     "gast": "Chelsea",
+     "anstoss": "15:00"
     },
     {
-     "heim": "Everton",
-     "gast": "Sunderland",
-     "anstoss": "16:00"
+     "heim": "Manchester United",
+     "gast": "Nottingham Forest",
+     "anstoss": "17:30"
     },
     {
-     "heim": "Fulham",
-     "gast": "Brighton",
-     "anstoss": "16:00"
-    },
-    {
-     "heim": "Ipswich",
-     "gast": "Brentford",
-     "anstoss": "16:00"
-    },
-    {
-     "heim": "Tottenham",
-     "gast": "Bournemouth",
-     "anstoss": "16:00"
-    },
-    {
-     "heim": "Hull City",
-     "gast": "Liverpool",
-     "anstoss": "18:30"
-    },
-    {
-     "heim": "Newcastle",
-     "gast": "Manchester City",
-     "anstoss": "21:00"
+     "heim": "Crystal Palace",
+     "gast": "Arsenal",
+     "anstoss": "20:00"
     }
    ]
   }
