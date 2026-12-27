@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-27T07:11:38+01:00",
+ "stand": "2026-12-27T08:10:39+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -15132,6 +15132,193 @@
    "gast": "Al Wahda FC",
    "markt": "1X",
    "quote": 1.28,
+   "ergebnis": "verloren",
+   "endstand": "1:2"
+  },
+  {
+   "id": "2026-12-26-001",
+   "datum": "2026-12-26",
+   "art": "einzel",
+   "heim": "Aston Villa",
+   "gast": "Leeds",
+   "markt": "Über 1.5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-26-002",
+   "datum": "2026-12-26",
+   "art": "einzel",
+   "heim": "Sheffield Utd",
+   "gast": "Middlesbrough",
+   "markt": "X2",
+   "quote": 1.33,
+   "ergebnis": "verloren",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-26-003",
+   "datum": "2026-12-26",
+   "art": "einzel",
+   "heim": "Dundee",
+   "gast": "ST Mirren",
+   "markt": "Über 1.5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "3:2"
+  },
+  {
+   "id": "2026-12-26-004",
+   "datum": "2026-12-26",
+   "art": "einzel",
+   "heim": "Doncaster",
+   "gast": "Wigan",
+   "markt": "1X",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-26-005",
+   "datum": "2026-12-26",
+   "art": "einzel",
+   "heim": "Preston",
+   "gast": "Derby",
+   "markt": "1X",
+   "quote": 1.44,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-26-006",
+   "datum": "2026-12-26",
+   "art": "live",
+   "heim": "Lincoln",
+   "gast": "West Brom",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.6,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-26-007",
+   "datum": "2026-12-26",
+   "art": "live",
+   "heim": "Burton Albion",
+   "gast": "Sheffield Wednesday",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.55,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-26-008",
+   "datum": "2026-12-26",
+   "art": "live",
+   "heim": "OH Leuven",
+   "gast": "KVC Westerlo",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.62,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-26-mr-001",
+   "datum": "2026-12-26",
+   "art": "moneyrace",
+   "heim": "Prachuap",
+   "gast": "Ayutthaya FC",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "3:1"
+  },
+  {
+   "id": "2026-12-26-mr-002",
+   "datum": "2026-12-26",
+   "art": "moneyrace",
+   "heim": "Sheffield Utd",
+   "gast": "Middlesbrough",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "verloren",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-26-mr-003",
+   "datum": "2026-12-26",
+   "art": "moneyrace",
+   "heim": "Lincoln",
+   "gast": "West Brom",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.33,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-26-mr-004",
+   "datum": "2026-12-26",
+   "art": "moneyrace",
+   "heim": "Rotherham",
+   "gast": "Rochdale",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.36,
+   "ergebnis": "gewonnen",
+   "endstand": "1:2"
+  },
+  {
+   "id": "2026-12-26-mr-005",
+   "datum": "2026-12-26",
+   "art": "moneyrace",
+   "heim": "UTS Rabat",
+   "gast": "CR Khemis Zemamra",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.5,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-26-mr-006",
+   "datum": "2026-12-26",
+   "art": "moneyrace",
+   "heim": "OH Leuven",
+   "gast": "KVC Westerlo",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-26-mr-007",
+   "datum": "2026-12-26",
+   "art": "moneyrace",
+   "heim": "Moghreb Tetouan",
+   "gast": "FAR Rabat",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.4,
+   "ergebnis": "gewonnen",
+   "endstand": "0:2"
+  },
+  {
+   "id": "2026-12-26-mr-008",
+   "datum": "2026-12-26",
+   "art": "moneyrace",
+   "heim": "RAAL La Louvière",
+   "gast": "SK Beveren",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "gewonnen",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-26-mr-009",
+   "datum": "2026-12-26",
+   "art": "moneyrace",
+   "heim": "Newcastle",
+   "gast": "Manchester City",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.25,
    "ergebnis": "verloren",
    "endstand": "1:2"
   }
