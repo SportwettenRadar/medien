@@ -38,7 +38,7 @@ def _():
     s3=bigf('Fünf Treffer hintereinander',7.8,1,' %',top='START JETZT',c='b',fs=250,mw=760,d=3.2,sub='0,6 hoch 5. Einmal gezogen ist das selten.',subT=1.1)
     s4=wordf('Die nächste Wette weiß nichts davon.',3.2,'t',fs=96)
     return B('2027-01-19_hot-hand','MYTHOS · SERIEN','5 Treffer in Folge:','Form oder Zufall?',[s1,s2,s3,s4],pun(['Serien','t'],['gehören dazu.','a']),END('Sportwetten Radar',None,'Simulation, vereinfachtes Modell · '+H18),note='Simulation · vereinfachtes Modell · keine Empfehlung',bpm=102,key=2,prog=0)
-cap('2027-01-19_hot-hand','5 Treffer in Folge: Form oder Zufall?','Wann ist eine Serie wirklich Form?','Bei 60 % Trefferquote und 100 Wetten gibt es mit etwa 98 % Wahrscheinlichkeit irgendwo mindestens 5 Treffer in Folge. Eine feste Serie ab dem nächsten Start dagegen: 0,6 hoch 5 = 7,8 %. Serien sind normal und sagen nichts über die nächste Wette.\nSimulation, vereinfachtes Modell, keine Empfehlung.')
+cap('2027-01-19_hot-hand','5 Treffer in Folge: Form oder Zufall?','Wann ist eine Serie wirklich Form?','Bei 60 % Trefferquote und 100 Wetten gibt es mit etwa 98 % Wahrscheinlichkeit irgendwo mindestens 5 Treffer in Folge. Fünf Treffer direkt hintereinander ab einem festen Startpunkt: 0,6 hoch 5 = 7,8 %. Serien sind normal und sagen nichts über die nächste Wette.\nSimulation, vereinfachtes Modell, keine Empfehlung.')
 
 # ---- 22.01. Nach drei Verlusten ----
 @reg('2027-01-22_nach-drei-verlusten')
@@ -47,7 +47,7 @@ def _():
     return B('2027-01-22_nach-drei-verlusten','VERANTWORTUNG · PAUSE','Nach drei Verlusten','in Folge',
         [wordf('3 Verluste in Folge.',2.6,'w',fs=118,sub='Jetzt entscheidet der Kopf.',subT=.9),stepsf('Drei Schritte',it,d=5.8),wordf('Hilfe ist kostenlos.',3.2,'a',fs=110,sub='check-dein-spiel.de · 0800 1 37 27 00',subT=.8)],
         pun(['Erst Pause.','t'],['Dann Plan.','a']),END('Sportwetten Radar',None,H18),note='Hilfe: check-dein-spiel.de · 0800 1 37 27 00 (kostenfrei)',bpm=90,key=0,prog=0)
-cap('2027-01-22_nach-drei-verlusten','Nach drei Verlusten in Folge','Was tust du jetzt?','Pause machen, Limit prüfen, nichts zurückholen. Wer nach Verlusten höher setzt, verdoppelt das Risiko. Hilfe bei Spielproblemen: check-dein-spiel.de oder BZgA-Telefon 0800 1 37 27 00 (kostenfrei).')
+cap('2027-01-22_nach-drei-verlusten','Nach drei Verlusten in Folge','Was tust du jetzt?','Pause machen, Limit prüfen, nichts zurückholen. Wer nach Verlusten höher setzt, erhöht das Risiko. Hilfe bei Spielproblemen: check-dein-spiel.de oder BZgA-Telefon 0800 1 37 27 00 (kostenfrei).')
 
 # ---- 26.01. Bestätigung ----
 @reg('2027-01-26_bestaetigung')
