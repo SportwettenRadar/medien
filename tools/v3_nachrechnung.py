@@ -1,17 +1,15 @@
 #!/usr/bin/env python3
-"""V3-Nachrechnung (Idealmodell, Bot-Regeln 3011a) über die Live-Zahlen aus daten/ergebnisse.json legen.
+"""Trackrecord V2F (heutige Kriterien) ueber die Live-Zahlen aus daten/ergebnisse.json legen (Daniel, 28.12.2026).
 
-Beschluss Daniel, 30.11.2026: Der Trackrecord auf der Homepage zeigt bis einschließlich Betriebstag 30.11.2026 nur die
-mit den Regeln vom 30.11.2026 berechneten Live-Wetten (Testphase, Feld "rueckrechnung" = true, das Wort wird nie angezeigt).
-Ab Betriebstag 01.12.2026 zählt jede verschickte Live-Wette aus ergebnisse.json (Bot schreibt sie täglich).
-
-Quelle: daten/v3_nachrechnung.csv (Trennzeichen ";", Spalten betriebstag;spiel;quote;treffer, 1 Einheit je Wette, Reihenfolge = Signalfolge).
-Einzelspiele und Money Race bleiben unverändert. Wird von auto_ergebnisse.py und abgleich_zahlen.py gleich verwendet,
-damit Homepage und Abgleich dieselbe Grundlage haben. Fehlt die CSV, bleibt alles wie vom Bot geliefert."""
+Betriebstage 18.09.-11.11.2026: nachtraeglich berechnet. 12.11.-27.12.2026: in Echtzeit festgehalten (Mitschrift).
+Ab 28.12.2026: live versendet, Zahlen kommen unveraendert vom Bot. Quelle: daten/nachrechnung_v2f.csv
+(Trennzeichen ";", Spalten betriebstag;spiel;quote;treffer, 1 Einheit je Wette, Reihenfolge = Signalfolge).
+Einzelspiele und Money Race bleiben unveraendert. Wird von auto_ergebnisse.py und abgleich_zahlen.py gleich verwendet."""
 import copy, csv, datetime as dt, json, os
 
-CSV_PFAD = "daten/v3_nachrechnung.csv"
-BIS = "2026-11-30"   # letzter Betriebstag der Testphase
+CSV_PFAD = "daten/nachrechnung_v2f.csv"
+BIS = "2026-12-27"   # letzter Betriebstag aus der CSV
+NACHTRAEGLICH_BIS = "2026-11-11"
 AB = "2026-09-18"    # erster Betriebstag mit Nachrechnung (davor fehlen die Eingangsdaten)
 EINZEL_RR_BIS = "2026-10-10"  # Einzelspiele: Testphase bis 10.10.2026 (Regeln vom 11.10.2026), bleibt unverändert
 
@@ -50,6 +48,10 @@ def block(bets):
             "besterTag": round(max(tage.values()), 1), "schlechtesterTag": round(min(tage.values()), 1)}
 
 
+def quelle(tag):
+    return "nachtraeglich" if tag <= NACHTRAEGLICH_BIS else "mitschrift" if tag <= BIS else "live"
+
+
 def _im(bets, von, bis):
     return [b for b in bets if von <= b[0] <= bis]
 
@@ -65,8 +67,13 @@ def ueberlagere(data, medien):
         if t["datum"] <= BIS:
             b = block(_im(bets, t["datum"], t["datum"]))
             t["live"] = {k: b[k] for k in ("wetten", "treffer", "rendite", "gewinn") + (("quote",) if b["wetten"] else ())}
+            if b["wetten"]:  # ungerundet, damit Teil- und Jahresschnitte nicht doppelt runden
+                t["live"]["quote"] = sum(x[1] for x in _im(bets, t["datum"], t["datum"])) / b["wetten"]
             t["rueckrechnung_einzel"] = t["datum"] <= EINZEL_RR_BIS  # Einzelspiele: eigene Testphase bis 10.10.; unabhängig davon, was der Bot als Markierung liefert
-            t["rueckrechnung"] = True
+        else:
+            t["rueckrechnung_einzel"] = False
+        t["quelle"] = quelle(t["datum"])
+        t["rueckrechnung"] = t["quelle"] == "nachtraeglich"
     # Seit Start (kumuliert) für alle Tage neu: Nachrechnung bis BIS, danach Live-Tagesgewinne des Bots
     w = k = 0
     g = 0.0
@@ -82,7 +89,7 @@ def ueberlagere(data, medien):
         if x["bis"] <= BIS:
             b = _im(bets, x["von"], x["bis"])
             x["live"] = block(b)
-            x["rueckrechnung"] = bool(b)
+            x["rueckrechnung"] = x["von"] <= NACHTRAEGLICH_BIS
         elif x["von"] <= BIS:
             # Woche über den Stichtag: nur die Tage nach dem Stichtag zählen (Live), Verlustserie aus den Einzelwetten (signale.json)
             tage = [t for t in tl if BIS < t["datum"] <= x["bis"]]
@@ -106,8 +113,38 @@ def ueberlagere(data, medien):
         if bis <= BIS:
             b = _im(bets, von, bis)
             m["live"] = block(b)
-            m["rueckrechnung"] = bool(b)
+            m["rueckrechnung"] = von <= NACHTRAEGLICH_BIS
+        elif von <= BIS:
+            # Monat ueber den Stichtag (Dezember): CSV bis BIS, danach Tageszahlen des Bots
+            b = _im(bets, von, BIS)
+            tage = [t for t in tl if BIS < t["datum"] <= bis]
+            n = sum(t["live"]["wetten"] for t in tage)
+            alle = b + _signale(medien, BIS, bis)
+            L = block(b)
+            L["wetten"] += n
+            L["treffer"] += sum(t["live"]["treffer"] for t in tage)
+            L["gewinn"] = round(L["gewinn"] + sum(t["live"]["gewinn"] for t in tage), 1)
+            L["rendite"] = round(L["gewinn"] / L["wetten"] * 100, 1) if L["wetten"] else 0.0
+            L.pop("quote", None)
+            if len(alle) == L["wetten"] and alle:
+                L["quote"] = round(sum(x[1] for x in alle) / len(alle), 2)
+                L["verlustserie"] = block(alle)["verlustserie"]
+            else:  # Einzelwetten unvollstaendig: nichts schaetzen
+                L.pop("verlustserie", None)
+            m["live"] = L
+            m["rueckrechnung"] = von <= NACHTRAEGLICH_BIS
     return data
+
+
+def _signale(medien, nach, bis):
+    """Echte Live-Wetten aus signale.json nach dem Stichtag als [(datum, quote, treffer)]."""
+    p = os.path.join(medien, "daten/signale.json")
+    if not os.path.exists(p):
+        return []
+    s = [x for x in json.load(open(p, encoding="utf-8")).get("signale", [])
+         if x.get("art") == "live" and nach < x["datum"] <= bis and x.get("ergebnis") in ("gewonnen", "verloren")]
+    s.sort(key=lambda x: x["id"])
+    return [(x["datum"], x["quote"], 1 if x["ergebnis"] == "gewonnen" else 0) for x in s]
 
 
 def _serie_signale(medien, nach, bis, n):
