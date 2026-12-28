@@ -1,14 +1,14 @@
 {
  "version": 1,
- "stand": "2026-12-27T08:10:39+01:00",
+ "stand": "2026-12-28T08:10:31+01:00",
  "ligen": [
   {
    "liga": "Premier League",
    "spieltag": 17,
    "stand": {
-    "datum": "2026-12-27",
+    "datum": "2026-12-28",
     "spieltage": 17,
-    "spiele": 167
+    "spiele": 170
    },
    "kennzahlen": {
     "heim_ungeschlagen": [
@@ -61,31 +61,15 @@
      }
     ],
     "tore_schnitt": {
-     "wert": 2.8,
-     "spiele": 167
+     "wert": 2.79,
+     "spiele": 170
     },
     "ueber_2_5_anteil": {
      "wert": 0.51,
-     "spiele": 167
+     "spiele": 170
     }
    },
-   "spiele_heute": [
-    {
-     "heim": "Coventry",
-     "gast": "Chelsea",
-     "anstoss": "15:00"
-    },
-    {
-     "heim": "Manchester United",
-     "gast": "Nottingham Forest",
-     "anstoss": "17:30"
-    },
-    {
-     "heim": "Crystal Palace",
-     "gast": "Arsenal",
-     "anstoss": "20:00"
-    }
-   ]
+   "spiele_heute": []
   }
  ]
 }
