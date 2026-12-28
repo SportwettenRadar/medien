@@ -279,7 +279,7 @@ WISSEN = [
   den Markt für einige Minuten aus. In dieser Zeit gibt es gar keine Quote.</p>
   <p>Die Live-Quote beruht vor allem auf Spielstand und Spielzeit. Was auf dem Platz passiert, also
   Druckphasen, Torchancen und Abschlüsse, fließt nicht immer sofort in die Quote ein. Genau dort setzt eine
-  datenbasierte Analyse an: Sie vergleicht den Spielverlauf mit der aktuellen Markteinschätzung.</p>
+  datenbasierte Analyse an: Sie wertet Spieldruck, Torchancen und die aktuelle Quote laufender Spiele aus.</p>
 
   <h2><span class="num">03</span>Quote und Wahrscheinlichkeit</h2>
   <p>Jede Quote enthält eine Wahrscheinlichkeit: 1 geteilt durch die Quote. Eine Quote von 1,60 entspricht
@@ -290,7 +290,7 @@ WISSEN = [
 
   <h2><span class="num">04</span>Was Sportwetten Radar macht</h2>
   <p>Sportwetten Radar wertet laufende Spiele in Echtzeit aus und meldet per Telegram eine Live-Wette,
-  sobald die Spieldaten eine Abweichung zeigen, die unser Modell als auffällig einstuft. Wir vermitteln
+  sobald ein Spiel unsere Kriterien erfüllt. Wir vermitteln
   keine Wetten und geben keine Einsatzempfehlung. Die Entscheidung bleibt bei dir. Wie es bisher gelaufen ist,
   steht im <a href="index.html#trackrecord">Trackrecord</a> und in den <a href="monatsberichte.html">Monatsberichten</a>.</p>
 """, "2026-10-27"),
@@ -312,20 +312,20 @@ WISSEN = [
   Wie viel du einsetzt, entscheidest du eigenverantwortlich. Wir geben keine Einsatzempfehlung. Beträge nennen wir nur als Rechenbeispiel.</p>
 
   <h2><span class="num">02</span>Rechenbeispiel</h2>
-  <p>Angenommen, du spielst 10 Wetten mit je 1 Einheit zu einer Quote von 1,60:</p>
+  <p>Angenommen, du spielst 10 Wetten mit je 1 Einheit zu einer Quote von 1,45:</p>
   <ul>
-    <li>7 Treffer bringen je 0,60 Einheiten Gewinn: zusammen +4,2 Einheiten.</li>
+    <li>7 Treffer bringen je 0,45 Einheiten Gewinn: zusammen +3,15 Einheiten.</li>
     <li>3 Fehlschläge kosten je 1 Einheit: zusammen −3,0 Einheiten.</li>
-    <li>Ergebnis: +1,2 Einheiten bei 10 eingesetzten Einheiten, also eine Rendite von +12 %.</li>
+    <li>Ergebnis: +0,15 Einheiten bei 10 eingesetzten Einheiten, also eine Rendite von +1,5 %.</li>
   </ul>
-  <p>Mit nur 6 Treffern sähe es anders aus: 6 × 0,60 = +3,6 Einheiten, 4 Fehlschläge = −4,0 Einheiten,
-  Ergebnis −0,4 Einheiten, also −4 %. Ein Treffer weniger von zehn macht aus einem Plus ein Minus.</p>
+  <p>Mit nur 6 Treffern sähe es anders aus: 6 × 0,45 = +2,7 Einheiten, 4 Fehlschläge = −4,0 Einheiten,
+  Ergebnis −1,3 Einheiten, also −13 %. Ein Treffer weniger von zehn macht aus einem Plus ein Minus.</p>
 
   <h2><span class="num">03</span>Die Formeln</h2>
   <ul>
-    <li><strong>Break-even = 1 ÷ Ø-Quote.</strong> Beispiel: 1 ÷ 1,60 = 62,5 %. Ab dieser Trefferquote gleichen Treffer und Fehlschläge sich aus.</li>
-    <li><strong>Rendite = Trefferquote × Ø-Quote − 1.</strong> Beispiel: 0,65 × 1,60 − 1 = +4 %.</li>
-    <li><strong>Gewinn in Einheiten = Rendite × Anzahl Wetten.</strong> Beispiel: 4 % von 200 Wetten = +8 Einheiten.</li>
+    <li><strong>Break-even = 1 ÷ Ø-Quote.</strong> Beispiel: 1 ÷ 1,45 = 69,0 %. Ab dieser Trefferquote gleichen Treffer und Fehlschläge sich aus.</li>
+    <li><strong>Rendite = Trefferquote × Ø-Quote − 1.</strong> Beispiel: 0,70 × 1,45 − 1 = +1,5 %; bei 65 % Treffern: 0,65 × 1,45 − 1 = −5,8 %.</li>
+    <li><strong>Gewinn in Einheiten = Rendite × Anzahl Wetten.</strong> Beispiel: 1,5 % von 200 Wetten = +3 Einheiten.</li>
   </ul>
   <p>Setze immer deine eigenen Zahlen ein: deine Trefferquote und die Ø-Quote, zu der du selbst gewettet hast.</p>
 
@@ -506,7 +506,7 @@ WISSEN = [
 
   <h2><span class="num">04</span>Wie Sportwetten Radar arbeitet</h2>
   <p>Sportwetten Radar wertet laufende Spiele in Echtzeit aus und meldet per <a href="sportwetten-telegram.html">Telegram</a>
-  eine Live-Wette, wenn die Daten eine auffällige Abweichung zeigen. Die genaue Methodik ist unser Betriebsgeheimnis,
+  eine Live-Wette, wenn ein Spiel unsere Kriterien erfüllt. Die genaue Methodik ist unser Betriebsgeheimnis,
   die Ergebnisse sind es nicht: Sie stehen vollständig im <a href="index.html#trackrecord">Trackrecord</a> und im
   kostenlosen <a href="https://t.me/sportwettenradar" target="_blank" rel="noopener">Ergebnis-Kanal</a>.</p>
 """, "2026-10-22"),
