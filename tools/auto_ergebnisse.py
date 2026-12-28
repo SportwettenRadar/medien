@@ -267,6 +267,47 @@ PFLICHT = "Verlustserien gehören dazu."
 QUOTE_DEF = "Ø-Quote: Durchschnitt der Quoten aller gesetzten Live-Wetten im Zeitraum."
 
 
+# Herkunft je Tag (Daniel, 28.12.2026): Feld "quelle" = nachtraeglich | mitschrift | live (ersetzt "rueckrechnung").
+QUELLEN = ("nachtraeglich", "mitschrift", "live")
+QUELLE_TEXT = {"nachtraeglich": "Nachträglich berechnet. Die Regeln wurden auf diesen Daten entwickelt. Diese Wetten wurden so nicht versendet.",
+               "mitschrift": "In Echtzeit festgehalten, überwiegend nicht als Tipp versendet.",
+               "live": "Live versendet."}
+
+
+def neues_format(data):
+    return any("quelle" in t for t in data.get("tage", []))
+
+
+def bereite_quellen(data):
+    """Neues Format: alte Logik-Felder ableiten. Fehlt bei einem Tag die Quelle, wird abgebrochen (lieber Stopp als falsche Kennzeichnung)."""
+    for t in data.get("tage", []):
+        if t.get("quelle") not in QUELLEN:
+            raise SystemExit(f"Tag {t.get('datum')}: Feld quelle fehlt oder ist unbekannt")
+        t["rueckrechnung"] = t["quelle"] == "nachtraeglich"
+        t.setdefault("rueckrechnung_einzel", t["datum"] <= "2026-10-10")
+    for b in data.get("monate", []) + data.get("wochen", []):
+        von, bis = zeitraum(b)
+        b["rueckrechnung"] = any(t["rueckrechnung"] for t in data["tage"] if von <= t["datum"] <= bis)
+    return data
+
+
+def teile(data, von, bis):
+    """Zahlen je Herkunft im Zeitraum (nur neues Format)."""
+    out = []
+    for q in QUELLEN:
+        tl = sorted((t for t in data.get("tage", []) if t.get("quelle") == q and von <= t["datum"] <= bis and t["live"]["wetten"] > 0),
+                    key=lambda t: t["datum"])
+        if not tl:
+            continue
+        e = {"q": q, "von": tl[0]["datum"], "bis": tl[-1]["datum"], "wetten": sum(t["live"]["wetten"] for t in tl),
+             "treffer": sum(t["live"]["treffer"] for t in tl)}
+        qq = quote_zeitraum({"tage": tl}, e["von"], e["bis"])
+        if qq is not None:
+            e["quote"] = qq
+        out.append(e)
+    return out
+
+
 def seit_start(t):
     """Block "seit Start" eines Tages (Feldname im erweiterten JSON: seitStart)."""
     return t.get("seitStart") or t.get("seit_start") or t.get("seitstart")
@@ -308,6 +349,8 @@ def homepage_eintrag(b, data):
     if b.get("rueckrechnung"):
         e["rueckrechnung"] = True
     e["live"] = live
+    if neues_format(data):
+        e["teile"] = teile(data, *zeitraum(b))
     e["einzelspiele"] = {"tipps": E["tipps"], "treffer": E["treffer"]}
     mr = mr_oeffentlich(b)
     if mr:
@@ -382,13 +425,18 @@ def baue_jahre(data):
         j["gewinn"] = g if frei else None
         j["rendite"] = rendite if frei else None
         j["rueckrechnung"] = any(t.get("rueckrechnung") for t in tj)
+        if neues_format(data):
+            j["teile"] = teile(data, tj[0]["datum"], tj[-1]["datum"])
         jahre.append(j)
         if frei:
             for t in tj:
                 zt = seit_start(t)
                 wt, tt = zt["wetten"] - v["wetten"], zt["treffer"] - v["treffer"]
                 if wt >= KURVE_AB_WETTEN:
-                    kurve.append({"d": t["datum"], "q": round(tt / wt * 100, 1), "rr": bool(t.get("rueckrechnung"))})
+                    p = {"d": t["datum"], "q": round(tt / wt * 100, 1), "rr": bool(t.get("rueckrechnung"))}
+                    if t.get("quelle"):
+                        p["s"] = t["quelle"]
+                    kurve.append(p)
     return kurve, jahre
 
 
@@ -588,7 +636,10 @@ def main():
     res = {"status": "ok", "fehler": [], "aenderungen": [], "grafiken": []}
 
     data = json.load(open(os.path.join(a.medien, "daten/ergebnisse.json"), encoding="utf-8"))
-    data = v3_nachrechnung.ueberlagere(data, a.medien)  # Testphase bis 30.11.2026 = V3-Nachrechnung, danach Live aus ergebnisse.json
+    if neues_format(data):
+        data = bereite_quellen(data)
+    else:
+        data = v3_nachrechnung.ueberlagere(data, a.medien)  # altes Format: bis 30.11.2026 V3-Nachrechnung
     res["fehler"] = pruefe(data)
 
     lade_signale(a.medien)
@@ -599,7 +650,7 @@ def main():
     # Bestehende Homepage-Werte dürfen nicht stillschweigend überschrieben werden
     for m in data.get("monate", []):
         alt = monate.get(m["monat"])
-        if alt and not gleich(alt, m) and a.neuaufbau and m.get("rueckrechnung"):
+        if alt and a.neuaufbau and (neues_format(data) or (not gleich(alt, m) and m.get("rueckrechnung"))):
             monate[m["monat"]] = homepage_eintrag(m, data)
             res["aenderungen"].append(f"Monat {m['monat']} neu aufgebaut (V3-Nachrechnung)")
         elif alt and not gleich(alt, m):
@@ -611,7 +662,7 @@ def main():
             res["aenderungen"].append(f"Monat {m['monat']} neu")
     for w in data.get("wochen", []):
         alt = wochen.get(w["von"])
-        if alt and not gleich(alt, w) and a.neuaufbau and w["bis"] <= v3_nachrechnung.BIS:
+        if alt and a.neuaufbau and (neues_format(data) or (not gleich(alt, w) and w["bis"] <= v3_nachrechnung.BIS)):
             wochen[w["von"]] = homepage_eintrag(w, data)
             res["aenderungen"].append(f"Woche {w['von']}–{w['bis']} neu aufgebaut (V3-Nachrechnung)")
         elif alt and not gleich(alt, w):

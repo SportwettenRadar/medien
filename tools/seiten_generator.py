@@ -142,6 +142,11 @@ def article_ld(title, desc, path, date):
 FUSSNOTE = "* 18.09.–30.11.: nachträglich berechnet, nicht live verschickt."
 
 
+QUELLE_TEXT = {"nachtraeglich": "Nachträglich berechnet. Die Regeln wurden auf diesen Daten entwickelt. Diese Wetten wurden so nicht versendet.",
+               "mitschrift": "In Echtzeit festgehalten, überwiegend nicht als Tipp versendet.", "live": "Live versendet."}
+QUELLE_KURZ = {"nachtraeglich": "Teils nachträglich berechnet.", "mitschrift": "Teils nur mitgeschrieben.", "live": "Teils live versendet."}
+
+
 def tr_block(monat=None, fallback="", liste=False):
     """Gleiche Darstellung wie auf der Startseite (Kennzahlen, Linie, Monatstabelle), gerendert von trackrecord.js."""
     idx = open(os.path.join(REPO, "index.html"), encoding="utf-8").read()
@@ -194,7 +199,14 @@ def month_pages(months):
         nachbarn.append('<a href="monatsberichte.html">Alle Monatsberichte</a>')
         if i < len(months) - 1:
             nachbarn.append(f'<a href="monatsbericht-{months[i+1]["monat"]}.html">{mname(months[i+1]["monat"])} →</a>')
-        if m.get("rueckrechnung"):
+        teile_html = ""
+        if m.get("teile"):
+            teile_html = "\n  <ul>\n" + "".join(
+                f"    <li><strong>{t['von'][8:10]}.{t['von'][5:7]}.–{t['bis'][8:10]}.{t['bis'][5:7]}.: {t['treffer']} von {t['wetten']}.</strong> {QUELLE_TEXT[t['q']]}</li>\n"
+                for t in m["teile"]) + "  </ul>"
+            desc += " " + " ".join(QUELLE_KURZ[t["q"]] for t in m["teile"])
+            testsatz = ""
+        elif m.get("rueckrechnung"):
             testsatz = (" Die Live-Wetten dieses Monats sind ab dem 18.09. nachträglich berechnet und wurden nicht live verschickt; davor fehlen die Eingangsdaten."
                         if m["monat"] == "2026-09" else
                         " Die Live-Wetten dieses Monats sind nachträglich berechnet und wurden nicht live verschickt. Ab dem 01.12.2026 zählt jede verschickte Live-Wette.")
@@ -202,11 +214,11 @@ def month_pages(months):
             testsatz = ""
         inner = f"""
   <p>Am 1. jedes Monats veröffentlichen wir den Monatsbericht für den Vormonat. Hier stehen alle Zahlen für
-  {name} — auch die unangenehmen. Nichts wird im Nachhinein aussortiert.{testsatz}</p>
+  {name} — auch die unangenehmen.{testsatz}</p>
 
   {tr_block(m["monat"])}
 
-  <h2><span class="num">01</span>Live-Wetten im Detail</h2>
+  <h2><span class="num">01</span>Live-Wetten im Detail</h2>{teile_html}
   <table class="kv">
     <tr><th>Wetten</th><td>{L['wetten']}</td></tr>
     <tr><th>Treffer</th><td>{L['treffer']} ({de(q)} %)</td></tr>
@@ -238,12 +250,17 @@ def month_pages(months):
         paths.append((page(path, title, desc, "Monatsbericht", name, inner, article_ld(title, desc, path, pub)), pub))
     # Übersicht
     rows = "\n".join(
-        f'    <tr><td><a href="monatsbericht-{m["monat"]}.html">{mname(m["monat"])}{"*" if m.get("rueckrechnung") else ""}</a></td>'
+        f'    <tr><td><a href="monatsbericht-{m["monat"]}.html">{mname(m["monat"])}{"*" if m.get("rueckrechnung") and not m.get("teile") else ""}</a></td>'
         f'<td>{m["live"]["wetten"]}</td><td>{m["live"]["treffer"]}</td>'
         + (f'<td>{de(m["live"]["quote"], 2)}</td>' if m["live"].get("quote") else '<td>–</td>')
         + (f'<td>{m["live"]["verlustserie"]}</td>' if "verlustserie" in m["live"] else '<td>–</td>') + '</tr>'
         for m in reversed(months))
-    fn = f"<p>{FUSSNOTE}</p>" if any(m.get("rueckrechnung") for m in months) else ""
+    fn = f"<p>{FUSSNOTE}</p>" if any(m.get("rueckrechnung") and not m.get("teile") for m in months) else ""
+    da = {t["q"] for m in months for t in m.get("teile", [])}
+    for q in ("nachtraeglich", "mitschrift", "live"):
+        if q in da:
+            zr = {"nachtraeglich": "18.09.–11.11.2026", "mitschrift": "12.11.–27.12.2026", "live": "Ab 28.12.2026"}[q]
+            fn += f"<p>{zr}: {QUELLE_TEXT[q]}</p>"
     fallback = ('<table class="kv"><tr><th>Monat</th><th>Wetten</th><th>Treffer</th><th>Ø-Quote</th><th>Verlustserie</th></tr>' + rows + "</table>" + fn)
     inner = f"""
   <p>Jeden Monat veröffentlichen wir am 1. die Ergebnisse des Vormonats. Alle Berichte bleiben dauerhaft

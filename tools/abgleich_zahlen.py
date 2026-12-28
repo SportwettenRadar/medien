@@ -23,7 +23,11 @@ def main():
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import v3_nachrechnung
     d = json.load(open(os.path.join(a.medien, "daten/ergebnisse.json"), encoding="utf-8"))
-    if not a.ohne_ueberlagerung:
+    import auto_ergebnisse as _ae
+    if _ae.neues_format(d):
+        _ae.lade_signale(a.medien)
+        d = _ae.bereite_quellen(d)
+    elif not a.ohne_ueberlagerung:
         d = v3_nachrechnung.ueberlagere(d, a.medien)  # gleiche Grundlage wie die Automatik (V3-Nachrechnung bis 30.11.2026)
     hp = a.homepage
     out = subprocess.run(["node", "-e", "global.window={};require(process.argv[1]);console.log(JSON.stringify(window))",
