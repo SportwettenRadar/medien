@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-28T07:11:38+01:00",
+ "stand": "2026-12-28T08:10:31+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -15321,6 +15321,248 @@
    "quote": 1.25,
    "ergebnis": "verloren",
    "endstand": "1:2"
+  },
+  {
+   "id": "2026-12-27-001",
+   "datum": "2026-12-27",
+   "art": "einzel",
+   "heim": "Chaves",
+   "gast": "Torreense",
+   "markt": "Heim trifft",
+   "quote": 1.25,
+   "ergebnis": "verloren",
+   "endstand": "0:2"
+  },
+  {
+   "id": "2026-12-27-002",
+   "datum": "2026-12-27",
+   "art": "einzel",
+   "heim": "Arezzo",
+   "gast": "Vicenza Virtus",
+   "markt": "Heim trifft",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-27-003",
+   "datum": "2026-12-27",
+   "art": "einzel",
+   "heim": "Virtus Entella",
+   "gast": "Benevento",
+   "markt": "Gast trifft",
+   "quote": 1.25,
+   "ergebnis": "verloren",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-27-004",
+   "datum": "2026-12-27",
+   "art": "einzel",
+   "heim": "Cesena",
+   "gast": "Pisa",
+   "markt": "X2",
+   "quote": 1.33,
+   "ergebnis": "verloren",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-27-005",
+   "datum": "2026-12-27",
+   "art": "einzel",
+   "heim": "Manchester United",
+   "gast": "Nottingham Forest",
+   "markt": "1X",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-27-006",
+   "datum": "2026-12-27",
+   "art": "live",
+   "heim": "Modena",
+   "gast": "Palermo",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.57,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-27-007",
+   "datum": "2026-12-27",
+   "art": "live",
+   "heim": "Enppi",
+   "gast": "National Bank of Egypt",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.57,
+   "ergebnis": "verloren",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-27-008",
+   "datum": "2026-12-27",
+   "art": "live",
+   "heim": "Cesena",
+   "gast": "Pisa",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.6,
+   "ergebnis": "verloren",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-27-009",
+   "datum": "2026-12-27",
+   "art": "live",
+   "heim": "Pyramids FC",
+   "gast": "Zamalek SC",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.61,
+   "ergebnis": "verloren",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-27-mr-001",
+   "datum": "2026-12-27",
+   "art": "moneyrace",
+   "heim": "Melbourne City",
+   "gast": "Auckland",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "3:0"
+  },
+  {
+   "id": "2026-12-27-mr-002",
+   "datum": "2026-12-27",
+   "art": "moneyrace",
+   "heim": "Adelaide United",
+   "gast": "Central Coast Mariners",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "3:0"
+  },
+  {
+   "id": "2026-12-27-mr-003",
+   "datum": "2026-12-27",
+   "art": "moneyrace",
+   "heim": "Chaves",
+   "gast": "Torreense",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "gewonnen",
+   "endstand": "0:2"
+  },
+  {
+   "id": "2026-12-27-mr-004",
+   "datum": "2026-12-27",
+   "art": "moneyrace",
+   "heim": "Modena",
+   "gast": "Palermo",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.4,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-27-mr-005",
+   "datum": "2026-12-27",
+   "art": "moneyrace",
+   "heim": "BG Pathum United",
+   "gast": "Lamphun Warrior",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "0:2"
+  },
+  {
+   "id": "2026-12-27-mr-006",
+   "datum": "2026-12-27",
+   "art": "moneyrace",
+   "heim": "Virtus Entella",
+   "gast": "Benevento",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "verloren",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-27-mr-007",
+   "datum": "2026-12-27",
+   "art": "moneyrace",
+   "heim": "Enppi",
+   "gast": "National Bank of Egypt",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "verloren",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-27-mr-008",
+   "datum": "2026-12-27",
+   "art": "moneyrace",
+   "heim": "Amal Tiznit",
+   "gast": "Raja Casablanca",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-27-mr-009",
+   "datum": "2026-12-27",
+   "art": "moneyrace",
+   "heim": "Gent",
+   "gast": "Antwerp",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-27-mr-010",
+   "datum": "2026-12-27",
+   "art": "moneyrace",
+   "heim": "Felgueiras 1932",
+   "gast": "Academica",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-27-mr-011",
+   "datum": "2026-12-27",
+   "art": "moneyrace",
+   "heim": "Sampdoria",
+   "gast": "Hellas Verona",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.4,
+   "ergebnis": "gewonnen",
+   "endstand": "2:2"
+  },
+  {
+   "id": "2026-12-27-mr-012",
+   "datum": "2026-12-27",
+   "art": "moneyrace",
+   "heim": "Crystal Palace",
+   "gast": "Arsenal",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-27-mr-013",
+   "datum": "2026-12-27",
+   "art": "moneyrace",
+   "heim": "Farense",
+   "gast": "Portimonense",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
   }
  ]
 }
