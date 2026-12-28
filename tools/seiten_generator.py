@@ -1235,6 +1235,54 @@ WISSEN = [
   Wir vermitteln keine Wetten und geben keine Einsatzempfehlung. Wetten kann Geld kosten. Ab 18. Hilfe bei Spielproblemen:
   <a href="https://www.check-dein-spiel.de" target="_blank" rel="noopener">check-dein-spiel.de</a> · 0800 1 37 27 00.</p>
 """, "2026-12-21"),
+    ("wie-entstehen-wettquoten.html",
+     "Wie entstehen Wettquoten? Wahrscheinlichkeit, Marge und Live-Bewegung — Sportwetten Radar",
+     "Wie Wettquoten entstehen: aus einer geschätzten Wahrscheinlichkeit, plus Marge des Anbieters. Mit Rechenbeispiel zur fairen Quote und warum sich Quoten live bewegen.",
+     "Wissen", "Wie entstehen Wettquoten?",
+     """
+  <p>Eine Quote ist ein Preis. Dahinter steht eine geschätzte Wahrscheinlichkeit für ein Ereignis, auf die der
+  Anbieter einen Aufschlag legt, die Marge. Wer beides auseinanderhalten kann, versteht, was eine Quote wirklich sagt
+  und was nicht.</p>
+
+  <h2><span class="num">01</span>Von der Wahrscheinlichkeit zur Quote</h2>
+  <p>Ohne Aufschlag gilt: Quote = 1 ÷ Wahrscheinlichkeit. Ein Ereignis mit 50 % Chance hätte die faire Quote 2,00,
+  eines mit 60 % die Quote 1,67. Umgekehrt steckt in jeder Quote eine Wahrscheinlichkeit: 1 ÷ Quote. Bei 1,80 sind das
+  55,6 %. Die geschätzte Chance kommt aus Modellen mit Spieldaten, Aufstellungen und Erfahrungswerten.</p>
+
+  <h2><span class="num">02</span>Die Marge: warum die Summe über 100 % liegt</h2>
+  <p>Rechnet man alle Ausgänge eines Markts in Wahrscheinlichkeiten um, kommt mehr als 100 % heraus.
+  Der Überschuss ist die Marge, an der der Anbieter verdient, egal welcher Ausgang eintritt.</p>
+  <table class="kv">
+    <tr><th>Über/Unter 2,5 Tore</th><td>Quote</td><td>1 ÷ Quote</td><td>Faire Quote</td></tr>
+    <tr><th>Über 2,5</th><td>1,80</td><td>55,6 %</td><td>1,90</td></tr>
+    <tr><th>Unter 2,5</th><td>2,00</td><td>50,0 %</td><td>2,11</td></tr>
+    <tr><th>Summe</th><td></td><td>105,6 %</td><td>100 %</td></tr>
+  </table>
+  <p class="wissen-note">Rechenbeispiel mit erfundenen Quoten, keine Quoten eines echten Anbieters.</p>
+  <p>Die Marge liegt hier bei 5,6 Prozentpunkten. Um die faire Quote zu schätzen, teilt man jede Wahrscheinlichkeit durch
+  die Summe: 55,6 ÷ 105,6 ≈ 52,6 %, also faire Quote ≈ 1,90. Das ist eine einfache Näherung. Anbieter verteilen ihre Marge
+  nicht immer gleichmäßig auf alle Ausgänge.</p>
+
+  <h2><span class="num">03</span>Warum sich Quoten bewegen</h2>
+  <ul>
+    <li>Neue Informationen: Aufstellungen, Verletzungen, Wetter. Die geschätzte Wahrscheinlichkeit ändert sich, die Quote folgt.</li>
+    <li>Geldfluss: Setzen viele auf einen Ausgang, senken Anbieter dessen Quote, um ihr Risiko zu verteilen.</li>
+    <li>Live: Jede Spielminute ändert die Rechnung. Bei „Über 1,5 Tore“ steigt die Quote ohne Tor mit jeder Minute, weil die Restzeit schrumpft. Ein Tor, eine Rote Karte oder ein Elfmeter verschieben sie sofort.</li>
+  </ul>
+  <p>Wie die Restzeit die Live-Quote bestimmt, steht ausführlicher unter <a href="ueber-1-5-tore.html">Über 1,5 Tore</a>.</p>
+
+  <h2><span class="num">04</span>Was die Quote nicht sagt</h2>
+  <p>Eine niedrige Quote heißt nicht „sicher“, eine hohe nicht „lohnend“. Entscheidend ist, ob die eigene Einschätzung der
+  Wahrscheinlichkeit über der liegt, die in der Quote steckt, und ob das über viele Wetten trägt. Wie man das nachrechnet,
+  zeigen <a href="erwartungswert-sportwetten.html">Erwartungswert</a> und <a href="break-even-quote-sportwetten.html">Break-even</a>.
+  In Deutschland kommt die Wettsteuer von 5,3 % hinzu. Gibt ein Anbieter sie weiter, sinkt die Auszahlung zusätzlich.</p>
+
+  <h2><span class="num">05</span>Was Sportwetten Radar daraus macht</h2>
+  <p>Zu jeder Live-Wette nennen wir die Quote zum Zeitpunkt der Meldung. Im <a href="index.html#trackrecord">Trackrecord</a>
+  stehen Trefferquote, Ø-Quote und Break-even nebeneinander, damit jeder selbst prüfen kann, ob die Treffer zur Quote passen.
+  Wir vermitteln keine Wetten und geben keine Einsatzempfehlung. Wetten kann Geld kosten. Ab 18. Hilfe bei Spielproblemen:
+  <a href="https://www.check-dein-spiel.de" target="_blank" rel="noopener">check-dein-spiel.de</a> · 0800 1 37 27 00.</p>
+""", "2026-12-28"),
 ]
 
 
@@ -1242,7 +1290,7 @@ WISSEN = [
 # nie als neuen Footer-Eintrag. Reihenfolge je Kategorie = Reihenfolge auf der Seite.
 WISSEN_KAT = [
     ("quoten", "Quoten & Rendite", "Wie du eine Quote liest und wie Rendite und Trefferquote zusammenhängen.",
-     ["quote-1-70-bedeutung.html", "rendite-erklaert.html", "einzelwette-oder-kombiwette.html", "erwartungswert-sportwetten.html", "break-even-quote-sportwetten.html"]),
+     ["quote-1-70-bedeutung.html", "rendite-erklaert.html", "einzelwette-oder-kombiwette.html", "erwartungswert-sportwetten.html", "break-even-quote-sportwetten.html", "wie-entstehen-wettquoten.html"]),
     ("live", "Live-Wetten verstehen", "Wie Live-Wetten und Über/Unter funktionieren und was Spieldaten verraten.",
      ["live-wetten-ueber-unter.html", "ueber-1-5-tore.html", "tore-zweite-halbzeit.html", "lohnen-sich-live-wetten.html", "live-wetten-analyse.html", "expected-goals-xg-erklaert.html"]),
     ("risiko", "Risiko & Verantwortung", "Verlustserien, Einsatz und der verantwortungsvolle Umgang mit Sportwetten.",
@@ -1266,7 +1314,7 @@ def wissen_hub():
     return page("wissen.html", t, d, "Wissen", "Wissen", "".join(teile), article_ld(t, d, "wissen.html", WISSEN_DATUM_HUB)), WISSEN_DATUM_HUB
 
 
-WISSEN_DATUM_HUB = "2026-12-21"
+WISSEN_DATUM_HUB = "2026-12-28"
 
 
 def wissen_pages(today):

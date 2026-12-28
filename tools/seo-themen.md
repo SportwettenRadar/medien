@@ -15,8 +15,9 @@ Reihenfolge laut Auftrag. Erledigt = auf der Homepage veröffentlicht.
 
 | 9 | Break-even bei Sportwetten (Daniel per Kachel gewählt 15.12.) | break-even-quote-sportwetten.html | veröffentlicht 15.12.2026, Indexierung beantragt 15.12.; Kategorie Quoten & Rendite; kein passendes deutsches Video gefunden |
 | 10 | Expected Goals (xG) erklärt (Daniel per Kachel 21.12., vorgezogen) | expected-goals-xg-erklaert.html | veröffentlicht 21.12.2026, Indexierung beantragt 21.12.; Video Bohndesliga oyK7495Z0B4; Kategorie Live-Wetten verstehen |
+| 11 | Wie entstehen Wettquoten? (Daniel per Kachel 28.12., vorgezogen) | wie-entstehen-wettquoten.html | Vorschau 28.12.2026 (Branch seo-seite-11); kein Video (nur Tippgeber-/Affiliate-Videos gefunden); Kategorie Quoten & Rendite |
 
-Danach eigene Vorschläge mit Begründung (Kacheln). Noch offene Vorschläge: Wie Wettquoten entstehen, Trefferquote vs. Quote (überschneidet sich mit S. 9).
+Danach eigene Vorschläge mit Begründung (Kacheln). Noch offene Vorschläge: Torwahrscheinlichkeit live (Poisson), Asiatisches Handicap (wenig Produktbezug), Trefferquote vs. Quote (überschneidet sich mit S. 9).
 
 ## Ablauf je Seite
 1. Eintrag in WISSEN (tools/seiten_generator.py), Generator auf Kopie des Homepage-Repos laufen lassen.
