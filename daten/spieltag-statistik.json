@@ -1,12 +1,12 @@
 {
  "version": 1,
- "stand": "2026-12-28T15:04:15+01:00",
+ "stand": "2026-12-29T08:10:25+01:00",
  "ligen": [
   {
    "liga": "Premier League",
    "spieltag": 17,
    "stand": {
-    "datum": "2026-12-28",
+    "datum": "2026-12-29",
     "spieltage": 17,
     "spiele": 170
    },
@@ -69,7 +69,23 @@
      "spiele": 170
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "Hull City",
+     "gast": "Leeds",
+     "anstoss": "20:30"
+    },
+    {
+     "heim": "Tottenham",
+     "gast": "Brighton",
+     "anstoss": "20:30"
+    },
+    {
+     "heim": "Everton",
+     "gast": "Manchester City",
+     "anstoss": "21:15"
+    }
+   ]
   }
  ]
 }
