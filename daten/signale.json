@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-30T07:11:27+01:00",
+ "stand": "2026-12-30T08:10:26+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -15650,6 +15650,215 @@
    "markt": "Über 4,5 Tore",
    "quote": 1.25,
    "ergebnis": "verloren",
+   "endstand": "3:1"
+  },
+  {
+   "id": "2026-12-29-001",
+   "datum": "2026-12-29",
+   "art": "einzel",
+   "heim": "Penafiel",
+   "gast": "Amarante",
+   "markt": "1X",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-29-002",
+   "datum": "2026-12-29",
+   "art": "einzel",
+   "heim": "Tottenham",
+   "gast": "Brighton",
+   "markt": "Über 1.5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-29-003",
+   "datum": "2026-12-29",
+   "art": "einzel",
+   "heim": "Hull City",
+   "gast": "Leeds",
+   "markt": "Über 1.5 Tore",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "0:5"
+  },
+  {
+   "id": "2026-12-29-004",
+   "datum": "2026-12-29",
+   "art": "einzel",
+   "heim": "Bristol City",
+   "gast": "Stoke City",
+   "markt": "Gast trifft",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "0:3"
+  },
+  {
+   "id": "2026-12-29-005",
+   "datum": "2026-12-29",
+   "art": "einzel",
+   "heim": "Swindon Town",
+   "gast": "Exeter City",
+   "markt": "X2",
+   "quote": 1.5,
+   "ergebnis": "gewonnen",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-29-006",
+   "datum": "2026-12-29",
+   "art": "live",
+   "heim": "Ironi Kiryat Shmona",
+   "gast": "Hapoel Katamon",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.52,
+   "ergebnis": "gewonnen",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-29-007",
+   "datum": "2026-12-29",
+   "art": "live",
+   "heim": "Future FC",
+   "gast": "AL Masry",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.62,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-29-008",
+   "datum": "2026-12-29",
+   "art": "live",
+   "heim": "Tottenham",
+   "gast": "Brighton",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.45,
+   "ergebnis": "verloren",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-29-009",
+   "datum": "2026-12-29",
+   "art": "live",
+   "heim": "Burnley",
+   "gast": "Lincoln",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.55,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-29-010",
+   "datum": "2026-12-29",
+   "art": "live",
+   "heim": "Middlesbrough",
+   "gast": "Bolton",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.4,
+   "ergebnis": "gewonnen",
+   "endstand": "3:2"
+  },
+  {
+   "id": "2026-12-29-mr-001",
+   "datum": "2026-12-29",
+   "art": "moneyrace",
+   "heim": "Melbourne Victory",
+   "gast": "Wellington Phoenix",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.28,
+   "ergebnis": "verloren",
+   "endstand": "1:2"
+  },
+  {
+   "id": "2026-12-29-mr-002",
+   "datum": "2026-12-29",
+   "art": "moneyrace",
+   "heim": "Dubai United",
+   "gast": "Khorfakkan",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-29-mr-003",
+   "datum": "2026-12-29",
+   "art": "moneyrace",
+   "heim": "Al Ain",
+   "gast": "Ajman",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "gewonnen",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-29-mr-004",
+   "datum": "2026-12-29",
+   "art": "moneyrace",
+   "heim": "Ironi Tiberias",
+   "gast": "Maccabi Petah Tikva",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:0"
+  },
+  {
+   "id": "2026-12-29-mr-005",
+   "datum": "2026-12-29",
+   "art": "moneyrace",
+   "heim": "Hapoel Petah Tikva",
+   "gast": "Maccabi Haifa",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "gewonnen",
+   "endstand": "2:3"
+  },
+  {
+   "id": "2026-12-29-mr-006",
+   "datum": "2026-12-29",
+   "art": "moneyrace",
+   "heim": "Future FC",
+   "gast": "AL Masry",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.36,
+   "ergebnis": "verloren",
+   "endstand": "0:0"
+  },
+  {
+   "id": "2026-12-29-mr-007",
+   "datum": "2026-12-29",
+   "art": "moneyrace",
+   "heim": "Tottenham",
+   "gast": "Brighton",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "verloren",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-29-mr-008",
+   "datum": "2026-12-29",
+   "art": "moneyrace",
+   "heim": "Southampton",
+   "gast": "West Ham",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.3,
+   "ergebnis": "gewonnen",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2026-12-29-mr-009",
+   "datum": "2026-12-29",
+   "art": "moneyrace",
+   "heim": "Benfica",
+   "gast": "Sporting CP",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "gewonnen",
    "endstand": "3:1"
   }
  ]
