@@ -1,24 +1,17 @@
 {
  "version": 1,
- "stand": "2026-12-29T08:10:25+01:00",
+ "stand": "2026-12-30T08:10:26+01:00",
  "ligen": [
   {
    "liga": "Premier League",
-   "spieltag": 17,
+   "spieltag": 18,
    "stand": {
-    "datum": "2026-12-29",
-    "spieltage": 17,
-    "spiele": 170
+    "datum": "2026-12-30",
+    "spieltage": 18,
+    "spiele": 173
    },
    "kennzahlen": {
     "heim_ungeschlagen": [
-     {
-      "team": "Hull City",
-      "heimspiele": 9,
-      "siege": 3,
-      "remis": 6,
-      "niederlagen": 0
-     },
      {
       "team": "Arsenal",
       "heimspiele": 8,
@@ -35,10 +28,6 @@
      }
     ],
     "auswaerts_immer_getroffen": [
-     {
-      "team": "Manchester City",
-      "auswaertsspiele": 8
-     },
      {
       "team": "Newcastle",
       "auswaertsspiele": 8
@@ -62,27 +51,47 @@
     ],
     "tore_schnitt": {
      "wert": 2.79,
-     "spiele": 170
+     "spiele": 173
     },
     "ueber_2_5_anteil": {
-     "wert": 0.51,
-     "spiele": 170
+     "wert": 0.5,
+     "spiele": 173
     }
    },
    "spiele_heute": [
     {
-     "heim": "Hull City",
-     "gast": "Leeds",
+     "heim": "Coventry",
+     "gast": "Brentford",
      "anstoss": "20:30"
     },
     {
-     "heim": "Tottenham",
-     "gast": "Brighton",
+     "heim": "Crystal Palace",
+     "gast": "Bournemouth",
      "anstoss": "20:30"
     },
     {
-     "heim": "Everton",
-     "gast": "Manchester City",
+     "heim": "Fulham",
+     "gast": "Arsenal",
+     "anstoss": "20:30"
+    },
+    {
+     "heim": "Manchester United",
+     "gast": "Sunderland",
+     "anstoss": "20:30"
+    },
+    {
+     "heim": "Newcastle",
+     "gast": "Nottingham Forest",
+     "anstoss": "20:30"
+    },
+    {
+     "heim": "Aston Villa",
+     "gast": "Liverpool",
+     "anstoss": "21:15"
+    },
+    {
+     "heim": "Ipswich",
+     "gast": "Chelsea",
      "anstoss": "21:15"
     }
    ]
