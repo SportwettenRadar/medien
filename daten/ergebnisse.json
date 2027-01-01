@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2026-12-31T08:18:50+01:00",
+ "stand": "2027-01-01T08:10:01+01:00",
  "tage": [
   {
    "datum": "2026-09-01",
@@ -3292,6 +3292,45 @@
     "rendite": -0.4,
     "gewinn": -2.4
    }
+  },
+  {
+   "datum": "2026-12-31",
+   "rueckrechnung": false,
+   "live": {
+    "wetten": 0,
+    "treffer": 0,
+    "rendite": 0.0,
+    "gewinn": 0.0
+   },
+   "einzelspiele": {
+    "tipps": 2,
+    "treffer": 1
+   },
+   "moneyrace": {
+    "basis": "betriebstag",
+    "tipps": 5,
+    "treffer": 5,
+    "quote": 1.22,
+    "verlustserie": 0,
+    "abgebrochen": 0,
+    "serien": {
+     "gestartet": 0,
+     "beendet_step1": 0,
+     "beendet_step2": 0,
+     "beendet_step3_4": 0,
+     "beendet_ab5": 0,
+     "erreicht5": 1,
+     "erreicht10": 0,
+     "erreicht15": 0,
+     "erreicht20": 0
+    }
+   },
+   "seitStart": {
+    "wetten": 585,
+    "treffer": 401,
+    "rendite": -0.4,
+    "gewinn": -2.4
+   }
   }
  ],
  "wochen": [
@@ -3843,6 +3882,44 @@
     },
     "ab": "2026-11-20"
    }
+  },
+  {
+   "monat": "2026-12",
+   "rueckrechnung": false,
+   "live": {
+    "wetten": 181,
+    "treffer": 118,
+    "rendite": -6.2,
+    "gewinn": -11.2,
+    "quote": 1.44,
+    "verlustserie": 4,
+    "rueckgang": -15.0,
+    "besterTag": 3.3,
+    "schlechtesterTag": -5.7
+   },
+   "einzelspiele": {
+    "tipps": 133,
+    "treffer": 104
+   },
+   "moneyrace": {
+    "basis": "betriebstag",
+    "tipps": 351,
+    "treffer": 261,
+    "quote": 1.28,
+    "verlustserie": 3,
+    "abgebrochen": 1,
+    "serien": {
+     "gestartet": 91,
+     "beendet_step1": 24,
+     "beendet_step2": 22,
+     "beendet_step3_4": 19,
+     "beendet_ab5": 25,
+     "erreicht5": 21,
+     "erreicht10": 4,
+     "erreicht15": 1,
+     "erreicht20": 1
+    }
+   }
   }
  ],
  "jahre": [
@@ -3850,9 +3927,9 @@
    "jahr": 2026,
    "basis": "betriebstag",
    "ab": "2026-11-20",
-   "bis": "2026-12-30",
-   "tipps": 549,
-   "treffer": 409,
+   "bis": "2026-12-31",
+   "tipps": 554,
+   "treffer": 414,
    "quote": 1.29,
    "verlustserie": 3,
    "abgebrochen": 1
