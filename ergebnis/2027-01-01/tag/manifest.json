@@ -1,0 +1,33 @@
+{
+ "modus": "tag",
+ "datum": "2027-01-01",
+ "stand": "2027-01-01T09:12:32+01:00",
+ "status": "ok",
+ "fehler": [],
+ "warnungen": [],
+ "karussell": [
+  "k1.png",
+  "k2.png",
+  "k3.png",
+  "k4.png"
+ ],
+ "stories": [
+  "s1.png",
+  "s2.png",
+  "s3.png",
+  "s4.png"
+ ],
+ "reel_sekunden": 10.5,
+ "reel": "reel.mp4",
+ "texte": {
+  "instagram": "Auswertung vom Donnerstag, 31.12.2026: alle Einträge von Einzelspielen und Money Race, gewonnen wie verloren. Nichts wird aussortiert.\n\nAlle Auswertungen öffentlich im Ergebnis-Kanal. Link in der Bio.\n\n18+ · Keine Gewinngarantie · Glücksspiel kann süchtig machen · check-dein-spiel.de\n\n#Fußball #Statistik #Analyse",
+  "tiktok": "Auswertung vom Donnerstag, 31.12.2026: alle Einträge, gewonnen wie verloren. Link in der Bio. 18+ · Keine Gewinngarantie · Glücksspiel kann süchtig machen · check-dein-spiel.de #Fußball #Statistik",
+  "youtube_titel": "Auswertung Do 31.12.: alle Einträge",
+  "youtube": "Auswertung vom Donnerstag, 31.12.2026: alle Einzelspiele, gewonnen wie verloren. Nichts wird aussortiert oder nachträglich geändert.\nAlle Auswertungen öffentlich im Ergebnis-Kanal, Link in der Kanalbeschreibung.\n\n18+ · Keine Gewinngarantie · Glücksspiel kann süchtig machen · check-dein-spiel.de"
+ },
+ "anzahl": {
+  "live": 0,
+  "einzel": 2,
+  "moneyrace": 5
+ }
+}
