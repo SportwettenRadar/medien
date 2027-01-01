@@ -1,7 +1,7 @@
 {
  "modus": "monat",
  "datum": "2027-01-01",
- "stand": "2027-01-01T09:12:32+01:00",
+ "stand": "2027-01-01T11:12:38+01:00",
  "status": "stopp",
  "fehler": [
   "Datenlücke 2026-12-18: ergebnisse.json meldet 3 live, signale.json hat keinen Eintrag (Bot-Nachtrag prüfen)"
