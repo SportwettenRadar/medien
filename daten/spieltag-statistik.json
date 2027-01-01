@@ -1,12 +1,12 @@
 {
  "version": 1,
- "stand": "2026-12-31T08:18:50+01:00",
+ "stand": "2027-01-01T08:12:29+01:00",
  "ligen": [
   {
    "liga": "Premier League",
    "spieltag": 18,
    "stand": {
-    "datum": "2026-12-31",
+    "datum": "2027-01-01",
     "spieltage": 18,
     "spiele": 180
    },
@@ -52,13 +52,19 @@
      "spiele": 180
     }
    },
-   "spiele_heute": []
+   "spiele_heute": [
+    {
+     "heim": "Leeds",
+     "gast": "Everton",
+     "anstoss": "21:00"
+    }
+   ]
   },
   {
    "liga": "La Liga",
    "spieltag": 23,
    "stand": {
-    "datum": "2026-12-31",
+    "datum": "2027-01-01",
     "spieltage": 23,
     "spiele": 172
    },
@@ -102,7 +108,7 @@
    "liga": "Serie A",
    "spieltag": 16,
    "stand": {
-    "datum": "2026-12-31",
+    "datum": "2027-01-01",
     "spieltage": 16,
     "spiele": 160
    },
@@ -173,7 +179,7 @@
    "liga": "Ligue 1",
    "spieltag": 14,
    "stand": {
-    "datum": "2026-12-31",
+    "datum": "2027-01-01",
     "spieltage": 14,
     "spiele": 126
    },
