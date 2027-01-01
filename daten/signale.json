@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2027-01-01T07:19:37+01:00",
+ "stand": "2027-01-01T08:12:29+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -16080,6 +16080,83 @@
    "quote": 1.36,
    "ergebnis": "gewonnen",
    "endstand": "0:4"
+  },
+  {
+   "id": "2026-12-31-001",
+   "datum": "2026-12-31",
+   "art": "einzel",
+   "heim": "Al-Ettifaq",
+   "gast": "Al-Fayha",
+   "markt": "1X",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:1"
+  },
+  {
+   "id": "2026-12-31-002",
+   "datum": "2026-12-31",
+   "art": "einzel",
+   "heim": "Al Kholood",
+   "gast": "Al-Hazm",
+   "markt": "1X",
+   "quote": 1.3,
+   "ergebnis": "verloren",
+   "endstand": "1:3"
+  },
+  {
+   "id": "2026-12-31-mr-001",
+   "datum": "2026-12-31",
+   "art": "moneyrace",
+   "heim": "Central Coast Mariners",
+   "gast": "Melbourne City",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "gewonnen",
+   "endstand": "0:3"
+  },
+  {
+   "id": "2026-12-31-mr-002",
+   "datum": "2026-12-31",
+   "art": "moneyrace",
+   "heim": "Al-Ettifaq",
+   "gast": "Al-Fayha",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "gewonnen",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2026-12-31-mr-003",
+   "datum": "2026-12-31",
+   "art": "moneyrace",
+   "heim": "Al Kholood",
+   "gast": "Al-Hazm",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "gewonnen",
+   "endstand": "0:2"
+  },
+  {
+   "id": "2026-12-31-mr-004",
+   "datum": "2026-12-31",
+   "art": "moneyrace",
+   "heim": "Al-Ittihad FC",
+   "gast": "Al Taawon",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2026-12-31-mr-005",
+   "datum": "2026-12-31",
+   "art": "moneyrace",
+   "heim": "Auckland",
+   "gast": "Adelaide United",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "gewonnen",
+   "endstand": "1:2"
   }
  ]
 }
