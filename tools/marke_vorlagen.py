@@ -37,10 +37,20 @@ h1{{text-wrap:balance;font-weight:600;letter-spacing:-.04em;line-height:1.02;col
 .dot.w{{background:#2ee6a6;color:#07121a}} .dot.l{{background:#1b2f40;color:#bccdd8;border:2px solid #3a5268}}
 """
 
+# Layout-Regel (Daniel 01.01.2027): Der Inhalt (alles zwischen Logo-Zeile und Fußzeile) steht vertikal mittig im freien Bereich.
+# Ist die Seite voll, bleibt es wie es ist (kein Verschieben nach oben/unten über den Rand). Ausnahme: <div class="in" data-no-center>.
+ZENTRIEREN_JS = """<script>(function(){function run(){var inn=document.querySelector('.in');if(!inn||inn.hasAttribute('data-no-center'))return;
+var ch=[].slice.call(inn.children).filter(function(e){return getComputedStyle(e).position!=='absolute'&&e.offsetHeight>0});
+var hi=-1;ch.forEach(function(e,i){if(hi<0&&e.querySelector('.logo'))hi=i});if(hi<0||ch.length<hi+3)return;
+var head=ch[hi],foot=ch[ch.length-1],mid=ch.slice(hi+1,ch.length-1).filter(function(e){return e.offsetHeight>8});if(!mid.length)return;
+var a=head.getBoundingClientRect().bottom,z=foot.getBoundingClientRect().top,t0=mid[0].getBoundingClientRect().top,t1=mid[mid.length-1].getBoundingClientRect().bottom;
+var dy=Math.round((a+z)/2-(t0+t1)/2);if(dy>4){mid.forEach(function(e){e.style.transform='translateY('+dy+'px)'})}}
+(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(function(){setTimeout(run,60)})})();</script>"""
+
 def page(w, h, bg, inner, scrim):
     b = f'<div class="bg" style="background-image:url(file://{BG}/{bg})"></div>' if bg else ""
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}body{{height:{h}px}}</style></head><body>{b}'
-            f'<div class="scrim" style="background:{scrim}"></div><div class="in">{inner}</div></body></html>')
+            f'<div class="scrim" style="background:{scrim}"></div><div class="in">{inner}</div>{ZENTRIEREN_JS}</body></html>')
 
 LOGO = f'<div class="logo"><img src="file://{HOME}/logo-icon.png"><span>Sportwetten <b>Radar</b></span></div>'
 def head(stamp=True): return f'<div style="display:flex;align-items:center">{LOGO}' + ('<div class="stamp">BEISPIEL</div>' if stamp else '') + '</div>'
