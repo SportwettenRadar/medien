@@ -249,6 +249,10 @@ def luecken(medien, von, bis, notbremse=False):
         tage = json.load(open(os.path.join(medien, "daten", "ergebnisse.json"), encoding="utf-8")).get("tage", [])
     except Exception as e:
         return [f"Lückenprüfung nicht möglich: {e}"]
+    try:
+        nr_tage = {l.split(";")[0] for l in open(os.path.join(medien, "daten", "nachrechnung_v2f.csv"), encoding="utf-8").read().splitlines()[1:] if l.strip()}
+    except Exception:
+        nr_tage = set()
     feld = {"live": ("live", "wetten"), "einzel": ("einzelspiele", "tipps"), "moneyrace": ("moneyrace", "tipps")}
     for z in tage:
         try: d = dt.date.fromisoformat(z["datum"])
@@ -258,6 +262,7 @@ def luecken(medien, von, bis, notbremse=False):
             if art == "live" and d < LIVE_V3_AB: continue  # bis 30.11. Nachrechnung, keine echten Signale
             if art == "moneyrace" and notbremse: continue
             n = (z.get(blk) or {}).get(key) or 0
+            if art == "live" and z["datum"] in nr_tage: continue  # V2F-Nachrechnung: nie versendet, steht bewusst nicht in signale.json
             if n > 0 and (z["datum"], art) not in sig:
                 fehl.append(f"Datenlücke {z['datum']}: ergebnisse.json meldet {n} {art}, signale.json hat keinen Eintrag (Bot-Nachtrag prüfen)")
     return fehl
@@ -384,6 +389,10 @@ def render_html(seiten, css, hoehe, outdir, prefix):
             pg.evaluate("document.querySelectorAll('.tr div').forEach(e=>{let f=parseFloat(getComputedStyle(e).fontSize);while(e.scrollWidth>e.clientWidth+1&&f>16){f-=1;e.style.fontSize=f+'px'}})")
             ub = pg.evaluate("(()=>{const m=document.querySelector('.tb');return m?Math.round(m.getBoundingClientRect().bottom):0})()")
             if ub > hoehe - (170 if hoehe == 1350 else 330): print(f"WARNUNG {prefix}{i}: Unterkante {ub}", file=sys.stderr)
+            # Inhalt (Kennzeile + Tabelle) vertikal mittig zwischen Logo und Fußzeile setzen (Daniel 01.01.2027)
+            pg.evaluate("""(()=>{const q=s=>document.querySelector(s);const eb=q('.eb'),tb=q('.tb'),tp=q('.top'),ft=q('.foot');if(!eb||!tb||!tp||!ft)return;
+const a=tp.getBoundingClientRect().bottom,z=ft.getBoundingClientRect().top,t0=eb.getBoundingClientRect().top,t1=tb.getBoundingClientRect().bottom;
+let dy=Math.round(((a+z)/2)-((t0+t1)/2));if(dy<=0)return;dy=Math.min(dy,320);[eb,tb].forEach(e=>{e.style.transform='translateY('+dy+'px)'})})()""")
             path = os.path.join(outdir, f"{prefix}{i}.png")
             pg.screenshot(path=path); files.append(os.path.basename(path)); pg.close()
         b.close()
@@ -537,7 +546,7 @@ def main():
             r = "".join(dots_row(l, sb, [x["ergebnis"] for x in eintraege(sig, v, b2, art)]) for l, sb, v, b2 in gruppen)
             extra = '<div class="note">Bis zu fünf ausgewählte Einzelspiele pro Spieltag.</div>' if (art == "einzel" and a.modus == "monat") else ""
             kompakt = ""
-            if cls == "m" and big and len(gruppen) > 5:  # 6 Kalenderwochen: Punkte und Zeilenabstand verkleinern, sonst Überlauf
+            if cls == "m" and big and len(gruppen) > 4:  # ab 5 Kalenderwochen (Dezember 2026: KW 49–53 lief über): Punkte und Zeilenabstand verkleinern, sonst Überlauf
                 kompakt = ("<style>.big.m .dt{gap:7px}.big.m .dt i{width:25px;height:25px}"
                            ".big.m .wr{padding:16px 24px;margin-top:10px}.big.m .wr b{font-size:28px}.big.m .wr small{font-size:21px}</style>")
             return page(titel, f'{kompakt}<div class="tb {cls} {big}">{r}{LEG}{extra}</div>')

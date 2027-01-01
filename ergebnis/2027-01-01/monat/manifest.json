@@ -1,9 +1,25 @@
 {
  "modus": "monat",
  "datum": "2027-01-01",
- "stand": "2027-01-01T11:12:38+01:00",
- "status": "stopp",
- "fehler": [
-  "Datenlücke 2026-12-18: ergebnisse.json meldet 3 live, signale.json hat keinen Eintrag (Bot-Nachtrag prüfen)"
- ]
+ "stand": "2027-01-01T13:12:42+01:00",
+ "status": "ok",
+ "fehler": [],
+ "karussell": [
+  "k1.png",
+  "k2.png",
+  "k3.png",
+  "k4.png",
+  "k5.png",
+  "k6.png"
+ ],
+ "stories": [
+  "s1.png",
+  "s2.png",
+  "s3.png",
+  "s4.png",
+  "s5.png"
+ ],
+ "texte": {
+  "instagram": "Monatsbericht Dezember 2026: jeder Eintrag des Monats als Punkt, gewonnen wie verloren (Live-Wetten, Einzelspiele, Money Race).\n\nAlle Auswertungen öffentlich im Ergebnis-Kanal. Link in der Bio.\n\n18+ · Keine Gewinngarantie · Glücksspiel kann süchtig machen · check-dein-spiel.de\n\n#Fußball #Statistik #Analyse"
+ }
 }
