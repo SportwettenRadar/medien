@@ -147,7 +147,7 @@ def main():
                 cmp(f"Tag {t['datum']} Kurve Trefferquote (Jahr)", hh.get("q"), round(tt / wt * 100, 1), 0.051)
                 cmp(f"Tag {t['datum']} Markierung", bool(hh["rr"]), bool(t.get("rueckrechnung")))
         else:
-            if any(t["datum"][:4] == jahr for t in ht.values()):
+            if any(t["d"][:4] == jahr for t in ht.values()):
                 f.append(f"Jahr {jahr}: Kurve veröffentlicht, obwohl nur {wj} Wetten (< {ae.JAHR_MIN_WETTEN})")
         qj = ae.quote_zeitraum(d, tj[0]["datum"], tj[-1]["datum"])
         if qj is not None:
