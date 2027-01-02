@@ -1,6 +1,6 @@
 {
  "version": 1,
- "stand": "2027-01-02T07:56:29+01:00",
+ "stand": "2027-01-02T08:10:43+01:00",
  "signale": [
   {
    "id": "2026-10-11-001",
@@ -16157,6 +16157,160 @@
    "quote": 1.22,
    "ergebnis": "gewonnen",
    "endstand": "1:2"
+  },
+  {
+   "id": "2027-01-01-001",
+   "datum": "2027-01-01",
+   "art": "einzel",
+   "heim": "Abha",
+   "gast": "Al-Fateh",
+   "markt": "Heim trifft",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2027-01-01-002",
+   "datum": "2027-01-01",
+   "art": "einzel",
+   "heim": "Derby",
+   "gast": "Blackburn",
+   "markt": "Heim trifft",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2027-01-01-003",
+   "datum": "2027-01-01",
+   "art": "einzel",
+   "heim": "Barnsley",
+   "gast": "Notts County",
+   "markt": "X2",
+   "quote": 1.5,
+   "ergebnis": "gewonnen",
+   "endstand": "1:2"
+  },
+  {
+   "id": "2027-01-01-004",
+   "datum": "2027-01-01",
+   "art": "einzel",
+   "heim": "Al-Nassr",
+   "gast": "Al-Hilal Saudi FC",
+   "markt": "X2",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2027-01-01-005",
+   "datum": "2027-01-01",
+   "art": "einzel",
+   "heim": "Leeds",
+   "gast": "Everton",
+   "markt": "Über 1.5 Tore",
+   "quote": 1.33,
+   "ergebnis": "gewonnen",
+   "endstand": "3:1"
+  },
+  {
+   "id": "2027-01-01-006",
+   "datum": "2027-01-01",
+   "art": "live",
+   "heim": "Sheffield Wednesday",
+   "gast": "Huddersfield",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.44,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2027-01-01-007",
+   "datum": "2027-01-01",
+   "art": "live",
+   "heim": "AFC Wimbledon",
+   "gast": "Peterborough",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.44,
+   "ergebnis": "gewonnen",
+   "endstand": "0:3"
+  },
+  {
+   "id": "2027-01-01-008",
+   "datum": "2027-01-01",
+   "art": "live",
+   "heim": "Grimsby",
+   "gast": "Tranmere",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.4,
+   "ergebnis": "gewonnen",
+   "endstand": "3:2"
+  },
+  {
+   "id": "2027-01-01-mr-001",
+   "datum": "2027-01-01",
+   "art": "moneyrace",
+   "heim": "Western Sydney Wanderers",
+   "gast": "Macarthur",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "gewonnen",
+   "endstand": "3:1"
+  },
+  {
+   "id": "2027-01-01-mr-002",
+   "datum": "2027-01-01",
+   "art": "moneyrace",
+   "heim": "Millwall",
+   "gast": "Wolves",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "verloren",
+   "endstand": "2:0"
+  },
+  {
+   "id": "2027-01-01-mr-003",
+   "datum": "2027-01-01",
+   "art": "moneyrace",
+   "heim": "Sheffield Wednesday",
+   "gast": "Huddersfield",
+   "markt": "Über 0,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "1:1"
+  },
+  {
+   "id": "2027-01-01-mr-004",
+   "datum": "2027-01-01",
+   "art": "moneyrace",
+   "heim": "Al-Nassr",
+   "gast": "Al-Hilal Saudi FC",
+   "markt": "Über 1,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "verloren",
+   "endstand": "0:1"
+  },
+  {
+   "id": "2027-01-01-mr-005",
+   "datum": "2027-01-01",
+   "art": "moneyrace",
+   "heim": "Burnley",
+   "gast": "Sheffield Utd",
+   "markt": "Über 2,5 Tore",
+   "quote": 1.25,
+   "ergebnis": "gewonnen",
+   "endstand": "2:2"
+  },
+  {
+   "id": "2027-01-01-mr-006",
+   "datum": "2027-01-01",
+   "art": "moneyrace",
+   "heim": "Wellington Phoenix",
+   "gast": "Newcastle Jets",
+   "markt": "Über 3,5 Tore",
+   "quote": 1.22,
+   "ergebnis": "gewonnen",
+   "endstand": "1:3"
   }
  ]
 }
